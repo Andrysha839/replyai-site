@@ -33,7 +33,7 @@ const translations: Record<string, any> = {
     "notifyLabel": "Notify me at launch",
     "aboutSection": "04 / ABOUT KADEX",
     "aboutTitle": "ONE BRAND. PRACTICAL TOOLS.",
-    "aboutDesc": "KADEX is a small independent brand founded by Andrii Kolotylo. We build tools that can be explained in one sentence and sold at a clear price. Every product says honestly whether it is available now or still in development.",
+    "aboutDesc": "KADEX is a small independent brand. We build tools that can be explained in one sentence and sold at a clear price. Every product says honestly whether it is available now or still in development.",
     "dataLabel": "DATA",
     "dataSub": "READY-TO-USE B2B LISTS",
     "automationLabel": "MENUS & AUTOMATION",
@@ -137,7 +137,7 @@ const translations: Record<string, any> = {
     "notifyLabel": "Повідомити про запуск",
     "aboutSection": "04 / ПРО KADEX",
     "aboutTitle": "ОДИН БРЕНД. ПРАКТИЧНІ ІНСТРУМЕНТИ.",
-    "aboutDesc": "KADEX — невеликий незалежний бренд, який заснував Андрій Колотило. Ми робимо інструменти, які можна пояснити одним реченням і продати за зрозумілою ціною. Біля кожного продукту чесно вказано, чи він доступний зараз, чи ще в розробці.",
+    "aboutDesc": "KADEX — невеликий незалежний бренд. Ми робимо інструменти, які можна пояснити одним реченням і продати за зрозумілою ціною. Біля кожного продукту чесно вказано, чи він доступний зараз, чи ще в розробці.",
     "dataLabel": "ДАНІ",
     "dataSub": "ГОТОВІ B2B-БАЗИ",
     "automationLabel": "МЕНЮ Й АВТОМАТИЗАЦІЯ",
@@ -241,7 +241,7 @@ const translations: Record<string, any> = {
     "notifyLabel": "Avvisami al lancio",
     "aboutSection": "04 / CHI SIAMO",
     "aboutTitle": "UN MARCHIO. STRUMENTI CONCRETI.",
-    "aboutDesc": "KADEX è un piccolo marchio indipendente fondato da Andrii Kolotylo. Creiamo strumenti che si spiegano in una frase e si vendono a un prezzo chiaro. Per ogni prodotto indichiamo onestamente se è già disponibile o ancora in sviluppo.",
+    "aboutDesc": "KADEX è un piccolo marchio indipendente. Creiamo strumenti che si spiegano in una frase e si vendono a un prezzo chiaro. Per ogni prodotto indichiamo onestamente se è già disponibile o ancora in sviluppo.",
     "dataLabel": "DATI",
     "dataSub": "LISTE B2B PRONTE",
     "automationLabel": "MENU E AUTOMAZIONE",
@@ -345,7 +345,7 @@ const translations: Record<string, any> = {
     "notifyLabel": "Powiadom mnie o starcie",
     "aboutSection": "04 / O KADEX",
     "aboutTitle": "JEDNA MARKA. PRAKTYCZNE NARZĘDZIA.",
-    "aboutDesc": "KADEX to mała, niezależna marka. Założyciel: Andrii Kolotylo. Tworzymy narzędzia, które da się wyjaśnić jednym zdaniem i sprzedać po jasnej cenie. Przy każdym produkcie uczciwie piszemy, czy jest już dostępny, czy jeszcze w przygotowaniu.",
+    "aboutDesc": "KADEX to mała, niezależna marka. Tworzymy narzędzia, które da się wyjaśnić jednym zdaniem i sprzedać po jasnej cenie. Przy każdym produkcie uczciwie piszemy, czy jest już dostępny, czy jeszcze w przygotowaniu.",
     "dataLabel": "DANE",
     "dataSub": "GOTOWE BAZY B2B",
     "automationLabel": "MENU I AUTOMATYZACJA",
@@ -764,21 +764,6 @@ export default function Home() {
               <div className="text-[10px] tracking-[0.2em] text-[#d7c6a5] mb-4">{t.connectTitle}</div>
               <div className="flex flex-wrap gap-4">
                 
-                {/* LinkedIn */}
-                <a
-                  href="https://www.linkedin.com/in/andrii-kolotylo"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-3 border border-white/15 bg-white/[0.02] px-4 py-3 transition hover:border-[#d7c6a5] hover:bg-white/[0.05]"
-                >
-                  <svg className="w-4 h-4 fill-[#d7c6a5]" viewBox="0 0 24 24">
-                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                  </svg>
-                  <div className="flex flex-col">
-                    <span className="text-[11px] font-medium tracking-[0.1em] text-white">LinkedIn</span>
-                    <span className="text-[9px] text-white/40">Andrii Kolotylo</span>
-                  </div>
-                </a>
 
                 {/* Twitter / X */}
                 <a
@@ -862,10 +847,6 @@ export default function Home() {
             </div>
 
             <div className="flex items-center gap-3">
-              {/* LinkedIn */}
-              <a href="https://www.linkedin.com/in/andrii-kolotylo" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="flex h-9 w-9 items-center justify-center border border-white/15 bg-white/[0.02] transition hover:border-[#d7c6a5] hover:bg-white/[0.05]">
-                <svg className="w-3.5 h-3.5 fill-[#d7c6a5]" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-              </a>
               {/* Twitter / X */}
               <a href="https://twitter.com/KadexVIP" target="_blank" rel="noopener noreferrer" aria-label="Twitter" className="flex h-9 w-9 items-center justify-center border border-white/15 bg-white/[0.02] transition hover:border-[#d7c6a5] hover:bg-white/[0.05]">
                 <svg className="w-3.5 h-3.5 fill-[#d7c6a5]" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
