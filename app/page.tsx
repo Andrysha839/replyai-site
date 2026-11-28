@@ -98,7 +98,7 @@ const translations: Record<string, any> = {
         "name": "KADEX Menu",
         "label": "DIGITAL MENUS FOR RESTAURANTS",
         "tagline": "Your menu on the guest's phone, orders straight to your WhatsApp",
-        "description": "For pizzerias, trattorias and restaurants. Guests scan a QR code, browse the menu and send their order: it arrives on your WhatsApp already written out. Fewer mistakes on the phone and less stress at rush hour. We set everything up for you.",
+        "description": "For pizzerias, restaurants and cafés. Guests scan a QR code, browse the menu and send their order: it arrives on your WhatsApp already written out. Fewer mistakes on the phone and less stress at rush hour. We set everything up for you.",
         "points": [
           "Menu with photos, prices and allergens",
           "QR code for tables, takeaway and flyers",
@@ -202,7 +202,7 @@ const translations: Record<string, any> = {
         "name": "KADEX Menu",
         "label": "ОНЛАЙН-МЕНЮ ДЛЯ РЕСТОРАНІВ",
         "tagline": "Ваше меню в телефоні гостя, замовлення одразу у ваш WhatsApp",
-        "description": "Для піцерій, траторій і ресторанів. Гість сканує QR-код, переглядає меню й надсилає замовлення: воно приходить вам у WhatsApp уже написаним. Менше помилок по телефону й менше стресу в години пік. Усе налаштовуємо за вас.",
+        "description": "Для піцерій, ресторанів і кафе. Гість сканує QR-код, переглядає меню й надсилає замовлення: воно приходить вам у WhatsApp уже написаним. Менше помилок по телефону й менше стресу в години пік. Усе налаштовуємо за вас.",
         "points": [
           "Меню з фото, цінами й алергенами",
           "QR-код для столиків, винесення й флаєрів",
@@ -410,7 +410,7 @@ const translations: Record<string, any> = {
         "name": "KADEX Menu",
         "label": "MENU ONLINE DLA RESTAURACJI",
         "tagline": "Twoje menu w telefonie gościa, zamówienia prosto na Twój WhatsApp",
-        "description": "Dla pizzerii, trattorii i restauracji. Gość skanuje kod QR, przegląda menu i wysyła zamówienie: trafia ono na Twój WhatsApp już spisane. Mniej pomyłek przez telefon i mniej stresu w godzinach szczytu. Wszystko konfigurujemy za Ciebie.",
+        "description": "Dla pizzerii, restauracji i kawiarni. Gość skanuje kod QR, przegląda menu i wysyła zamówienie: trafia ono na Twój WhatsApp już spisane. Mniej pomyłek przez telefon i mniej stresu w godzinach szczytu. Wszystko konfigurujemy za Ciebie.",
         "points": [
           "Menu ze zdjęciami, cenami i alergenami",
           "Kod QR na stoliki, na wynos i na ulotki",
