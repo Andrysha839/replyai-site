@@ -7,302 +7,424 @@ const PAYMENT_LINKS = {
   plFull: "https://buy.stripe.com/4gM7sKdy31Og7yf4XgbZe00",
 };
 
-// Словник перекладів для різних мов
+// Тексти сайту для кожної мови (EN, UA, IT, PL)
 const translations: Record<string, any> = {
-  en: {
-    productsTitle: "B2B DATA",
-    productsDesc: "Verified business databases created for companies that need reliable information for sales, prospecting and market expansion.",
-    solutionsTitle: "BUILT FOR REAL BUSINESS.",
-    whatWeBuild: "01 / WHAT WE BUILD",
-    whatWeBuildTitle: "Technology should make business simpler, not more complicated.",
-    whatWeBuildDesc: "KADEX brings together data products and business automation solutions under one technology brand. We create tools that remove repetitive work, organize information and help businesses operate more efficiently.",
-    productsSection: "02 / PRODUCTS",
-    solutionsSection: "03 / AUTOMATION SOLUTIONS",
-    aboutSection: "04 / KADEX & CONNECT",
-    aboutTitle: "ONE BRAND. MULTIPLE SOLUTIONS.",
-    aboutDesc: "KADEX is a technology brand focused on practical business solutions. From verified B2B data to internal business automation and customer communication, the goal is simple: turn repetitive processes into systems.",
-    dataLabel: "DATA",
-    dataSub: "VERIFIED B2B PRODUCTS",
-    automationLabel: "AUTOMATION",
-    automationSub: "BUSINESS SOFTWARE",
-    connectTitle: "CONNECT WITH THE FOUNDER",
-    connectDesc: "Explore professional networks and direct channels.",
-    ctaHeader: "KADEX / GET STARTED",
-    ctaTitle: "BUILD SMARTER.",
-    navProducts: "PRODUCTS",
-    navSolutions: "SOLUTIONS",
-    navAbout: "ABOUT",
-    navContact: "CONTACT",
-    viewDatabase: "VIEW DATABASE",
-    selectLang: "SELECT LANGUAGE",
-    heroSub: "KADEX / BUSINESS TECHNOLOGY",
-    heroDesc: "KADEX builds practical technology for modern businesses — verified B2B data products and automation solutions that simplify everyday work.",
-    exploreBtn: "EXPLORE KADEX",
-    productsList: [
-      {
-        title: "Poland Logistics Database",
-        description: "Verified B2B companies across transport, freight forwarding, warehousing and logistics services in Poland.",
-        meta: "250 COMPANIES · PHONE · WEBSITE",
-        category: "B2B DATA",
-        image: "https://images.unsplash.com/photo-1586528116493-da8b8f7f4d2d?auto=format&fit=crop&w=1400&q=85",
-        href: "mailto:hello@kadex.vip?subject=Poland%20Logistics%20Database%20-%20request%20sample%20%26%20price",
-      },
-      {
-        title: "B2B Company Databases",
-        description: "Industry-specific business databases built for sales teams, agencies and companies targeting new markets.",
-        meta: "VERIFIED BUSINESS DATA",
-        category: "DATA PRODUCTS",
-        image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=85",
-        href: "mailto:hello@kadex.vip?subject=B2B%20Database%20-%20request",
-      },
+  "en": {
+    "heroSub": "KADEX / TOOLS FOR SMALL BUSINESS",
+    "heroTitle": [
+      "DATA.",
+      "MENUS.",
+      "AUTOMATION."
     ],
-    solutionsList: [
+    "heroDesc": "Practical tools for small businesses. Available now: a list of 250 logistics companies in Poland for €49, and digital menus with WhatsApp ordering for restaurants.",
+    "exploreBtn": "SEE WHAT'S AVAILABLE",
+    "whatWeBuild": "01 / WHAT WE DO",
+    "whatWeBuildTitle": "Fewer phone calls, less manual work, more time for your actual business.",
+    "whatWeBuildDesc": "KADEX makes simple, ready-to-use tools: company contact lists for sales, digital menus for restaurants and automation for routine tasks. You see the price upfront and can use the result right away.",
+    "productsSection": "02 / DATA",
+    "productsTitle": "B2B DATABASES",
+    "productsDesc": "Lists of real companies for sales teams, agencies and anyone entering a new market. Collected from public business listings and cleaned of duplicates.",
+    "buyLabel": "BUY DATABASE — €49",
+    "sampleLabel": "REQUEST A FREE SAMPLE",
+    "viewDatabase": "REQUEST A QUOTE",
+    "solutionsSection": "03 / SOLUTIONS",
+    "solutionsTitle": "TOOLS THAT HANDLE THE ROUTINE.",
+    "soonLabel": "COMING SOON",
+    "notifyLabel": "Notify me at launch",
+    "aboutSection": "04 / ABOUT KADEX",
+    "aboutTitle": "ONE BRAND. PRACTICAL TOOLS.",
+    "aboutDesc": "KADEX is a small independent brand founded by Andrii Kolotylo. We build tools that can be explained in one sentence and sold at a clear price. Every product says honestly whether it is available now or still in development.",
+    "dataLabel": "DATA",
+    "dataSub": "READY-TO-USE B2B LISTS",
+    "automationLabel": "MENUS & AUTOMATION",
+    "automationSub": "FOR SMALL BUSINESSES",
+    "connectTitle": "FOLLOW KADEX",
+    "ctaHeader": "KADEX / CONTACT",
+    "ctaTitle": "LET'S TALK.",
+    "ctaDesc": "Questions about a database or a menu for your restaurant? Write to us, we usually reply within a day.",
+    "navProducts": "PRODUCTS",
+    "navSolutions": "SOLUTIONS",
+    "navAbout": "ABOUT",
+    "navContact": "CONTACT",
+    "selectLang": "SELECT LANGUAGE",
+    "productsList": [
       {
-        number: "01",
-        name: "ReplyAI",
-        label: "CUSTOMER COMMUNICATION",
-        description: "AI-powered customer communication for small businesses. ReplyAI connects to a business Instagram account and automatically responds to customers when the owner is busy or unavailable.",
-        points: ["Instagram integration", "Automatic customer replies", "AI-powered conversations", "Designed for small businesses"],
+        "title": "Poland Logistics Database",
+        "description": "250 companies in transport, freight forwarding, warehousing and logistics across Poland. A ready list for cold calls and finding partners.",
+        "details": "Fields: company, phone, website, category, city, address · Spreadsheet delivered within 24 h · One-time payment via Stripe",
+        "meta": "250 COMPANIES · PHONE · WEBSITE · CITY",
+        "category": "READY TO BUY",
+        "image": "https://images.unsplash.com/photo-1586528116493-da8b8f7f4d2d?auto=format&fit=crop&w=1400&q=85",
+        "href": "mailto:hello@kadex.vip?subject=Poland%20Logistics%20Database%20-%20free%20sample"
       },
       {
-        number: "02",
-        name: "TurniFlow",
-        label: "WORKFORCE AUTOMATION",
-        description: "An internal business automation system for companies with employees. Managers create schedules while employees manage shifts, days off, availability and work information.",
-        points: ["Monthly employee schedules", "Shift exchange requests", "Days-off management", "Worked hours & earnings", "Employee contact information"],
-      },
-      {
-        number: "03",
-        name: "KADEX Menu",
-        label: "DIGITAL MENUS FOR RESTAURANTS",
-        tagline: "Online menu, QR code and WhatsApp orders for your restaurant",
-        description: "A digital menu for pizzerias, trattorias and restaurants. Guests scan the QR code, choose from their phone, and the order reaches you already written on WhatsApp: no mistakes on the phone and less time lost at rush hour.",
-        points: ["Online menu with photos, prices and allergens", "QR code for tables, takeaway and flyers", "Orders arrive as a ready WhatsApp message", "Menu in Italian and English, easy price updates"],
-        pricing: "From €150 one-off · Hosting & updates from €15/month",
-        cta: { label: "Get my menu", href: "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request" },
-      },
+        "title": "Custom B2B Databases",
+        "description": "Need another industry or region? Tell us what you are looking for. We will check what can be collected and confirm the price and timeline before any work starts.",
+        "meta": "YOUR INDUSTRY · YOUR CRITERIA",
+        "category": "ON REQUEST",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=85",
+        "href": "mailto:hello@kadex.vip?subject=Custom%20B2B%20Database%20-%20request"
+      }
     ],
+    "solutionsList": [
+      {
+        "number": "01",
+        "name": "ReplyAI",
+        "soon": true,
+        "label": "INSTAGRAM AUTO-REPLIES",
+        "description": "An assistant for your business Instagram: it will answer common customer questions (prices, opening hours, availability) while you are busy. In development.",
+        "points": [
+          "Replies to Instagram messages",
+          "Answers based on your prices and info",
+          "You stay in control of conversations",
+          "Built for small businesses"
+        ]
+      },
+      {
+        "number": "02",
+        "name": "TurniFlow",
+        "soon": true,
+        "label": "STAFF SCHEDULES",
+        "description": "Shift planning for small teams: the manager builds the monthly schedule, and employees see their shifts and request swaps or days off from their phone. In development.",
+        "points": [
+          "Monthly shift schedule",
+          "Shift swap requests",
+          "Day-off requests",
+          "Worked hours overview"
+        ]
+      },
+      {
+        "number": "03",
+        "name": "KADEX Menu",
+        "label": "DIGITAL MENUS FOR RESTAURANTS",
+        "tagline": "Your menu on the guest's phone, orders straight to your WhatsApp",
+        "description": "For pizzerias, restaurants and cafés. Guests scan a QR code, browse the menu and send their order: it arrives on your WhatsApp already written out. Fewer mistakes on the phone and less stress at rush hour. We set everything up for you.",
+        "points": [
+          "Menu with photos, prices and allergens",
+          "QR code for tables, takeaway and flyers",
+          "Orders arrive as a ready WhatsApp message",
+          "Italian and English, prices easy to update"
+        ],
+        "pricing": "From €150 one-off setup · Hosting & updates from €15/month",
+        "cta": {
+          "label": "Get my menu",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
+        }
+      }
+    ]
   },
-  uk: {
-    productsTitle: "B2B ДАНІ",
-    productsDesc: "Перевірені бізнес-бази даних, створені для компаній, яким потрібна надійна інформація для продажу, пошуку клієнтів та виходу на нові ринки.",
-    solutionsTitle: "СТВОРЕНО ДЛЯ РЕАЛЬНОГО БІЗНЕСУ.",
-    whatWeBuild: "01 / ЩО МИ СТВОРЮЄМО",
-    whatWeBuildTitle: "Технології мають спрощувати бізнес, а не ускладнювати його.",
-    whatWeBuildDesc: "KADEX об'єднує продукти даних та рішення для автоматизації бізнесу під єдиним технологічним брендом. Ми створюємо інструменти, які усувають рутинну роботу, впорядковують інформацію та допомагають компаніям працювати ефективніше.",
-    productsSection: "02 / ПРОДУКТИ",
-    solutionsSection: "03 / РІШЕННЯ АВТОМАТИЗАЦІЇ",
-    aboutSection: "04 / ПРО KADEX ТА ЗВ'ЯЗОК",
-    aboutTitle: "ОДИН БРЕНД. КІЛЬКА РІШЕНЬ.",
-    aboutDesc: "KADEX — це технологічний бренд, орієнтований на практичні бізнес-рішення. Від перевірених B2B-даних до внутрішньої автоматизації та комунікації з клієнтами: мета проста — перетворити повторювані процеси на системи.",
-    dataLabel: "ДАНІ",
-    dataSub: "ПЕРЕВІРЕНІ B2B ПРОДУКТИ",
-    automationLabel: "АВТОМАТИЗАЦІЯ",
-    automationSub: "БІЗНЕС-ПРОГРАМИ",
-    connectTitle: "ЗВ'ЯЗОК І СОЦМЕРЕЖІ",
-    connectDesc: "Стежте за проєктами та професійними мережами.",
-    ctaHeader: "KADEX / ПОЧАТИ РОБОТУ",
-    ctaTitle: "БУДУЙ РОЗУМНІШЕ.",
-    navProducts: "ПРОДУКТИ",
-    navSolutions: "РІШЕННЯ",
-    navAbout: "ПРО НАС",
-    navContact: "КОНТАКТИ",
-    viewDatabase: "ПЕРЕГЛЯНУТИ БАЗУ",
-    selectLang: "ОБРАТИ МОВУ",
-    heroSub: "KADEX / БІЗНЕС-ТЕХНОЛОГІЇ",
-    heroDesc: "KADEX створює практичні технології для сучасного бізнесу — перевірені B2B бази даних та рішення для автоматизації, що спрощують щоденну роботу.",
-    exploreBtn: "ДОСЛІДИТИ KADEX",
-    productsList: [
-      {
-        title: "Логістична база Польщі",
-        description: "Перевірені B2B компанії у сфері транспорту, експедирування, складського господарства та логістичних послуг у Польщі.",
-        meta: "250 КОМПАНІЙ · ТЕЛЕФОН · САЙТ",
-        category: "B2B ДАНІ",
-        image: "https://images.unsplash.com/photo-1586528116493-da8b8f7f4d2d?auto=format&fit=crop&w=1400&q=85",
-        href: "mailto:hello@kadex.vip?subject=Poland%20Logistics%20Database%20-%20request%20sample%20%26%20price",
-      },
-      {
-        title: "Бази B2B Компаній",
-        description: "Галузеві бізнес-бази даних, створені для відділів продажів, агентств та компаній, що виходять на нові ринки.",
-        meta: "ПЕРЕВІРЕНІ БІЗНЕС-ДАНІ",
-        category: "ПРОДУКТИ ДАНИХ",
-        image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=85",
-        href: "mailto:hello@kadex.vip?subject=B2B%20Database%20-%20request",
-      },
+  "uk": {
+    "heroSub": "KADEX / ІНСТРУМЕНТИ ДЛЯ МАЛОГО БІЗНЕСУ",
+    "heroTitle": [
+      "ДАНІ.",
+      "МЕНЮ.",
+      "АВТОМАТИЗАЦІЯ."
     ],
-    solutionsList: [
+    "heroDesc": "Практичні інструменти для малого бізнесу. Уже доступно: база 250 логістичних компаній Польщі за €49 та онлайн-меню із замовленнями у WhatsApp для ресторанів.",
+    "exploreBtn": "ЩО ДОСТУПНО ЗАРАЗ",
+    "whatWeBuild": "01 / ЩО МИ РОБИМО",
+    "whatWeBuildTitle": "Менше дзвінків і ручної роботи, більше часу на сам бізнес.",
+    "whatWeBuildDesc": "KADEX створює прості готові інструменти: бази контактів компаній для продажів, онлайн-меню для ресторанів і автоматизацію рутинних задач. Ціну видно одразу, а результатом можна користуватися відразу.",
+    "productsSection": "02 / ДАНІ",
+    "productsTitle": "B2B-БАЗИ",
+    "productsDesc": "Списки реальних компаній для відділів продажу, агентств і всіх, хто виходить на новий ринок. Зібрані з відкритих бізнес-каталогів і очищені від дублікатів.",
+    "buyLabel": "КУПИТИ БАЗУ — €49",
+    "sampleLabel": "БЕЗКОШТОВНИЙ ЗРАЗОК",
+    "viewDatabase": "ДІЗНАТИСЯ ЦІНУ",
+    "solutionsSection": "03 / РІШЕННЯ",
+    "solutionsTitle": "ІНСТРУМЕНТИ, ЩО БЕРУТЬ РУТИНУ НА СЕБЕ.",
+    "soonLabel": "СКОРО",
+    "notifyLabel": "Повідомити про запуск",
+    "aboutSection": "04 / ПРО KADEX",
+    "aboutTitle": "ОДИН БРЕНД. ПРАКТИЧНІ ІНСТРУМЕНТИ.",
+    "aboutDesc": "KADEX — невеликий незалежний бренд, який заснував Андрій Колотило. Ми робимо інструменти, які можна пояснити одним реченням і продати за зрозумілою ціною. Біля кожного продукту чесно вказано, чи він доступний зараз, чи ще в розробці.",
+    "dataLabel": "ДАНІ",
+    "dataSub": "ГОТОВІ B2B-БАЗИ",
+    "automationLabel": "МЕНЮ Й АВТОМАТИЗАЦІЯ",
+    "automationSub": "ДЛЯ МАЛОГО БІЗНЕСУ",
+    "connectTitle": "KADEX У СОЦМЕРЕЖАХ",
+    "ctaHeader": "KADEX / КОНТАКТ",
+    "ctaTitle": "ДАВАЙТЕ ПОГОВОРИМО.",
+    "ctaDesc": "Питання щодо бази або меню для вашого закладу? Напишіть нам, зазвичай відповідаємо протягом дня.",
+    "navProducts": "ПРОДУКТИ",
+    "navSolutions": "РІШЕННЯ",
+    "navAbout": "ПРО НАС",
+    "navContact": "КОНТАКТИ",
+    "selectLang": "ОБРАТИ МОВУ",
+    "productsList": [
       {
-        number: "01",
-        name: "ReplyAI",
-        label: "КОМУНІКАЦІЯ З КЛІЄНТАМИ",
-        description: "Штучний інтелект для спілкування з клієнтами малого бізнесу. ReplyAI підключається до акаунта Instagram і автоматично відповідає покупцям, коли власник зайнятий або відсутній.",
-        points: ["Інтеграція з Instagram", "Автоматичні відповіді клієнтам", "Розмови на базі штучного інтелекту", "Створено для малого бізнесу"],
+        "title": "Логістична база Польщі",
+        "description": "250 компаній у сфері транспорту, експедирування, складів і логістики по всій Польщі. Готовий список для холодних дзвінків і пошуку партнерів.",
+        "details": "Поля: компанія, телефон, сайт, категорія, місто, адреса · Таблиця протягом 24 год · Разова оплата через Stripe",
+        "meta": "250 КОМПАНІЙ · ТЕЛЕФОН · САЙТ · МІСТО",
+        "category": "МОЖНА КУПИТИ",
+        "image": "https://images.unsplash.com/photo-1586528116493-da8b8f7f4d2d?auto=format&fit=crop&w=1400&q=85",
+        "href": "mailto:hello@kadex.vip?subject=Poland%20Logistics%20Database%20-%20free%20sample"
       },
       {
-        number: "02",
-        name: "TurniFlow",
-        label: "АВТОМАТИЗАЦІЯ ПЕРСОНАЛУ",
-        description: "Система внутрішньої автоматизації для компаній із працівниками. Менеджери створюють графіки, а співробітники керують змінами, вихідними, доступністю та робочою інформацією.",
-        points: ["Місячні графіки працівників", "Запити на обмін змінами", "Управління вихідними", "Відпрацьовані години та заробіток", "Контактні дані співробітників"],
-      },
-      {
-        number: "03",
-        name: "KADEX Menu",
-        label: "ОНЛАЙН-МЕНЮ ДЛЯ РЕСТОРАНІВ",
-        tagline: "Онлайн-меню, QR-код і замовлення у WhatsApp для вашого закладу",
-        description: "Цифрове меню для піцерій, траторій і ресторанів. Гість сканує QR-код, обирає страви з телефона, а замовлення приходить вам уже написаним у WhatsApp: без помилок по телефону й менше втраченого часу в години пік.",
-        points: ["Онлайн-меню з фото, цінами й алергенами", "QR-код для столиків, винесення та флаєрів", "Замовлення приходить готовим повідомленням у WhatsApp", "Меню італійською та англійською, легко оновлювати ціни"],
-        pricing: "Від €150 разово · Хостинг і оновлення від €15/місяць",
-        cta: { label: "Хочу своє меню", href: "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request" },
-      },
+        "title": "Бази B2B на замовлення",
+        "description": "Потрібна інша галузь чи регіон? Напишіть, що шукаєте. Ми перевіримо, що можна зібрати, і назвемо ціну й терміни ще до початку роботи.",
+        "meta": "ВАША ГАЛУЗЬ · ВАШІ КРИТЕРІЇ",
+        "category": "НА ЗАМОВЛЕННЯ",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=85",
+        "href": "mailto:hello@kadex.vip?subject=Custom%20B2B%20Database%20-%20request"
+      }
     ],
+    "solutionsList": [
+      {
+        "number": "01",
+        "name": "ReplyAI",
+        "soon": true,
+        "label": "АВТОВІДПОВІДІ В INSTAGRAM",
+        "description": "Помічник для бізнес-акаунта Instagram: відповідатиме на типові питання клієнтів (ціни, графік, наявність), коли ви зайняті. У розробці.",
+        "points": [
+          "Відповіді в Direct",
+          "Відповіді на основі ваших цін та інформації",
+          "Контроль розмов залишається за вами",
+          "Для малого бізнесу"
+        ]
+      },
+      {
+        "number": "02",
+        "name": "TurniFlow",
+        "soon": true,
+        "label": "ГРАФІКИ ПЕРСОНАЛУ",
+        "description": "Планування змін для невеликих команд: менеджер складає графік на місяць, а працівники бачать свої зміни й просять обмін або вихідний з телефона. У розробці.",
+        "points": [
+          "Графік змін на місяць",
+          "Запити на обмін змінами",
+          "Запити на вихідні",
+          "Облік відпрацьованих годин"
+        ]
+      },
+      {
+        "number": "03",
+        "name": "KADEX Menu",
+        "label": "ОНЛАЙН-МЕНЮ ДЛЯ РЕСТОРАНІВ",
+        "tagline": "Ваше меню в телефоні гостя, замовлення одразу у ваш WhatsApp",
+        "description": "Для піцерій, ресторанів і кафе. Гість сканує QR-код, переглядає меню й надсилає замовлення: воно приходить вам у WhatsApp уже написаним. Менше помилок по телефону й менше стресу в години пік. Усе налаштовуємо за вас.",
+        "points": [
+          "Меню з фото, цінами й алергенами",
+          "QR-код для столиків, винесення й флаєрів",
+          "Замовлення приходить готовим повідомленням у WhatsApp",
+          "Італійською та англійською, ціни легко оновити"
+        ],
+        "pricing": "Від €150 разово за запуск · Хостинг і оновлення від €15/міс",
+        "cta": {
+          "label": "Хочу своє меню",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
+        }
+      }
+    ]
   },
-  it: {
-    productsTitle: "DATI B2B",
-    productsDesc: "Database aziendali verificati creati per le aziende che necessitano di informazioni affidabili per vendite, prospezione ed espansione.",
-    solutionsTitle: "CREATO PER IL BUSINESS REALE.",
-    whatWeBuild: "01 / COSA COSTRUIAMO",
-    whatWeBuildTitle: "La tecnologia dovrebbe semplificare il business, non complicarlo.",
-    whatWeBuildDesc: "KADEX riunisce prodotti di dati e soluzioni di automazione aziendale sotto un unico marchio tecnologico.",
-    productsSection: "02 / PRODOTTI",
-    solutionsSection: "03 / SOLUZIONI DI AUTOMAZIONE",
-    aboutSection: "04 / KADEX & SOCIAL",
-    aboutTitle: "UN MARCHIO. SOLUZIONI MULTIPLE.",
-    aboutDesc: "KADEX è un marchio tecnologico focalizzato su soluzioni aziendali pratiche.",
-    dataLabel: "DATI",
-    dataSub: "PRODOTTI B2B VERIFICATI",
-    automationLabel: "AUTOMAZIONE",
-    automationSub: "SOFTWARE AZIENDALE",
-    connectTitle: "CANALI E SOCIAL",
-    connectDesc: "Segui il fondatore e i progetti.",
-    ctaHeader: "KADEX / INIZIA",
-    ctaTitle: "CREA CON INTELLIGENZA.",
-    navProducts: "PRODOTTI",
-    navSolutions: "SOLUZIONI",
-    navAbout: "CHI SIAMO",
-    navContact: "CONTATTI",
-    viewDatabase: "VEDI DATABASE",
-    selectLang: "SELEZIONA LINGUA",
-    heroSub: "KADEX / TECNOLOGIA AZIENDALE",
-    heroDesc: "KADEX crea tecnologia pratica per le aziende moderne — database B2B verificati e soluzioni di automazione.",
-    exploreBtn: "ESPLORA KADEX",
-    productsList: [
-      {
-        title: "Database Logistica Polonia",
-        description: "Aziende B2B verificate nei settori di trasporto, spedizioni e logistica in Polonia.",
-        meta: "250 AZIENDE · TELEFONO · SITO",
-        category: "DATI B2B",
-        image: "https://images.unsplash.com/photo-1586528116493-da8b8f7f4d2d?auto=format&fit=crop&w=1400&q=85",
-        href: "mailto:hello@kadex.vip?subject=Poland%20Logistics%20Database%20-%20request%20sample%20%26%20price",
-      },
-      {
-        title: "Database Aziendali B2B",
-        description: "Database aziendali specifici per team di vendita e agenzie.",
-        meta: "DATI AZIENDALI VERIFICATI",
-        category: "PRODOTTI DATI",
-        image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=85",
-        href: "mailto:hello@kadex.vip?subject=B2B%20Database%20-%20request",
-      },
+  "it": {
+    "heroSub": "KADEX / STRUMENTI PER PICCOLE IMPRESE",
+    "heroTitle": [
+      "DATI.",
+      "MENU.",
+      "AUTOMAZIONE."
     ],
-    solutionsList: [
+    "heroDesc": "Strumenti pratici per le piccole imprese. Disponibili oggi: un elenco di 250 aziende di logistica in Polonia a 49 € e menu digitali con ordini su WhatsApp per ristoranti.",
+    "exploreBtn": "COSA È DISPONIBILE",
+    "whatWeBuild": "01 / COSA FACCIAMO",
+    "whatWeBuildTitle": "Meno telefonate e lavoro manuale, più tempo per la tua attività.",
+    "whatWeBuildDesc": "KADEX realizza strumenti semplici e pronti all'uso: elenchi di aziende per le vendite, menu digitali per ristoranti e automazione dei compiti ripetitivi. Il prezzo è chiaro fin dall'inizio e il risultato si usa subito.",
+    "productsSection": "02 / DATI",
+    "productsTitle": "DATABASE B2B",
+    "productsDesc": "Elenchi di aziende reali per team di vendita, agenzie e chi entra in un nuovo mercato. Raccolti da elenchi aziendali pubblici e ripuliti dai duplicati.",
+    "buyLabel": "ACQUISTA DATABASE — 49 €",
+    "sampleLabel": "CAMPIONE GRATUITO",
+    "viewDatabase": "CHIEDI UN PREVENTIVO",
+    "solutionsSection": "03 / SOLUZIONI",
+    "solutionsTitle": "STRUMENTI CHE FANNO IL LAVORO RIPETITIVO.",
+    "soonLabel": "IN ARRIVO",
+    "notifyLabel": "Avvisami al lancio",
+    "aboutSection": "04 / CHI SIAMO",
+    "aboutTitle": "UN MARCHIO. STRUMENTI CONCRETI.",
+    "aboutDesc": "KADEX è un piccolo marchio indipendente fondato da Andrii Kolotylo. Creiamo strumenti che si spiegano in una frase e si vendono a un prezzo chiaro. Per ogni prodotto indichiamo onestamente se è già disponibile o ancora in sviluppo.",
+    "dataLabel": "DATI",
+    "dataSub": "LISTE B2B PRONTE",
+    "automationLabel": "MENU E AUTOMAZIONE",
+    "automationSub": "PER PICCOLE IMPRESE",
+    "connectTitle": "SEGUI KADEX",
+    "ctaHeader": "KADEX / CONTATTI",
+    "ctaTitle": "PARLIAMONE.",
+    "ctaDesc": "Domande su un database o su un menu per il tuo locale? Scrivici, di solito rispondiamo entro un giorno.",
+    "navProducts": "PRODOTTI",
+    "navSolutions": "SOLUZIONI",
+    "navAbout": "CHI SIAMO",
+    "navContact": "CONTATTI",
+    "selectLang": "SELEZIONA LINGUA",
+    "productsList": [
       {
-        number: "01",
-        name: "ReplyAI",
-        label: "COMUNICAZIONE CLIENTI",
-        description: "Comunicazione potenziata dall'IA per piccole imprese. Si connette a Instagram e risponde automaticamente.",
-        points: ["Integrazione Instagram", "Risposte automatiche", "Conversazioni IA", "Per piccole imprese"],
+        "title": "Database Logistica Polonia",
+        "description": "250 aziende di trasporto, spedizioni, magazzini e logistica in tutta la Polonia. Un elenco pronto per chiamate commerciali e ricerca di partner.",
+        "details": "Campi: azienda, telefono, sito, categoria, città, indirizzo · Foglio di calcolo entro 24 ore · Pagamento unico con Stripe",
+        "meta": "250 AZIENDE · TELEFONO · SITO · CITTÀ",
+        "category": "DISPONIBILE",
+        "image": "https://images.unsplash.com/photo-1586528116493-da8b8f7f4d2d?auto=format&fit=crop&w=1400&q=85",
+        "href": "mailto:hello@kadex.vip?subject=Poland%20Logistics%20Database%20-%20campione%20gratuito"
       },
       {
-        number: "02",
-        name: "TurniFlow",
-        label: "AUTOMAZIONE PERSONALE",
-        description: "Sistema di automazione interna per la gestione di turni, ferie e orari dei dipendenti.",
-        points: ["Pianificazione turni", "Scambio turni", "Gestione ferie", "Ore lavorate", "Contatti dipendenti"],
-      },
-      {
-        number: "03",
-        name: "KADEX Menu",
-        label: "MENU DIGITALI PER RISTORANTI",
-        tagline: "Menu online, QR code e ordini su WhatsApp per il tuo locale",
-        description: "Un menu digitale per pizzerie, trattorie e ristoranti. Il cliente inquadra il QR code, sceglie dal telefono e l'ordine vi arriva già scritto su WhatsApp: niente errori al telefono e meno tempo perso nelle ore di punta.",
-        points: ["Menu online con foto, prezzi e allergeni", "QR code per tavoli, asporto e volantini", "Gli ordini arrivano come messaggio WhatsApp già pronto", "Menu in italiano e inglese, prezzi facili da aggiornare"],
-        pricing: "Da 150 € una tantum · Hosting e aggiornamenti da 15 €/mese",
-        cta: { label: "Voglio il mio menu", href: "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20richiesta" },
-      },
+        "title": "Database B2B su richiesta",
+        "description": "Ti serve un altro settore o un'altra zona? Scrivici cosa cerchi. Verifichiamo cosa si può raccogliere e ti confermiamo prezzo e tempi prima di iniziare.",
+        "meta": "IL TUO SETTORE · I TUOI CRITERI",
+        "category": "SU RICHIESTA",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=85",
+        "href": "mailto:hello@kadex.vip?subject=Custom%20B2B%20Database%20-%20richiesta"
+      }
     ],
+    "solutionsList": [
+      {
+        "number": "01",
+        "name": "ReplyAI",
+        "soon": true,
+        "label": "RISPOSTE AUTOMATICHE SU INSTAGRAM",
+        "description": "Un assistente per l'Instagram della tua attività: risponderà alle domande più comuni dei clienti (prezzi, orari, disponibilità) quando sei occupato. In sviluppo.",
+        "points": [
+          "Risposte nei messaggi diretti",
+          "Risposte basate sui tuoi prezzi e informazioni",
+          "Le conversazioni restano sotto il tuo controllo",
+          "Pensato per piccole imprese"
+        ]
+      },
+      {
+        "number": "02",
+        "name": "TurniFlow",
+        "soon": true,
+        "label": "TURNI DEL PERSONALE",
+        "description": "Pianificazione dei turni per piccoli team: il responsabile crea il calendario del mese, i dipendenti vedono i propri turni e chiedono cambi o giorni liberi dal telefono. In sviluppo.",
+        "points": [
+          "Turni mensili",
+          "Richieste di cambio turno",
+          "Richieste di giorni liberi",
+          "Riepilogo ore lavorate"
+        ]
+      },
+      {
+        "number": "03",
+        "name": "KADEX Menu",
+        "label": "MENU DIGITALI PER RISTORANTI",
+        "tagline": "Il tuo menu sul telefono del cliente, gli ordini direttamente sul tuo WhatsApp",
+        "description": "Per pizzerie, trattorie e ristoranti. Il cliente inquadra il QR code, sfoglia il menu e invia l'ordine: vi arriva su WhatsApp già scritto. Meno errori al telefono e meno stress nelle ore di punta. Alla configurazione pensiamo noi.",
+        "points": [
+          "Menu con foto, prezzi e allergeni",
+          "QR code per tavoli, asporto e volantini",
+          "Gli ordini arrivano come messaggio WhatsApp già pronto",
+          "In italiano e inglese, prezzi facili da aggiornare"
+        ],
+        "pricing": "Da 150 € una tantum per l'attivazione · Hosting e aggiornamenti da 15 €/mese",
+        "cta": {
+          "label": "Voglio il mio menu",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20richiesta"
+        }
+      }
+    ]
   },
-  pl: {
-    productsTitle: "DANE B2B",
-    productsDesc: "Zweryfikowane bazy danych dla firm poszukujących rzetelnych informacji do sprzedaży.",
-    solutionsTitle: "STWORZONE DLA BIZNESU.",
-    whatWeBuild: "01 / CO TWORZYMY",
-    whatWeBuildTitle: "Technologia powinna upraszczać biznes, a nie go komplikować.",
-    whatWeBuildDesc: "KADEX łączy produkty danych i automatyzację pod jedną marką.",
-    productsSection: "02 / PRODUKTY",
-    solutionsSection: "03 / ROZWIĄZANIA",
-    aboutSection: "04 / KADEX I MEDIA",
-    aboutTitle: "JEDNA MARKA. WIELE ROZWIĄZAŃ.",
-    aboutDesc: "KADEX to marka skupiona na praktycznych rozwiązaniach.",
-    dataLabel: "DANE",
-    dataSub: "ZWERYFIKOWANE PRODUKTY",
-    automationLabel: "AUTOMATYZACJA",
-    automationSub: "OPROGRAMOWANIE",
-    ctaHeader: "KADEX / ROZPOCZNIJ",
-    ctaTitle: "BUDUJ MĄDRZIEj.",
-    navProducts: "PRODUKTY",
-    navSolutions: "ROZWIĄZANIA",
-    navAbout: "O NAS",
-    navContact: "KONTAKT",
-    viewDatabase: "ZOBACZ BAZĘ",
-    selectLang: "WYBIERZ JĘZYK",
-    heroSub: "KADEX / TECHNOLOGIA BIZNESOWA",
-    heroDesc: "KADEX tworzy praktyczne technologie dla nowoczesnych firm.",
-    exploreBtn: "ODKRYJ KADEX",
-    productsList: [
-      {
-        title: "Baza Logistyczna Polska",
-        description: "Zweryfikowane firmy B2B z branży transportowej i logistycznej w Polsce.",
-        meta: "250 FIRM · TELEFON · STRONA WWW",
-        category: "DANE B2B",
-        image: "https://images.unsplash.com/photo-1586528116493-da8b8f7f4d2d?auto=format&fit=crop&w=1400&q=85",
-        href: "mailto:hello@kadex.vip?subject=Poland%20Logistics%20Database%20-%20request%20sample%20%26%20price",
-      },
-      {
-        title: "Bazy Firm B2B",
-        description: "Branżowe bazy danych dla zespołów sprzedaży.",
-        meta: "ZWERYFIKOWANE DANE",
-        category: "PRODUKTY DANYCH",
-        image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=85",
-        href: "mailto:hello@kadex.vip?subject=B2B%20Database%20-%20request",
-      },
+  "pl": {
+    "heroSub": "KADEX / NARZĘDZIA DLA MAŁYCH FIRM",
+    "heroTitle": [
+      "DANE.",
+      "MENU.",
+      "AUTOMATYZACJA."
     ],
-    solutionsList: [
+    "heroDesc": "Praktyczne narzędzia dla małych firm. Dostępne już teraz: baza 250 firm logistycznych w Polsce za 49 € oraz menu online z zamówieniami przez WhatsApp dla restauracji.",
+    "exploreBtn": "CO JEST DOSTĘPNE",
+    "whatWeBuild": "01 / CO ROBIMY",
+    "whatWeBuildTitle": "Mniej telefonów i ręcznej pracy, więcej czasu na biznes.",
+    "whatWeBuildDesc": "KADEX tworzy proste, gotowe narzędzia: listy firm do sprzedaży, menu online dla restauracji i automatyzację powtarzalnych zadań. Cenę znasz od początku, a z efektu korzystasz od razu.",
+    "productsSection": "02 / DANE",
+    "productsTitle": "BAZY B2B",
+    "productsDesc": "Listy prawdziwych firm dla zespołów sprzedaży, agencji i wszystkich, którzy wchodzą na nowy rynek. Zebrane z publicznych katalogów firm i oczyszczone z duplikatów.",
+    "buyLabel": "KUP BAZĘ — 49 €",
+    "sampleLabel": "DARMOWA PRÓBKA",
+    "viewDatabase": "ZAPYTAJ O CENĘ",
+    "solutionsSection": "03 / ROZWIĄZANIA",
+    "solutionsTitle": "NARZĘDZIA, KTÓRE PRZEJMUJĄ RUTYNĘ.",
+    "soonLabel": "WKRÓTCE",
+    "notifyLabel": "Powiadom mnie o starcie",
+    "aboutSection": "04 / O KADEX",
+    "aboutTitle": "JEDNA MARKA. PRAKTYCZNE NARZĘDZIA.",
+    "aboutDesc": "KADEX to mała, niezależna marka. Założyciel: Andrii Kolotylo. Tworzymy narzędzia, które da się wyjaśnić jednym zdaniem i sprzedać po jasnej cenie. Przy każdym produkcie uczciwie piszemy, czy jest już dostępny, czy jeszcze w przygotowaniu.",
+    "dataLabel": "DANE",
+    "dataSub": "GOTOWE BAZY B2B",
+    "automationLabel": "MENU I AUTOMATYZACJA",
+    "automationSub": "DLA MAŁYCH FIRM",
+    "connectTitle": "KADEX W MEDIACH",
+    "ctaHeader": "KADEX / KONTAKT",
+    "ctaTitle": "POROZMAWIAJMY.",
+    "ctaDesc": "Pytania o bazę lub menu dla Twojego lokalu? Napisz do nas, zwykle odpowiadamy w ciągu dnia.",
+    "navProducts": "PRODUKTY",
+    "navSolutions": "ROZWIĄZANIA",
+    "navAbout": "O NAS",
+    "navContact": "KONTAKT",
+    "selectLang": "WYBIERZ JĘZYK",
+    "productsList": [
       {
-        number: "01",
-        name: "ReplyAI",
-        label: "KOMUNIKACJA Z KLIENTEM",
-        description: "Automatyczna obsługa klientów na Instagramie za pomocą sztucznej inteligencji.",
-        points: ["Integracja z Instagram", "Automatyczne odpowiedzi", "Rozmowy AI", "Dla małych firm"],
+        "title": "Baza Logistyczna Polska",
+        "description": "250 firm z branży transportu, spedycji, magazynowania i logistyki w całej Polsce. Gotowa lista do zimnych telefonów i szukania partnerów.",
+        "details": "Pola: firma, telefon, strona, kategoria, miasto, adres · Arkusz w ciągu 24 h · Jednorazowa płatność przez Stripe",
+        "meta": "250 FIRM · TELEFON · STRONA · MIASTO",
+        "category": "DOSTĘPNE",
+        "image": "https://images.unsplash.com/photo-1586528116493-da8b8f7f4d2d?auto=format&fit=crop&w=1400&q=85",
+        "href": "mailto:hello@kadex.vip?subject=Poland%20Logistics%20Database%20-%20darmowa%20probka"
       },
       {
-        number: "02",
-        name: "TurniFlow",
-        label: "AUTOMATYZACJA PRACY",
-        description: "System zarządzania grafikami, zmianami i czasem pracy pracowników.",
-        points: ["Grafiki miesięczne", "Wymiana zmian", "Zarządzanie urlopami", "Przepracowane godziny", "Kontakty"],
-      },
-      {
-        number: "03",
-        name: "KADEX Menu",
-        label: "MENU ONLINE DLA RESTAURACJI",
-        tagline: "Menu online, kod QR i zamówienia przez WhatsApp dla Twojego lokalu",
-        description: "Cyfrowe menu dla pizzerii, trattorii i restauracji. Gość skanuje kod QR, wybiera dania w telefonie, a zamówienie trafia do Ciebie gotowe na WhatsApp: bez pomyłek przez telefon i mniej straconego czasu w godzinach szczytu.",
-        points: ["Menu online ze zdjęciami, cenami i alergenami", "Kod QR na stoliki, na wynos i na ulotki", "Zamówienia przychodzą jako gotowa wiadomość WhatsApp", "Menu po włosku i angielsku, łatwa zmiana cen"],
-        pricing: "Od 150 € jednorazowo · Hosting i aktualizacje od 15 €/miesiąc",
-        cta: { label: "Chcę swoje menu", href: "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20zapytanie" },
-      },
+        "title": "Bazy B2B na zamówienie",
+        "description": "Potrzebujesz innej branży lub regionu? Napisz, czego szukasz. Sprawdzimy, co da się zebrać, i potwierdzimy cenę oraz termin przed rozpoczęciem pracy.",
+        "meta": "TWOJA BRANŻA · TWOJE KRYTERIA",
+        "category": "NA ZAMÓWIENIE",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=85",
+        "href": "mailto:hello@kadex.vip?subject=Custom%20B2B%20Database%20-%20zapytanie"
+      }
     ],
-  },
+    "solutionsList": [
+      {
+        "number": "01",
+        "name": "ReplyAI",
+        "soon": true,
+        "label": "AUTOODPOWIEDZI NA INSTAGRAMIE",
+        "description": "Asystent dla firmowego Instagrama: będzie odpowiadał na typowe pytania klientów (ceny, godziny otwarcia, dostępność), gdy jesteś zajęty. W przygotowaniu.",
+        "points": [
+          "Odpowiedzi w wiadomościach prywatnych",
+          "Odpowiedzi na podstawie Twoich cen i informacji",
+          "Kontrola nad rozmowami zostaje u Ciebie",
+          "Dla małych firm"
+        ]
+      },
+      {
+        "number": "02",
+        "name": "TurniFlow",
+        "soon": true,
+        "label": "GRAFIKI PRACOWNIKÓW",
+        "description": "Planowanie zmian dla małych zespołów: kierownik układa grafik na miesiąc, a pracownicy widzą swoje zmiany i proszą o zamianę lub wolne z telefonu. W przygotowaniu.",
+        "points": [
+          "Miesięczny grafik zmian",
+          "Prośby o zamianę zmian",
+          "Prośby o dni wolne",
+          "Podsumowanie przepracowanych godzin"
+        ]
+      },
+      {
+        "number": "03",
+        "name": "KADEX Menu",
+        "label": "MENU ONLINE DLA RESTAURACJI",
+        "tagline": "Twoje menu w telefonie gościa, zamówienia prosto na Twój WhatsApp",
+        "description": "Dla pizzerii, restauracji i kawiarni. Gość skanuje kod QR, przegląda menu i wysyła zamówienie: trafia ono na Twój WhatsApp już spisane. Mniej pomyłek przez telefon i mniej stresu w godzinach szczytu. Wszystko konfigurujemy za Ciebie.",
+        "points": [
+          "Menu ze zdjęciami, cenami i alergenami",
+          "Kod QR na stoliki, na wynos i na ulotki",
+          "Zamówienia przychodzą jako gotowa wiadomość WhatsApp",
+          "Po włosku i angielsku, łatwa zmiana cen"
+        ],
+        "pricing": "Od 150 € jednorazowo za uruchomienie · Hosting i aktualizacje od 15 €/miesiąc",
+        "cta": {
+          "label": "Chcę swoje menu",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20zapytanie"
+        }
+      }
+    ]
+  }
 };
 
 function getT(lang: string) {
@@ -313,19 +435,15 @@ const languagesList = [
   { code: "en", label: "English" },
   { code: "it", label: "Italiano" },
   { code: "uk", label: "Українська" },
-  { code: "es", label: "Español" },
-  { code: "de", label: "Deutsch" },
-  { code: "fr", label: "Français" },
   { code: "pl", label: "Polski" },
-  { code: "pt", label: "Português" },
-  { code: "nl", label: "Nederlands" },
-  { code: "el", label: "Ελληνικά" },
-  { code: "ro", label: "Română" },
-  { code: "cs", label: "Čeština" },
-  { code: "sv", label: "Svenska" },
-  { code: "ja", label: "日本語" },
-  { code: "zh", label: "中文" },
   { code: "ru", label: "Русский" }, // Тригер блокування
+];
+
+const headerLangs = [
+  { code: "en", label: "EN" },
+  { code: "it", label: "IT" },
+  { code: "uk", label: "UA" },
+  { code: "pl", label: "PL" },
 ];
 
 export default function Home() {
@@ -344,7 +462,7 @@ export default function Home() {
       setCurrentLang(savedLang);
     } else {
       const browserLang = navigator.language ? navigator.language.slice(0, 2).toLowerCase() : "en";
-      if (["uk", "it", "en", "es", "de", "fr", "pl", "pt", "nl"].includes(browserLang)) {
+      if (["uk", "it", "en", "pl"].includes(browserLang)) {
         setCurrentLang(browserLang);
         localStorage.setItem("selected_lang", browserLang);
       } else {
@@ -364,6 +482,7 @@ export default function Home() {
   };
 
   const t = getT(currentLang);
+  const uiLang = translations[currentLang] ? currentLang : "en";
 
   if (isBlocked) {
     return (
@@ -399,7 +518,7 @@ export default function Home() {
             </div>
           </a>
 
-          <div className="flex items-center gap-6">
+          <div className="flex items-center gap-3 sm:gap-6">
             <nav className="hidden items-center gap-10 md:flex">
               <a href="#products" className="text-[12px] tracking-[0.12em] text-white/60 transition hover:text-white">{t.navProducts}</a>
               <a href="#solutions" className="text-[12px] tracking-[0.12em] text-white/60 transition hover:text-white">{t.navSolutions}</a>
@@ -407,15 +526,18 @@ export default function Home() {
               <a href="#contact" className="border border-white/20 px-5 py-3 text-[11px] tracking-[0.14em] transition hover:border-white/50">{t.navContact}</a>
             </nav>
 
-            <div className="flex items-center gap-1 border border-white/25 px-3 py-2 text-[11px] tracking-[0.12em] bg-white/[0.02]">
-              <span className="uppercase text-[#d7c6a5] font-medium">{currentLang}</span>
-              <span className="text-white/30">/</span>
-              <button
-                onClick={() => handleLanguageChange(currentLang === 'en' ? 'uk' : 'en')}
-                className="uppercase text-white/60 transition hover:text-white"
-              >
-                {currentLang === 'en' ? 'UA' : 'EN'}
-              </button>
+            <div className="flex items-center gap-1 border border-white/25 px-2 py-2 text-[10px] sm:px-3 sm:text-[11px] tracking-[0.12em] bg-white/[0.02]">
+              {headerLangs.map((l, idx) => (
+                <span key={l.code} className="flex items-center gap-1">
+                  {idx > 0 && <span className="text-white/20">/</span>}
+                  <button
+                    onClick={() => handleLanguageChange(l.code)}
+                    className={`uppercase transition ${uiLang === l.code ? "font-medium text-[#d7c6a5]" : "text-white/60 hover:text-white"}`}
+                  >
+                    {l.label}
+                  </button>
+                </span>
+              ))}
             </div>
 
             <button onClick={() => setMenuOpen(!menuOpen)} className="md:hidden" aria-label="Open menu">
@@ -445,7 +567,7 @@ export default function Home() {
         <div className="absolute inset-0">
           <img
             src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2200&q=90"
-            alt="Modern business office"
+            alt=""
             className="h-full w-full object-cover opacity-45"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#111211] via-[#111211]/90 to-[#111211]/35" />
@@ -458,12 +580,12 @@ export default function Home() {
             <span className="text-[10px] tracking-[0.3em] text-[#d7c6a5]">{t.heroSub}</span>
           </div>
 
-          <h1 className="max-w-[1050px] text-[clamp(4rem,9vw,9rem)] font-semibold leading-[0.82] tracking-[-0.07em]">
-            DATA.
+          <h1 className="max-w-[1050px] text-[clamp(2.75rem,11vw,9rem)] font-semibold leading-[0.82] tracking-[-0.07em]">
+            {t.heroTitle[0]}
             <br />
-            <span className="text-[#d7c6a5]">AUTOMATION.</span>
+            <span className="text-[#d7c6a5]">{t.heroTitle[1]}</span>
             <br />
-            BUSINESS.
+            {t.heroTitle[2]}
           </h1>
 
           <div className="mt-12 flex max-w-[650px] flex-col gap-8 md:flex-row md:items-end">
@@ -524,10 +646,16 @@ export default function Home() {
                 </div>
                 <div className="p-6 md:p-8">
                   <p className="max-w-[600px] text-sm leading-7 text-white/50">{product.description}</p>
+                  {product.details && (
+                    <p className="mt-4 max-w-[600px] text-xs leading-6 text-white/40">{product.details}</p>
+                  )}
                   {i === 0 ? (
-                    <div className="mt-8 flex flex-wrap items-center gap-4">
+                    <div className="mt-8 flex flex-wrap items-center gap-5">
                       <a href={PAYMENT_LINKS.plFull} target="_blank" rel="noopener noreferrer" className="bg-[#d7c6a5] px-5 py-3 text-[11px] font-medium tracking-[0.14em] text-[#111211] transition hover:bg-white">
-                        BUY DATABASE — €49
+                        {t.buyLabel}
+                      </a>
+                      <a href={product.href} className="inline-flex items-center gap-2 border-b border-white/20 pb-1 text-[10px] tracking-[0.18em] text-white/60 transition hover:border-[#d7c6a5] hover:text-[#d7c6a5]">
+                        {t.sampleLabel} <span>↗</span>
                       </a>
                     </div>
                   ) : (
@@ -557,8 +685,13 @@ export default function Home() {
               <article key={solution.name} className="grid gap-10 py-12 md:grid-cols-[100px_1fr_1.2fr] md:py-16">
                 <div className="text-sm text-white/30">{solution.number}</div>
                 <div>
-                  <span className="text-[9px] tracking-[0.2em] text-[#d7c6a5]">{solution.label}</span>
-                  <h3 className="mt-4 text-4xl font-medium tracking-[-0.05em] md:text-5xl">{solution.name}</h3>
+                  <div className="flex flex-wrap items-center gap-3">
+                    <span className="text-[9px] tracking-[0.2em] text-[#d7c6a5]">{solution.label}</span>
+                    {solution.soon && (
+                      <span className="border border-white/25 px-2 py-1 text-[9px] tracking-[0.2em] text-white/70">{t.soonLabel}</span>
+                    )}
+                  </div>
+                  <h3 className={`mt-4 text-4xl font-medium tracking-[-0.05em] md:text-5xl ${solution.soon ? "text-white/60" : ""}`}>{solution.name}</h3>
                   {solution.tagline && (
                     <p className="mt-4 max-w-[320px] text-sm leading-6 text-white/70">{solution.tagline}</p>
                   )}
@@ -575,6 +708,11 @@ export default function Home() {
                   </div>
                   {solution.pricing && (
                     <p className="mt-8 text-[11px] tracking-[0.14em] text-[#d7c6a5]">{solution.pricing}</p>
+                  )}
+                  {solution.soon && (
+                    <a href={`mailto:hello@kadex.vip?subject=${encodeURIComponent(solution.name + " - launch")}`} className="mt-8 inline-flex items-center gap-2 border-b border-white/20 pb-1 text-[10px] tracking-[0.18em] text-white/60 transition hover:border-[#d7c6a5] hover:text-[#d7c6a5]">
+                      {t.notifyLabel} <span>↗</span>
+                    </a>
                   )}
                   {(solution.cta || solution.example) && (
                     <div className="mt-6 flex flex-wrap items-center gap-5">
@@ -609,13 +747,13 @@ export default function Home() {
           <div className="flex flex-col justify-between">
             <div>
               <p className="text-lg leading-8 text-white/60">{t.aboutDesc}</p>
-              <div className="mt-12 grid grid-cols-2 gap-8 border-t border-white/10 pt-8">
+              <div className="mt-12 grid grid-cols-2 gap-6 border-t border-white/10 pt-8">
                 <div>
-                  <div className="text-3xl font-medium">{t.dataLabel}</div>
+                  <div className="break-words text-2xl font-medium sm:text-3xl">{t.dataLabel}</div>
                   <div className="mt-2 text-[10px] tracking-[0.15em] text-white/35">{t.dataSub}</div>
                 </div>
                 <div>
-                  <div className="text-3xl font-medium">{t.automationLabel}</div>
+                  <div className="break-words text-2xl font-medium sm:text-3xl">{t.automationLabel}</div>
                   <div className="mt-2 text-[10px] tracking-[0.15em] text-white/35">{t.automationSub}</div>
                 </div>
               </div>
@@ -703,9 +841,11 @@ export default function Home() {
           <div className="grid gap-12 lg:grid-cols-[1fr_auto] lg:items-end">
             <div>
               <span className="text-[10px] tracking-[0.3em] opacity-60">{t.ctaHeader}</span>
-              <h2 className="mt-6 max-w-[900px] text-5xl font-medium tracking-[-0.06em] md:text-8xl">{t.ctaTitle}</h2>
+              <h2 className="mt-6 max-w-[900px] break-words text-4xl font-medium tracking-[-0.06em] sm:text-5xl md:text-8xl">{t.ctaTitle}</h2>
+              <p className="mt-6 max-w-[560px] text-sm leading-7 opacity-70">{t.ctaDesc}</p>
+              <a href="mailto:hello@kadex.vip" className="mt-4 inline-block border-b border-[#111211]/40 pb-1 text-base font-medium tracking-[0.04em] hover:border-[#111211]">hello@kadex.vip</a>
             </div>
-            <a href="mailto:hello@kadex.vip" className="flex h-20 w-20 shrink-0 items-center justify-center border border-[#111211]/30 text-2xl transition hover:bg-[#111211] hover:text-[#d7c6a5]">→</a>
+            <a href="mailto:hello@kadex.vip" aria-label="Email KADEX" className="flex h-20 w-20 shrink-0 items-center justify-center border border-[#111211]/30 text-2xl transition hover:bg-[#111211] hover:text-[#d7c6a5]">→</a>
           </div>
         </div>
       </section>

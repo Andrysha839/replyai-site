@@ -14,13 +14,13 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.kadex.vip"),
-  title: "KADEX — Verified B2B Data & Business Automation",
+  title: "KADEX — B2B Data & Digital Menus for Restaurants",
   description:
-    "KADEX builds verified B2B databases (250 Polish logistics, transport and freight companies) and AI automation for small businesses, including ReplyAI for Instagram.",
+    "KADEX: a ready-to-use database of 250 logistics companies in Poland (€49) and digital menus with QR code and WhatsApp ordering for restaurants.",
   openGraph: {
-    title: "KADEX — Verified B2B Data & Business Automation",
+    title: "KADEX — B2B Data & Digital Menus for Restaurants",
     description:
-      "Verified B2B databases and AI automation tools for small businesses.",
+      "Ready-to-use B2B databases and digital menus with WhatsApp ordering for small businesses.",
     url: "https://www.kadex.vip",
     siteName: "KADEX",
     type: "website",
