@@ -218,7 +218,7 @@ export default function Home() {
                   {(solution.cta || solution.example) && (
                     <div className="mt-6 flex flex-wrap items-center gap-5">
                       {solution.cta && (
-                        <a href="#request?service=menu" className="bg-[#d7c6a5] px-5 py-3 text-[11px] font-medium tracking-[0.14em] text-[#111211] transition hover:bg-white">
+                        <a href={solution.cta.href} className="bg-[#d7c6a5] px-5 py-3 text-[11px] font-medium tracking-[0.14em] text-[#111211] transition hover:bg-white">
                           {solution.cta.label}
                         </a>
                       )}

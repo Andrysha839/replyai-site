@@ -106,7 +106,25 @@ export const translations: Record<string, any> = {
         "pricing": "From €150 one-off setup · Hosting & updates from €15/month",
         "cta": {
           "label": "Get my menu",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
+          "href": "#request?service=menu"
+        }
+      },
+      {
+        "number": "04",
+        "name": "Google Business Profile",
+        "label": "GOOGLE BUSINESS PROFILE",
+        "tagline": "Get found on Google Maps.",
+        "description": "We set up or fix your restaurant's Google profile: photos, opening hours, categories, description, a link to your menu and replies to reviews. You stay the owner: you add us as a manager, no passwords needed.",
+        "points": [
+          "10–15 photos, correct hours and holidays",
+          "Categories and description in Italian",
+          "Link to your online menu and WhatsApp orders",
+          "Replies to recent reviews"
+        ],
+        "pricing": "From €50, one-time · €50 instead of €90 with KADEX Menu",
+        "cta": {
+          "label": "Request setup",
+          "href": "#request?service=google"
         }
       }
     ]
@@ -212,7 +230,25 @@ export const translations: Record<string, any> = {
         "pricing": "Від €150 разово за запуск · Хостинг і оновлення від €15/міс",
         "cta": {
           "label": "Хочу своє меню",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
+          "href": "#request?service=menu"
+        }
+      },
+      {
+        "number": "04",
+        "name": "Google-профіль закладу",
+        "label": "GOOGLE-ПРОФІЛЬ",
+        "tagline": "Вас знаходять на Google Maps.",
+        "description": "Налаштуємо або виправимо Google-профіль вашого закладу: фото, години роботи, категорії, опис, посилання на меню і відповіді на відгуки. Ви залишаєтесь власником: додаєте нас менеджером, без паролів.",
+        "points": [
+          "10–15 фото, правильні години і святкові дні",
+          "Категорії та опис італійською",
+          "Посилання на онлайн-меню і замовлення у WhatsApp",
+          "Відповіді на останні відгуки"
+        ],
+        "pricing": "Від 50 €, разово · З KADEX Menu 50 € замість 90 €",
+        "cta": {
+          "label": "Замовити налаштування",
+          "href": "#request?service=google"
         }
       }
     ]
@@ -318,7 +354,25 @@ export const translations: Record<string, any> = {
         "pricing": "Da 150 € una tantum per l'attivazione · Hosting e aggiornamenti da 15 €/mese",
         "cta": {
           "label": "Voglio il mio menu",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20richiesta"
+          "href": "#request?service=menu"
+        }
+      },
+      {
+        "number": "04",
+        "name": "Profilo Google dell'attività",
+        "label": "PROFILO GOOGLE",
+        "tagline": "Fatevi trovare su Google Maps.",
+        "description": "Configuriamo o sistemiamo il profilo Google del vostro locale: foto, orari, categorie, descrizione, link al menu e risposte alle recensioni. Restate voi i proprietari: ci aggiungete come gestori, senza password.",
+        "points": [
+          "10–15 foto, orari e festività corretti",
+          "Categorie e descrizione in italiano",
+          "Link al menu online e ordini su WhatsApp",
+          "Risposte alle recensioni recenti"
+        ],
+        "pricing": "Da 50 €, una tantum · Con KADEX Menu 50 € invece di 90 €",
+        "cta": {
+          "label": "Richiedi la configurazione",
+          "href": "#request?service=google"
         }
       }
     ]
@@ -424,7 +478,25 @@ export const translations: Record<string, any> = {
         "pricing": "Od 150 € jednorazowo za uruchomienie · Hosting i aktualizacje od 15 €/miesiąc",
         "cta": {
           "label": "Chcę swoje menu",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20zapytanie"
+          "href": "#request?service=menu"
+        }
+      },
+      {
+        "number": "04",
+        "name": "Profil firmy w Google",
+        "label": "PROFIL GOOGLE",
+        "tagline": "Dajcie się znaleźć w Mapach Google.",
+        "description": "Konfigurujemy lub poprawiamy profil Google Twojego lokalu: zdjęcia, godziny otwarcia, kategorie, opis, link do menu i odpowiedzi na opinie. Pozostajesz właścicielem: dodajesz nas jako menedżera, bez haseł.",
+        "points": [
+          "10–15 zdjęć, poprawne godziny i święta",
+          "Kategorie i opis po włosku",
+          "Link do menu online i zamówień przez WhatsApp",
+          "Odpowiedzi na ostatnie opinie"
+        ],
+        "pricing": "Od 50 €, jednorazowo · Z KADEX Menu 50 € zamiast 90 €",
+        "cta": {
+          "label": "Zamów konfigurację",
+          "href": "#request?service=google"
         }
       }
     ]
