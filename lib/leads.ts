@@ -129,7 +129,11 @@ export function leadKeyboard(lead: Lead): Keyboard {
     case "new":
       return [[{ text: "✅ Прийняти", callback_data: `a:${lead.id}` }, { text: "❌ Відхилити", callback_data: `r:${lead.id}` }], waBtn];
     case "accepted":
-      return [[{ text: "💳 Виставити рахунок", callback_data: `i:${lead.id}` }, ...waBtn], [{ text: "💰 Оплачено (вручну)", callback_data: `p:${lead.id}` }]];
+      return [
+        [{ text: "💳 Виставити рахунок", callback_data: `i:${lead.id}` }, ...waBtn],
+        ...(lead.product === "menu" ? [[{ text: "🔗 Створити пульт клієнта", callback_data: `cl:${lead.id}` }]] : []),
+        [{ text: "💰 Оплачено (вручну)", callback_data: `p:${lead.id}` }],
+      ];
     case "invoiced":
       return [[...(wa ? [{ text: "💬 Надіслати оплату у WhatsApp", url: wa }] : [])], [{ text: "💰 Оплачено (вручну)", callback_data: `p:${lead.id}` }]];
     case "paid":

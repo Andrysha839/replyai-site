@@ -19,6 +19,8 @@ export async function GET(req: Request) {
   await tg("setMyCommands", {
     commands: [
       { command: "leads", description: "Відкриті заявки" },
+      { command: "clients", description: "Клієнти Menu" },
+      { command: "new", description: "Новий клієнт Menu" },
       { command: "summary", description: "Зведення за добу" },
       { command: "help", description: "Довідка" },
     ],
