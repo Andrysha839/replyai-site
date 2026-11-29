@@ -121,7 +121,7 @@ export const translations: Record<string, any> = {
           "Link to your online menu and WhatsApp orders",
           "Replies to recent reviews"
         ],
-        "pricing": "From €50, one-time · €50 instead of €90 with KADEX Menu",
+        "pricing": "€50–90, one-time (€90 if the profile is created from scratch) · With KADEX Menu: always €50",
         "cta": {
           "label": "Request setup",
           "href": "#request?service=google"
@@ -245,7 +245,7 @@ export const translations: Record<string, any> = {
           "Посилання на онлайн-меню і замовлення у WhatsApp",
           "Відповіді на останні відгуки"
         ],
-        "pricing": "Від 50 €, разово · З KADEX Menu 50 € замість 90 €",
+        "pricing": "50–90 €, разово (90 €, якщо профіль створюємо з нуля) · З KADEX Menu: завжди 50 €",
         "cta": {
           "label": "Замовити налаштування",
           "href": "#request?service=google"
@@ -369,7 +369,7 @@ export const translations: Record<string, any> = {
           "Link al menu online e ordini su WhatsApp",
           "Risposte alle recensioni recenti"
         ],
-        "pricing": "Da 50 €, una tantum · Con KADEX Menu 50 € invece di 90 €",
+        "pricing": "50–90 €, una tantum (90 € se il profilo va creato da zero) · Con KADEX Menu: sempre 50 €",
         "cta": {
           "label": "Richiedi la configurazione",
           "href": "#request?service=google"
@@ -493,7 +493,7 @@ export const translations: Record<string, any> = {
           "Link do menu online i zamówień przez WhatsApp",
           "Odpowiedzi na ostatnie opinie"
         ],
-        "pricing": "Od 50 €, jednorazowo · Z KADEX Menu 50 € zamiast 90 €",
+        "pricing": "50–90 €, jednorazowo (90 €, jeśli profil tworzymy od zera) · Z KADEX Menu: zawsze 50 €",
         "cta": {
           "label": "Zamów konfigurację",
           "href": "#request?service=google"
