@@ -2,7 +2,7 @@
 import { kv, kvEnabled, kvGetJson, kvSetJson, zadd, zlatest, zrangeByScore } from "./kv";
 import { editMessage, esc, sendDocument, sendMessage, tgEnabled, type Keyboard } from "./telegram";
 
-export type Product = "menu" | "site" | "replyai" | "turniflow" | "data" | "other";
+export type Product = "menu" | "google" | "site" | "replyai" | "turniflow" | "data" | "other";
 export type LeadStatus = "new" | "accepted" | "rejected" | "invoiced" | "paid" | "done";
 export type LeadFile = { name: string; url?: string; data?: Blob; type?: string };
 
@@ -30,6 +30,7 @@ export type Lead = {
 
 export const PRODUCT_LABEL: Record<Product, string> = {
   menu: "KADEX Menu",
+  google: "Google-профіль",
   site: "Сайт-візитка",
   replyai: "ReplyAI",
   turniflow: "TurniFlow",
@@ -50,6 +51,7 @@ const STATUS_LABEL: Record<LeadStatus, string> = {
 const PAYMENT_LINKS: Partial<Record<Product, string | undefined>> = {
   data: process.env.STRIPE_LINK_DATA || "https://buy.stripe.com/4gM7sKdy31Og7yf4XgbZe00",
   menu: process.env.STRIPE_LINK_MENU,
+  google: process.env.STRIPE_LINK_GOOGLE,
   site: process.env.STRIPE_LINK_SITE,
   replyai: process.env.STRIPE_LINK_REPLYAI,
   turniflow: process.env.STRIPE_LINK_TURNIFLOW,

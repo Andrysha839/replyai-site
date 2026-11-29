@@ -18,7 +18,7 @@
 5. Напиши боту /start → він відповість chat id → додай TELEGRAM_CHAT_ID → Redeploy.
 6. Stripe → Developers → Webhooks → Add endpoint https://kadex.vip/api/stripe/webhook,
    подія checkout.session.completed → Signing secret у STRIPE_WEBHOOK_SECRET → Redeploy.
-7. (Пізніше) Payment Links для KADEX Menu / сайту → STRIPE_LINK_MENU, STRIPE_LINK_SITE.
+7. (Пізніше) Payment Links для KADEX Menu / сайту → STRIPE_LINK_MENU, STRIPE_LINK_SITE, STRIPE_LINK_GOOGLE.
    Для бази вже є посилання за замовчуванням.
 
 Без env-змінних код нічого не робить, сайт працює як раніше.
