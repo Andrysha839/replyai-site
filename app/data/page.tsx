@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import TelegramButton from "@/app/TelegramButton";
 import { PAYMENT_LINKS, translations, getT, headerLangs } from "../content";
 
 // Окрема сторінка B2B-баз (відкривається на replyai.vip)
@@ -136,6 +137,7 @@ export default function DataPage() {
           <h2 className="mt-6 text-4xl font-medium tracking-[-0.06em] sm:text-5xl md:text-7xl">{t.ctaTitle}</h2>
           <p className="mt-6 max-w-[560px] text-sm leading-7 opacity-70">{t.dataCta}</p>
           <a href="mailto:hello@kadex.vip" className="mt-4 inline-block border-b border-[#111211]/40 pb-1 text-base font-medium tracking-[0.04em] hover:border-[#111211]">hello@kadex.vip</a>
+              <div className="mt-6"><TelegramButton lang={currentLang} /></div>
         </div>
       </section>
 
