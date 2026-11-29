@@ -44,7 +44,7 @@ const T = {
     perMonth: "/mese",
     payToday: "Oggi paghi",
     payThen: "poi",
-    cancelAny: "Puoi disdire quando vuoi.",
+    cancelAny: "Puoi disdire quando vuoi, basta scriverci.",
     openMenu: "Apri il menu",
     // sezioni
     menuSec: "Foto del menu",
@@ -110,7 +110,7 @@ const T = {
     perMonth: "/month",
     payToday: "Today you pay",
     payThen: "then",
-    cancelAny: "Cancel anytime.",
+    cancelAny: "Cancel anytime, just message us.",
     openMenu: "Open the menu",
     menuSec: "Menu photos",
     menuEmpty: "No photos yet.",
