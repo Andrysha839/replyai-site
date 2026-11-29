@@ -5,6 +5,7 @@ import { CheckoutSession, stripe, stripeConfigured } from "@/lib/stripe";
 import { notifyClientAction } from "@/lib/portal";
 import { euros } from "@/lib/clients";
 import Portal from "./Portal";
+import { demoClient } from "./demo";
 
 export const metadata: Metadata = {
   title: "KADEX Menu — Area cliente",
@@ -20,6 +21,11 @@ export default async function ClientPage({
   searchParams: Promise<{ [key: string]: string | string[] | undefined }>;
 }) {
   const { token } = await params;
+  const sp0 = await searchParams;
+  if (token === "demo") {
+    // Демо без бази: kadex.vip/c/demo?s=review — показати власнику закладу, як це виглядає
+    return <Portal token="demo" client={demoClient(sp0.s)} justPaid={false} demo />;
+  }
   let client = await getClientByToken(token);
   if (!client) notFound();
 
