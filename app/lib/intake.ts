@@ -1,15 +1,18 @@
+import { notifyNewLead } from "@/lib/leads";
+
 // Заявки з сайту: єдина структура + канали доставки.
 // Канали вмикаються змінними середовища у Vercel (жодних ключів у коді):
-//   TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID  -> Telegram-пульт (тиждень 2)
+//   Telegram-пульт: через notifyNewLead() з lib/leads.ts (KADEX Bot, свої env)
 //   RESEND_API_KEY + LEAD_EMAIL_TO (+ LEAD_EMAIL_FROM) -> пошта
 //   LEAD_WEBHOOK_URL -> будь-який вебхук (напр. Google Apps Script -> таблиця)
 // Якщо жоден канал не налаштований, API повертає 503 і форма показує запасні контакти.
 
-export const SERVICES = ["menu", "replyai", "turniflow", "other"] as const;
+export const SERVICES = ["menu", "google", "replyai", "turniflow", "other"] as const;
 export type Service = (typeof SERVICES)[number];
 
 export const SERVICE_NAMES: Record<Service, string> = {
   menu: "KADEX Menu",
+  google: "Google Business Profile setup",
   replyai: "ReplyAI (waitlist)",
   turniflow: "TurniFlow (waitlist)",
   other: "Other",
@@ -52,33 +55,6 @@ export function leadText(l: Lead): string {
 
 type Notifier = { name: string; enabled: () => boolean; send: (l: Lead) => Promise<void> };
 
-const telegram: Notifier = {
-  name: "telegram",
-  enabled: () => !!(process.env.TELEGRAM_BOT_TOKEN && process.env.TELEGRAM_CHAT_ID),
-  async send(l) {
-    const base = `https://api.telegram.org/bot${process.env.TELEGRAM_BOT_TOKEN}`;
-    const chat = process.env.TELEGRAM_CHAT_ID!;
-    const wa = l.whatsapp.replace(/[^\d]/g, "");
-    const r = await fetch(`${base}/sendMessage`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        chat_id: chat,
-        text: leadText(l),
-        reply_markup: wa ? { inline_keyboard: [[{ text: "Написати у WhatsApp", url: `https://wa.me/${wa}` }]] } : undefined,
-      }),
-    });
-    if (!r.ok) throw new Error(`telegram ${r.status}`);
-    for (const f of l.files) {
-      const fd = new FormData();
-      fd.append("chat_id", chat);
-      fd.append("caption", `${l.id} · ${l.venue}`);
-      fd.append("document", new Blob([new Uint8Array(f.data)], { type: f.type }), f.name);
-      await fetch(`${base}/sendDocument`, { method: "POST", body: fd });
-    }
-  },
-};
-
 const email: Notifier = {
   name: "email",
   enabled: () => !!(process.env.RESEND_API_KEY && process.env.LEAD_EMAIL_TO),
@@ -115,15 +91,28 @@ const webhook: Notifier = {
   },
 };
 
-export const notifiers: Notifier[] = [telegram, email, webhook];
+export const notifiers: Notifier[] = [email, webhook];
 
 /** Надсилає заявку в усі ввімкнені канали. true, якщо хоча б один спрацював. */
 export async function deliverLead(l: Lead): Promise<{ delivered: boolean; configured: boolean }> {
   const active = notifiers.filter((n) => n.enabled());
-  if (!active.length) return { delivered: false, configured: false };
-  const results = await Promise.allSettled(active.map((n) => n.send(l)));
+  const tg = notifyNewLead({
+    product: l.service,
+    name: l.venue,
+    business: l.venue,
+    city: l.city,
+    phone: l.whatsapp,
+    message: l.note || undefined,
+    lang: l.lang,
+    files: l.files.map((f) => ({ name: f.name, type: f.type, data: new Blob([new Uint8Array(f.data)], { type: f.type }) })),
+  });
+  const [tgRes, ...results] = await Promise.allSettled([tg, ...active.map((n) => n.send(l))]);
+  if (tgRes.status === "rejected") console.error("[lead] telegram failed", l.id, tgRes.reason);
+  const tgOk = tgRes.status === "fulfilled" && tgRes.value !== null;
+  const configured = active.length > 0 || tgRes.status === "rejected" || tgOk;
+  if (!configured) return { delivered: false, configured: false };
   results.forEach((r, i) => {
     if (r.status === "rejected") console.error(`[lead] ${active[i].name} failed`, l.id, r.reason);
   });
-  return { delivered: results.some((r) => r.status === "fulfilled"), configured: true };
+  return { delivered: tgOk || results.some((r) => r.status === "fulfilled"), configured: true };
 }

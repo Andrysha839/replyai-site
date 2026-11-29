@@ -2,7 +2,7 @@
 import { kv, kvEnabled, kvGetJson, kvSetJson, zadd, zlatest, zrangeByScore } from "./kv";
 import { editMessage, esc, sendDocument, sendMessage, tgEnabled, type Keyboard } from "./telegram";
 
-export type Product = "menu" | "site" | "replyai" | "turniflow" | "data" | "other";
+export type Product = "menu" | "google" | "site" | "replyai" | "turniflow" | "data" | "other";
 export type LeadStatus = "new" | "accepted" | "rejected" | "invoiced" | "paid" | "done";
 export type LeadFile = { name: string; url?: string; data?: Blob; type?: string };
 
@@ -30,6 +30,7 @@ export type Lead = {
 
 export const PRODUCT_LABEL: Record<Product, string> = {
   menu: "KADEX Menu",
+  google: "Google-профіль",
   site: "Сайт-візитка",
   replyai: "ReplyAI",
   turniflow: "TurniFlow",
