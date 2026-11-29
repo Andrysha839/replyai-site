@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { translations, getT, languagesList, headerLangs } from "./content";
+import LeadForm, { WhatsAppFloat } from "./LeadForm";
 
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -79,7 +80,7 @@ export default function Home() {
             <nav className="hidden items-center gap-10 md:flex">
               <a href="#solutions" className="text-[12px] tracking-[0.12em] text-white/60 transition hover:text-white">{t.navSolutions}</a>
               <a href="#about" className="text-[12px] tracking-[0.12em] text-white/60 transition hover:text-white">{t.navAbout}</a>
-              <a href="#contact" className="border border-white/20 px-5 py-3 text-[11px] tracking-[0.14em] transition hover:border-white/50">{t.navContact}</a>
+              <a href="#request" className="border border-white/20 px-5 py-3 text-[11px] tracking-[0.14em] transition hover:border-white/50">{t.navContact}</a>
             </nav>
 
             <div className="flex items-center gap-1 border border-white/25 px-2 py-2 text-[10px] sm:px-3 sm:text-[11px] tracking-[0.12em] bg-white/[0.02]">
@@ -111,7 +112,7 @@ export default function Home() {
             <div className="flex flex-col gap-6">
               <a href="#solutions" onClick={() => setMenuOpen(false)}>{t.navSolutions}</a>
               <a href="#about" onClick={() => setMenuOpen(false)}>{t.navAbout}</a>
-              <a href="#contact" onClick={() => setMenuOpen(false)}>{t.navContact}</a>
+              <a href="#request" onClick={() => setMenuOpen(false)}>{t.navContact}</a>
             </div>
           </div>
         )}
@@ -210,14 +211,14 @@ export default function Home() {
                     <p className="mt-8 text-[11px] tracking-[0.14em] text-[#d7c6a5]">{solution.pricing}</p>
                   )}
                   {solution.soon && (
-                    <a href={`mailto:hello@kadex.vip?subject=${encodeURIComponent(solution.name + " - launch")}`} className="mt-8 inline-flex items-center gap-2 border-b border-white/20 pb-1 text-[10px] tracking-[0.18em] text-white/60 transition hover:border-[#d7c6a5] hover:text-[#d7c6a5]">
+                    <a href={`#request?service=${solution.name.toLowerCase()}`} className="mt-8 inline-flex items-center gap-2 border-b border-white/20 pb-1 text-[10px] tracking-[0.18em] text-white/60 transition hover:border-[#d7c6a5] hover:text-[#d7c6a5]">
                       {t.notifyLabel} <span>↗</span>
                     </a>
                   )}
                   {(solution.cta || solution.example) && (
                     <div className="mt-6 flex flex-wrap items-center gap-5">
                       {solution.cta && (
-                        <a href={solution.cta.href} className="bg-[#d7c6a5] px-5 py-3 text-[11px] font-medium tracking-[0.14em] text-[#111211] transition hover:bg-white">
+                        <a href="#request?service=menu" className="bg-[#d7c6a5] px-5 py-3 text-[11px] font-medium tracking-[0.14em] text-[#111211] transition hover:bg-white">
                           {solution.cta.label}
                         </a>
                       )}
@@ -320,6 +321,9 @@ export default function Home() {
         </div>
       </section>
 
+      {/* ================= LEAD FORM ================= */}
+      <LeadForm lang={uiLang} />
+
       {/* ================= CTA ================= */}
       <section id="contact" className="relative overflow-hidden border-t border-white/10 bg-[#d7c6a5] text-[#111211]">
         <div className="mx-auto max-w-[1400px] px-6 py-24 lg:px-10 lg:py-32">
@@ -406,6 +410,8 @@ export default function Home() {
 
         </div>
       </footer>
+
+      <WhatsAppFloat lang={uiLang} />
     </main>
   );
 }
