@@ -1,9 +1,11 @@
 import { adminChatId, answerCallback, sendMessage } from "@/lib/telegram";
 import { applyAction, latestLeads, leadKeyboard, PRODUCT_LABEL, renderLead, summaryText, type Action } from "@/lib/leads";
+import { kv, kvEnabled } from "@/lib/kv";
+import { replyToCustomer } from "@/lib/wa-shop";
 import { handleCustomerMessage, handleShopCallback, pickLang, sendCatalog, sendStart, type From } from "@/lib/shop";
 
 type Update = {
-  message?: { chat: { id: number; type?: string }; from?: From; text?: string; contact?: { phone_number: string } };
+  message?: { chat: { id: number; type?: string }; from?: From; text?: string; contact?: { phone_number: string }; reply_to_message?: { message_id: number } };
   callback_query?: { id: string; data?: string; from: From; message?: { chat: { id: number }; message_id: number } };
 };
 
@@ -13,6 +15,7 @@ const HELP = [
   "/summary — зведення за добу",
   "/shop — як бачать бот клієнти",
   "/id — chat id",
+  "↩️ Реплай на картку заявки — відповідь клієнту в WhatsApp/Telegram-бот",
   "",
   "Нові заявки з сайту й бота та оплати Stripe приходять сюди самі. Щоранку о 8:00 — зведення.",
 ].join("\n");
@@ -61,6 +64,15 @@ export async function POST(req: Request) {
     else if (cmd.startsWith("/")) await sendCatalog(chatId, pickLang(from.language_code));
     else await handleCustomerMessage(msg, chatId, from);
     return Response.json({ ok: true });
+  }
+
+  // Admin replied to a lead card / forwarded message: deliver the text to the customer's bot chat.
+  if (msg.reply_to_message && msg.text && !cmd.startsWith("/") && kvEnabled()) {
+    const leadId = await kv<string>("GET", `tgmsg:${msg.reply_to_message.message_id}`);
+    if (leadId) {
+      await sendMessage(await replyToCustomer(leadId, msg.text));
+      return Response.json({ ok: true });
+    }
   }
 
   // Admin.

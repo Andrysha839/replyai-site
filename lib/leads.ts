@@ -20,8 +20,9 @@ export type Lead = {
   message?: string;
   lang?: string;
   files?: { name: string; url?: string }[];
-  source: "form" | "stripe" | "telegram";
+  source: "form" | "stripe" | "telegram" | "whatsapp";
   tgChatId?: number;
+  waId?: string; // WhatsApp bot customer (digits with country code)
   tgUsername?: string;
   amount?: number; // cents
   currency?: string;
@@ -118,11 +119,13 @@ export function renderLead(lead: Lead) {
     lead.phone && `📱 ${esc(lead.phone)}`,
     lead.email && `✉️ ${esc(lead.email)}`,
     lead.source === "telegram" && `✈️ Telegram${lead.tgUsername ? ` @${esc(lead.tgUsername)}` : ""}`,
+    lead.waId && `🟢 WhatsApp-бот KADEX`,
     lead.message && `💬 ${esc(lead.message)}`,
     lead.amount != null && `💶 ${(lead.amount / 100).toFixed(2)} ${esc((lead.currency || "eur").toUpperCase())}`,
     lead.files?.length && `📎 файлів: ${lead.files.length}`,
     lead.invoiceUrl && `🔗 <a href="${esc(lead.invoiceUrl)}">посилання на оплату</a>`,
     `🕒 ${new Date(lead.createdAt).toLocaleString("uk-UA", { timeZone: "Europe/Rome" })}`,
+    (lead.waId || lead.tgChatId) && `<i>↩️ Відповідь реплаєм на цю картку піде клієнту в бот.</i>`,
   ];
   return lines.filter(Boolean).join("\n");
 }
@@ -139,7 +142,12 @@ export function leadKeyboard(lead: Lead): Keyboard {
     case "accepted":
       return [[{ text: "💳 Виставити рахунок", callback_data: `i:${lead.id}` }, ...waBtn], [{ text: "💰 Оплачено (вручну)", callback_data: `p:${lead.id}` }]];
     case "invoiced":
-      return [[...(wa ? [{ text: "💬 Надіслати оплату у WhatsApp", url: wa }] : [])], [{ text: "💰 Оплачено (вручну)", callback_data: `p:${lead.id}` }]];
+      return [
+        lead.waId || lead.tgChatId
+          ? [{ text: "📤 Надіслати оплату в бот", callback_data: `s:${lead.id}` }]
+          : [...(wa ? [{ text: "💬 Надіслати оплату у WhatsApp", url: wa }] : [])],
+        [{ text: "💰 Оплачено (вручну)", callback_data: `p:${lead.id}` }],
+      ];
     case "paid":
       return [[{ text: lead.product === "data" ? "📦 Базу надіслано" : "📦 Виконано", callback_data: `d:${lead.id}` }, ...waBtn]];
     default:
@@ -148,6 +156,11 @@ export function leadKeyboard(lead: Lead): Keyboard {
 }
 
 /** Re-render the lead's Telegram card in place. */
+/** Remember which lead a Telegram message belongs to, so Andrii can reply to it. */
+export async function linkTgMessage(messageId: number | undefined, leadId: string) {
+  if (messageId && kvEnabled()) await kv("SET", `tgmsg:${messageId}`, leadId, "EX", 60 * 60 * 24 * 30);
+}
+
 export async function refreshCard(lead: Lead) {
   if (lead.tgMessageId) await editMessage(lead.tgMessageId, renderLead(lead), leadKeyboard(lead));
 }
@@ -173,6 +186,7 @@ export async function notifyNewLead(input: NewLeadInput): Promise<Lead | null> {
   if (kvEnabled()) {
     await saveLead(lead);
     await zadd("leads", Date.now(), lead.id);
+    await linkTgMessage(lead.tgMessageId, lead.id);
   }
   for (const f of files ?? []) {
     try {
@@ -185,7 +199,7 @@ export async function notifyNewLead(input: NewLeadInput): Promise<Lead | null> {
   return lead;
 }
 
-export type Action = "a" | "r" | "i" | "p" | "d";
+export type Action = "a" | "r" | "i" | "p" | "d" | "s";
 
 /** Handles a button press. Returns a short toast text for Telegram. */
 export async function applyAction(action: Action, id: string): Promise<string> {
@@ -212,6 +226,8 @@ export async function applyAction(action: Action, id: string): Promise<string> {
     case "d":
       lead.status = "done";
       break;
+    case "s":
+      return (await import("./wa-shop")).sendInvoiceToCustomer(lead);
   }
   await saveLead(lead);
   await refreshCard(lead);
@@ -248,11 +264,13 @@ export async function recordPayment(p: {
       await refreshCard(lead);
       await sendMessage(`💰 <b>Оплачено</b> #${lead.id} · ${esc(lead.business || lead.name || "")} · ${((p.amount ?? 0) / 100).toFixed(2)} ${esc((p.currency || "eur").toUpperCase())}`);
     } else {
-      // Bought directly in the Telegram shop: first card for this order.
+      // Bought directly in a bot shop (Telegram or WhatsApp): first card for this order.
       const head = lead.product === "data" ? "\n⏰ Надіслати базу протягом 24 год." : "";
       lead.tgMessageId = (await sendMessage(renderLead(lead) + head, leadKeyboard(lead)))?.message_id;
+      await linkTgMessage(lead.tgMessageId, lead.id);
     }
     if (lead.tgChatId) await (await import("./shop")).notifyCustomerPaid(lead);
+    if (lead.waId) await (await import("./wa-shop")).notifyWaCustomerPaid(lead);
     await saveLead(lead);
   } else {
     lead = {
@@ -277,7 +295,7 @@ export async function recordPayment(p: {
       await zadd("leads", Date.now(), lead.id);
     }
   }
-  if (lead.source === "telegram" && kvEnabled()) await zadd("leads", Date.now(), lead.id);
+  if ((lead.source === "telegram" || lead.source === "whatsapp") && kvEnabled()) await zadd("leads", Date.now(), lead.id);
   if (kvEnabled()) await zadd("payments", Date.now(), lead.id);
 }
 
