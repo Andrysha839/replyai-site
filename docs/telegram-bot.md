@@ -4,7 +4,13 @@
 «Прийняти / Відхилити», «WhatsApp» (готовий текст італійською), «Виставити рахунок»
 (Stripe Payment Link з client_reference_id), «Оплачено» (автоматично через Stripe webhook
 або вручну), «Виконано». Оплати бази з сайту теж приходять карткою з нагадуванням «надіслати за 24 год».
-Щодня о 8:00 (Італія) — зведення. Команди: /leads, /summary, /help.
+Щодня о 8:00 (Італія) — зведення. Команди: /leads, /summary, /shop, /help.
+
+**Для клієнтів (будь-хто, будь-яка країна):** /start → каталог KADEX мовою Telegram (EN/UK/IT/PL):
+KADEX Menu, Google-профіль, база Польщі (купити одразу через Stripe), база під замовлення,
+ReplyAI і TurniFlow («Повідомити про запуск»). «Залишити заявку» → клієнт надсилає контакт або текст →
+картка приходить Андрію з кнопкою «Telegram». Після оплати клієнт отримує підтвердження в боті.
+На сайті зʼявляється кнопка «Відкрити в Telegram», коли задано NEXT_PUBLIC_TELEGRAM_BOT.
 
 ## Налаштування (один раз, ~10 хв)
 1. Telegram → @BotFather → /newbot → скопіюй токен.
@@ -15,7 +21,8 @@
    - TELEGRAM_WEBHOOK_SECRET — будь-який довгий рядок (лише латиниця/цифри)
    - CRON_SECRET — будь-який довгий рядок
 4. Redeploy. Відкрий https://kadex.vip/api/telegram/setup?secret=<TELEGRAM_WEBHOOK_SECRET>
-5. Напиши боту /start → він відповість chat id → додай TELEGRAM_CHAT_ID → Redeploy.
+5. Напиши боту /id → він відповість chat id → додай TELEGRAM_CHAT_ID і
+   NEXT_PUBLIC_TELEGRAM_BOT (імʼя бота без @) → Redeploy → ще раз відкрий посилання з кроку 4.
 6. Stripe → Developers → Webhooks → Add endpoint https://kadex.vip/api/stripe/webhook,
    подія checkout.session.completed → Signing secret у STRIPE_WEBHOOK_SECRET → Redeploy.
 7. (Пізніше) Payment Links для KADEX Menu / сайту → STRIPE_LINK_MENU, STRIPE_LINK_SITE, STRIPE_LINK_GOOGLE.
