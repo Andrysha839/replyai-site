@@ -1,7 +1,8 @@
 // Public side of the KADEX bot: anyone can browse products, buy via Stripe or leave a request.
+import { addEvent, clientUrl, createClient, saveClient } from "./clients";
 import { kv, kvEnabled } from "./kv";
 import { notifyNewLead, paymentUrl, saveLead, type Lead, type Product } from "./leads";
-import { esc, sendMessage, tg, type Keyboard } from "./telegram";
+import { esc, notifyAdmin, sendMessage, tg, type Keyboard } from "./telegram";
 
 export type Lang = "en" | "uk" | "it" | "pl";
 export const pickLang = (code?: string): Lang => {
@@ -109,10 +110,27 @@ const T = {
     it: "Ciao! Questo è <b>KADEX</b>: strumenti pratici per piccole attività. Scegli un prodotto per vedere i dettagli, acquistare o inviare una richiesta.",
     pl: "Cześć! To <b>KADEX</b>: praktyczne narzędzia dla małych firm. Wybierz produkt, aby zobaczyć szczegóły, kupić lub wysłać zapytanie.",
   },
+  about: {
+    en: "<b>About KADEX</b>\nKADEX is a small independent brand of practical tools for small businesses: digital menus for restaurants, Google Business profiles and B2B company databases. Clear prices upfront, honest about what is ready and what is still in development. We work with clients in any country.",
+    uk: "<b>Про KADEX</b>\nKADEX — невеликий незалежний бренд практичних інструментів для малого бізнесу: онлайн-меню для ресторанів, профілі в Google і B2B-бази компаній. Чесні ціни наперед і чесно про те, що вже готове, а що ще в розробці. Працюємо з клієнтами з будь-якої країни.",
+    it: "<b>Chi è KADEX</b>\nKADEX è un piccolo marchio indipendente di strumenti pratici per piccole attività: menu digitali per ristoranti, profili Google e database di aziende B2B. Prezzi chiari subito e onestà su cosa è pronto e cosa è in sviluppo. Lavoriamo con clienti in ogni paese.",
+    pl: "<b>O KADEX</b>\nKADEX to mała niezależna marka praktycznych narzędzi dla małych firm: menu online dla restauracji, profile firm w Google i bazy firm B2B. Jasne ceny z góry i uczciwie o tym, co gotowe, a co w przygotowaniu. Pracujemy z klientami z każdego kraju.",
+  },
+  demo: { en: "🎨 Get a free demo", uk: "🎨 Отримати безкоштовне демо", it: "🎨 Demo gratuita", pl: "🎨 Darmowe demo" },
+  demoText: {
+    en: "Here is your personal KADEX page. Upload photos or a PDF of your menu there and fill in the venue details. Within 24 h you'll get a demo of your menu (with a watermark) to review. Up to 2 rounds of changes, then you approve and pay. The page is private, don't share the link.",
+    uk: "Ось ваша особиста сторінка KADEX. Завантажте туди фото або PDF меню й дані закладу. Протягом 24 год отримаєте демо вашого меню (з водяним знаком) на перегляд. До 2 раундів правок, потім підтвердження й оплата. Сторінка приватна, не діліться посиланням.",
+    it: "Ecco la vostra pagina personale KADEX. Caricate foto o PDF del menu e i dati del locale. Entro 24 h riceverete una demo del vostro menu (con filigrana) da controllare. Fino a 2 giri di modifiche, poi approvate e pagate. La pagina è privata, non condividete il link.",
+    pl: "Oto Twoja prywatna strona KADEX. Wgraj zdjęcia lub PDF menu i dane lokalu. W ciągu 24 h dostaniesz demo menu (ze znakiem wodnym) do sprawdzenia. Do 2 rund poprawek, potem akceptacja i płatność. Strona jest prywatna, nie udostępniaj linku.",
+  },
+  openPage: { en: "📂 Open my page", uk: "📂 Відкрити мою сторінку", it: "📂 Apri la mia pagina", pl: "📂 Otwórz moją stronę" },
+  products: { en: "🛍 Products", uk: "🛍 Продукти", it: "🛍 Prodotti", pl: "🛍 Produkty" },
+  aboutBtn: { en: "ℹ️ About us", uk: "ℹ️ Про нас", it: "ℹ️ Chi siamo", pl: "ℹ️ O nas" },
+  check: { en: "🔍 Free profile check", uk: "🔍 Безкоштовна перевірка профілю", it: "🔍 Verifica gratuita del profilo", pl: "🔍 Darmowa analiza profilu" },
   buy: { en: "💳 Buy", uk: "💳 Купити", it: "💳 Acquista", pl: "💳 Kup" },
   pay: { en: "💳 Pay securely (Stripe)", uk: "💳 Оплатити (Stripe)", it: "💳 Paga in sicurezza (Stripe)", pl: "💳 Zapłać bezpiecznie (Stripe)" },
   request: { en: "✉️ Send a request", uk: "✉️ Залишити заявку", it: "✉️ Invia richiesta", pl: "✉️ Wyślij zapytanie" },
-  sample: { en: "🎁 Free sample", uk: "🎁 Безкоштовний зразок", it: "🎁 Campione gratuito", pl: "🎁 Darmowa próbka" },
+  sample: { en: "🎁 Free sample (25 rows)", uk: "🎁 Безкоштовний зразок (25 рядків)", it: "🎁 Campione gratuito (25 righe)", pl: "🎁 Darmowa próbka (25 wierszy)" },
   notify: { en: "🔔 Notify me", uk: "🔔 Повідомити про запуск", it: "🔔 Avvisami", pl: "🔔 Powiadom mnie" },
   back: { en: "← All products", uk: "← Усі продукти", it: "← Tutti i prodotti", pl: "← Wszystkie produkty" },
   site: { en: "🌐 kadex.vip", uk: "🌐 kadex.vip", it: "🌐 kadex.vip", pl: "🌐 kadex.vip" },
@@ -155,8 +173,18 @@ export type From = { id: number; first_name?: string; last_name?: string; userna
 
 const catalogKeyboard = (l: Lang): Keyboard => [
   ...ITEMS.map((it) => [{ text: `${it.title[l]} · ${it.price[l].split(" · ")[0]}`, callback_data: `sp:${it.key}` }]),
+  [{ text: T.aboutBtn[l], callback_data: "sa" }],
+];
+
+const startKeyboard = (l: Lang): Keyboard => [
+  [{ text: T.products[l], callback_data: "sc" }],
   [{ text: T.site[l], url: SITE }],
 ];
+
+/** /start: about us + Products button. */
+export async function sendStart(chatId: string, l: Lang) {
+  return sendMessage(T.about[l], startKeyboard(l), chatId);
+}
 
 export async function sendCatalog(chatId: string, l: Lang, editId?: number) {
   if (editId) {
@@ -169,7 +197,8 @@ function productKeyboard(it: Item, l: Lang): Keyboard {
   const rows: Keyboard = [];
   if (it.buy) rows.push([{ text: `${T.buy[l]} · ${it.price[l].split(" · ")[0]}`, callback_data: `sb:${it.key}` }]);
   if (it.key === "data") rows.push([{ text: T.sample[l], callback_data: `sr:sample` }]);
-  if (!it.buy) rows.push([{ text: it.soon ? T.notify[l] : T.request[l], callback_data: `sr:${it.key}` }]);
+  if (it.key === "menu") rows.push([{ text: T.demo[l], callback_data: "sd:menu" }]);
+  else if (!it.buy) rows.push([{ text: it.soon ? T.notify[l] : it.key === "google" ? T.check[l] : T.request[l], callback_data: `sr:${it.key}` }]);
   rows.push([{ text: T.back[l], callback_data: "sc" }]);
   return rows;
 }
@@ -180,6 +209,10 @@ const tgName = (f: From) => [f.first_name, f.last_name].filter(Boolean).join(" "
 export async function handleShopCallback(data: string, chatId: string, messageId: number, from: From): Promise<string | null> {
   const [kind, key] = data.split(":");
   const l = pickLang(from.language_code);
+  if (kind === "sa") {
+    await tg("editMessageText", { chat_id: chatId, message_id: messageId, text: T.about[l], parse_mode: "HTML", reply_markup: { inline_keyboard: startKeyboard(l) } });
+    return "";
+  }
   if (kind === "sc") {
     await sendCatalog(chatId, l, messageId);
     return "";
@@ -209,6 +242,32 @@ export async function handleShopCallback(data: string, chatId: string, messageId
     lead.invoiceUrl = url;
     if (kvEnabled()) await saveLead(lead); // admin gets the card when Stripe confirms payment
     await sendMessage(T.payText[l], [[{ text: T.pay[l], url }]], chatId);
+    return "";
+  }
+  if (kind === "sd") {
+    if (!kvEnabled()) return "Not available";
+    // One portal per Telegram user: reuse if it already exists.
+    const existing = await kv<string>("GET", `tgclient:${chatId}`);
+    let url: string;
+    let clientId: string;
+    if (existing) {
+      const [id, token] = existing.split(":");
+      clientId = id;
+      url = clientUrl({ token });
+    } else {
+      const { client, url: u } = await createClient({ name: tgName(from), lang: l === "it" ? "it" : "en" });
+      addEvent(client, "telegram", { chatId: Number(chatId), username: from.username });
+      await saveClient(client);
+      await kv("SET", `tgclient:${chatId}`, `${client.id}:${client.token}`);
+      await kv("SET", `clienttg:${client.id}`, chatId);
+      clientId = client.id;
+      url = u;
+      await notifyAdmin(
+        `🎨 <b>Демо-запит з Telegram</b> · KADEX Menu\n👤 ${esc(tgName(from))}${from.username ? ` @${esc(from.username)}` : ""}\n🆔 <code>${clientId}</code>`,
+        [[{ text: "🔗 Пульт клієнта", url }, ...(from.username ? [{ text: "✈️ Telegram", url: `https://t.me/${from.username}` }] : [])]],
+      );
+    }
+    await sendMessage(T.demoText[l], [[{ text: T.openPage[l], url }]], chatId);
     return "";
   }
   if (kind === "sr") {
@@ -242,6 +301,7 @@ export async function handleCustomerMessage(msg: InMsg, chatId: string, from: Fr
     extra === "sample" && "Free sample request",
     key === "custom" && "Custom database",
     it?.soon && "Notify at launch",
+    key === "google" && "Free profile check",
     msg.text,
   ]
     .filter(Boolean)

@@ -1,7 +1,7 @@
 import { adminChatId, answerCallback, sendMessage } from "@/lib/telegram";
 import { applyAction, latestLeads, leadKeyboard, PRODUCT_LABEL, renderLead, summaryText, type Action } from "@/lib/leads";
 import { CLIENT_HELP, handleClientCallback, handleClientCommand } from "@/lib/bot-clients";
-import { handleCustomerMessage, handleShopCallback, pickLang, sendCatalog, type From } from "@/lib/shop";
+import { handleCustomerMessage, handleShopCallback, pickLang, sendCatalog, sendStart, type From } from "@/lib/shop";
 
 type Update = {
   message?: { chat: { id: number; type?: string }; from?: From; text?: string; contact?: { phone_number: string } };
@@ -60,7 +60,8 @@ export async function POST(req: Request) {
 
   // Customers: public shop.
   if (!admin || chatId !== admin) {
-    if (cmd.startsWith("/")) await sendCatalog(chatId, pickLang(from.language_code));
+    if (cmd === "/start") await sendStart(chatId, pickLang(from.language_code));
+    else if (cmd.startsWith("/")) await sendCatalog(chatId, pickLang(from.language_code));
     else await handleCustomerMessage(msg, chatId, from);
     return Response.json({ ok: true });
   }
