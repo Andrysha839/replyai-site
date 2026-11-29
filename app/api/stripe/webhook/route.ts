@@ -1,5 +1,7 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
 import { recordPayment } from "@/lib/leads";
+import { euros, getClient, markPaid } from "@/lib/clients";
+import { notifyClientAction } from "@/lib/portal";
 
 // Stripe → Developers → Webhooks → endpoint https://kadex.vip/api/stripe/webhook
 // event: checkout.session.completed. Signing secret → STRIPE_WEBHOOK_SECRET.
@@ -23,6 +25,9 @@ type Session = {
   amount_total?: number | null;
   currency?: string | null;
   payment_status?: string;
+  customer?: string | null;
+  subscription?: string | null;
+  metadata?: Record<string, string> | null;
   customer_details?: { email?: string | null; name?: string | null; phone?: string | null } | null;
 };
 
@@ -35,7 +40,20 @@ export async function POST(req: Request) {
   const event = JSON.parse(payload) as { type: string; data: { object: Session } };
   if (event.type === "checkout.session.completed" || event.type === "checkout.session.async_payment_succeeded") {
     const s = event.data.object;
-    if (s.payment_status === "paid" || s.payment_status === "no_payment_required") {
+    const paid = s.payment_status === "paid" || s.payment_status === "no_payment_required";
+    if (paid && s.metadata?.kind === "client_portal" && s.metadata.client_id) {
+      // Оплата з клієнтського пульта kadex.vip/c/<token>
+      const before = await getClient(s.metadata.client_id);
+      const c = await markPaid(s.metadata.client_id, {
+        sessionId: s.id,
+        customerId: s.customer || undefined,
+        subscriptionId: s.subscription || undefined,
+        amountCents: s.amount_total || undefined,
+      });
+      if (c && before?.payment.status !== "paid") {
+        await notifyClientAction(c, "💶", `Оплатив ${euros(s.amount_total ?? undefined)}.`);
+      }
+    } else if (paid) {
       await recordPayment({
         sessionId: s.id,
         leadId: s.client_reference_id,
@@ -46,6 +64,20 @@ export async function POST(req: Request) {
         phone: s.customer_details?.phone,
         product: s.amount_total === 4900 ? "data" : "other",
       });
+    }
+  }
+  if (event.type === "invoice.payment_failed") {
+    // Підписка KADEX Menu (хостинг/підтримка): картка не пройшла
+    const inv = event.data.object as unknown as {
+      customer_email?: string | null;
+      amount_due?: number;
+      subscription_details?: { metadata?: Record<string, string> } | null;
+      parent?: { subscription_details?: { metadata?: Record<string, string> } } | null;
+    };
+    const meta = inv.parent?.subscription_details?.metadata || inv.subscription_details?.metadata;
+    const c = meta?.kind === "client_portal" && meta.client_id ? await getClient(meta.client_id) : null;
+    if (c) {
+      await notifyClientAction(c, "⚠️", `Не пройшла оплата підписки ${euros(inv.amount_due)}. Stripe сам повторить спробу й надішле клієнту лист.`);
     }
   }
   return Response.json({ received: true });
