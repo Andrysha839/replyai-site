@@ -27,3 +27,20 @@
 - `notifyNewLead({...})` з `lib/leads.ts` — викликати з роуту форми.
 - `notifyAdmin(text, keyboard?)`, `sendDocument(urlOrBlob, filename, caption?)` з `lib/telegram.ts`.
 - `lib/kv.ts` — Upstash REST без SDK.
+
+## Клієнтський пульт KADEX Menu (kadex.vip/c/<токен>)
+Особиста сторінка для власника закладу без пароля: статус, дані закладу, фото/PDF меню,
+лого й фото, правки, схвалення превʼю, оплата карткою (Stripe Checkout). Італійська + англійська.
+Кожна дія клієнта → повідомлення в Telegram з кнопкою «Відкрити пульт клієнта», фото меню
+приходять у Telegram файлом. Щодня cron надсилає Андрію нагадування з готовим текстом і кнопкою
+WhatsApp (клієнтам автоматично нічого не пишемо).
+
+Додатково до кроків вище:
+8. Vercel → replyai-site → Storage → Create → Blob (Private) → Connect to project
+   (додасть BLOB_READ_WRITE_TOKEN). Без нього фото меню не збережуться.
+9. STRIPE_SECRET_KEY: для перевірки — тестовий sk_test_…; live-ключ лише після «так».
+10. (Необовʼязково) NEXT_PUBLIC_SITE_URL, за замовчуванням https://www.kadex.vip.
+
+Функції для бота (lib/clients.ts): createClient, listClients, getClient, setStatus,
+setPreviewUrl, setLiveUrl, setPrice, markRequestDone, markPaid, clientUrl.
+Статуси: new → in_progress → review ⇄ changes → awaiting_payment → paid → live.
