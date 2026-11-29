@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import TelegramButton from "@/app/TelegramButton";
 import { translations, getT, languagesList, headerLangs } from "./content";
 
 export default function Home() {
@@ -329,6 +330,7 @@ export default function Home() {
               <h2 className="mt-6 max-w-[900px] break-words text-4xl font-medium tracking-[-0.06em] sm:text-5xl md:text-8xl">{t.ctaTitle}</h2>
               <p className="mt-6 max-w-[560px] text-sm leading-7 opacity-70">{t.ctaDesc}</p>
               <a href="mailto:hello@kadex.vip" className="mt-4 inline-block border-b border-[#111211]/40 pb-1 text-base font-medium tracking-[0.04em] hover:border-[#111211]">hello@kadex.vip</a>
+              <div className="mt-6"><TelegramButton lang={currentLang} /></div>
             </div>
             <a href="mailto:hello@kadex.vip" aria-label="Email KADEX" className="flex h-20 w-20 shrink-0 items-center justify-center border border-[#111211]/30 text-2xl transition hover:bg-[#111211] hover:text-[#d7c6a5]">→</a>
           </div>

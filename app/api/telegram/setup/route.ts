@@ -16,18 +16,29 @@ export async function GET(req: Request) {
     allowed_updates: ["message", "callback_query"],
     drop_pending_updates: true,
   });
-  await tg("setMyCommands", {
-    commands: [
-      { command: "leads", description: "Відкриті заявки" },
-      { command: "clients", description: "Клієнти Menu" },
-      { command: "new", description: "Новий клієнт Menu" },
-      { command: "summary", description: "Зведення за добу" },
-      { command: "help", description: "Довідка" },
-    ],
+  // Public menu for everyone; admin menu only in the admin chat.
+  await tg("setMyCommands", { commands: [{ command: "start", description: "KADEX products" }] });
+  const admin = process.env.TELEGRAM_CHAT_ID;
+  if (admin) {
+    await tg("setMyCommands", {
+      scope: { type: "chat", chat_id: admin },
+      commands: [
+        { command: "leads", description: "Відкриті заявки" },
+        { command: "clients", description: "Клієнти Menu" },
+        { command: "new", description: "Новий клієнт Menu" },
+        { command: "summary", description: "Зведення за добу" },
+        { command: "shop", description: "Каталог як у клієнтів" },
+        { command: "help", description: "Довідка" },
+      ],
+    });
+  }
+  await tg("setMyDescription", {
+    description: "KADEX: digital menus for restaurants, Google Business profiles, B2B company databases. Browse, buy or send a request right here.",
   });
+  await tg("setMyShortDescription", { short_description: "KADEX products: browse, buy, ask. kadex.vip" });
   return Response.json({
     webhook: webhook ? `OK → ${hook}` : "failed (check token)",
     chatIdSet: Boolean(process.env.TELEGRAM_CHAT_ID),
-    next: process.env.TELEGRAM_CHAT_ID ? "Напишіть боту /help" : "Напишіть боту /start, скопіюйте chat id у TELEGRAM_CHAT_ID і зробіть Redeploy",
+    next: process.env.TELEGRAM_CHAT_ID ? "Напишіть боту /help. Якщо змінювали TELEGRAM_CHAT_ID, відкрийте цю сторінку ще раз." : "Напишіть боту /id, скопіюйте chat id у TELEGRAM_CHAT_ID, Redeploy і відкрийте цю сторінку ще раз",
   });
 }

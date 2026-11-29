@@ -1,19 +1,21 @@
-import { adminChatId, answerCallback, esc, sendMessage } from "@/lib/telegram";
-import { CLIENT_HELP, handleClientCallback, handleClientCommand } from "@/lib/bot-clients";
+import { adminChatId, answerCallback, sendMessage } from "@/lib/telegram";
 import { applyAction, latestLeads, leadKeyboard, PRODUCT_LABEL, renderLead, summaryText, type Action } from "@/lib/leads";
+import { CLIENT_HELP, handleClientCallback, handleClientCommand } from "@/lib/bot-clients";
+import { handleCustomerMessage, handleShopCallback, pickLang, sendCatalog, type From } from "@/lib/shop";
 
 type Update = {
-  message?: { chat: { id: number }; text?: string };
-  callback_query?: { id: string; data?: string; message?: { chat: { id: number }; message_id: number } };
+  message?: { chat: { id: number; type?: string }; from?: From; text?: string; contact?: { phone_number: string } };
+  callback_query?: { id: string; data?: string; from: From; message?: { chat: { id: number }; message_id: number } };
 };
 
 const HELP = [
   "<b>KADEX пульт</b>",
   "/leads — відкриті заявки й замовлення",
   "/summary — зведення за добу",
-  "/help — ця довідка",
+  "/shop — як бачать бот клієнти",
+  "/id — chat id",
   "",
-  "Нові заявки з сайту й оплати Stripe приходять сюди самі. Щоранку о 8:00 — зведення.",
+  "Нові заявки з сайту й бота та оплати Stripe приходять сюди самі. Щоранку о 8:00 — зведення.",
 ].join("\n");
 
 export async function POST(req: Request) {
@@ -26,36 +28,51 @@ export async function POST(req: Request) {
 
   if (update.callback_query) {
     const cq = update.callback_query;
-    if (String(cq.message?.chat.id) !== admin) {
-      await answerCallback(cq.id, "Немає доступу");
+    const chatId = String(cq.message?.chat.id ?? "");
+    const data = cq.data || "";
+    if (data.startsWith("s") && cq.message) {
+      const toast = await handleShopCallback(data, chatId, cq.message.message_id, cq.from);
+      await answerCallback(cq.id, toast || undefined);
       return Response.json({ ok: true });
     }
-    const clientToast = await handleClientCallback(cq.data || "", cq.message?.message_id);
-    const [action, id] = (cq.data || "").split(":");
+    if (!admin || chatId !== admin) {
+      await answerCallback(cq.id);
+      return Response.json({ ok: true });
+    }
+    const clientToast = await handleClientCallback(data, cq.message?.message_id);
+    const [action, id] = data.split(":");
     const toast = clientToast ?? (id ? await applyAction(action as Action, id) : "?");
     await answerCallback(cq.id, toast);
     return Response.json({ ok: true });
   }
 
   const msg = update.message;
-  if (!msg?.text) return Response.json({ ok: true });
+  if (!msg || msg.chat.type && msg.chat.type !== "private") return Response.json({ ok: true });
   const chatId = String(msg.chat.id);
-  const text = msg.text.trim();
+  const from: From = msg.from ?? { id: msg.chat.id };
+  const text = (msg.text || "").trim();
   const cmd = text.split(/[\s@]/)[0].toLowerCase();
-  const args = text.slice(text.split(/\s/)[0].length).trim();
 
-  // Not the admin: only tell them their chat id (needed once for setup), nothing else.
-  if (chatId !== admin) {
-    if (cmd === "/start" || cmd === "/id") {
-      await sendMessage(`Ваш chat id: <code>${esc(chatId)}</code>`, undefined, chatId);
-    }
+  if (cmd === "/id") {
+    await sendMessage(`chat id: <code>${chatId}</code>`, undefined, chatId);
     return Response.json({ ok: true });
   }
 
+  // Customers: public shop.
+  if (!admin || chatId !== admin) {
+    if (cmd.startsWith("/")) await sendCatalog(chatId, pickLang(from.language_code));
+    else await handleCustomerMessage(msg, chatId, from);
+    return Response.json({ ok: true });
+  }
+
+  // Admin.
+  const args = text.slice(text.split(/\s/)[0].length).trim();
   if (await handleClientCommand(cmd, args)) {
     // handled
   } else if (cmd === "/summary") {
     await sendMessage(await summaryText());
+  } else if (cmd === "/shop") {
+    await sendCatalog(chatId, pickLang(from.language_code));
   } else if (cmd === "/leads") {
     const open = (await latestLeads(50)).filter((l) => ["new", "accepted", "invoiced", "paid"].includes(l.status));
     if (!open.length) await sendMessage("Відкритих заявок нема 👌");
