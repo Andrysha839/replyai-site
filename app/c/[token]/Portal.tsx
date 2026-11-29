@@ -6,6 +6,12 @@ import type { PublicClient, ClientStatus, FileKind } from "@/lib/clients";
 
 type Lang = "it" | "en";
 
+// У демо-режимі (/c/demo) нічого не надсилаємо на сервер
+const call: typeof fetch = (input, init) =>
+  String(input).startsWith("/api/c/demo/")
+    ? new Promise((r) => setTimeout(() => r(Response.json({ ok: true })), 400))
+    : fetch(input, init);
+
 const T = {
   it: {
     area: "Area cliente",
@@ -36,6 +42,9 @@ const T = {
     approveConfirm: "Confermi che il menu va bene?",
     payBtn: "Paga",
     perMonth: "/mese",
+    payToday: "Oggi paghi",
+    payThen: "poi",
+    cancelAny: "Puoi disdire quando vuoi.",
     openMenu: "Apri il menu",
     // sezioni
     menuSec: "Foto del menu",
@@ -99,6 +108,9 @@ const T = {
     approveConfirm: "Do you confirm the menu is good?",
     payBtn: "Pay",
     perMonth: "/month",
+    payToday: "Today you pay",
+    payThen: "then",
+    cancelAny: "Cancel anytime.",
     openMenu: "Open the menu",
     menuSec: "Menu photos",
     menuEmpty: "No photos yet.",
@@ -184,10 +196,12 @@ export default function Portal({
   token,
   client,
   justPaid,
+  demo = false,
 }: {
   token: string;
   client: PublicClient;
   justPaid: boolean;
+  demo?: boolean;
 }) {
   const router = useRouter();
   const [lang, setLang] = useState<Lang>(client.lang);
@@ -231,6 +245,12 @@ export default function Portal({
         <h1 className="px-1 pt-3 text-[28px] font-bold leading-tight tracking-tight">
           {t.hello}, {venueName}
         </h1>
+
+        {demo && (
+          <div className="rounded-2xl bg-[#d7c6a5] px-4 py-3 text-[14px] font-medium">
+            {lang === "it" ? "Esempio: i dati inseriti qui non vengono salvati." : "Example: data entered here is not saved."}
+          </div>
+        )}
 
         {justPaid && client.payment.status === "paid" && (
           <div className="rounded-2xl bg-[#1f7a4d] px-4 py-3 text-[15px] font-medium text-white">{t.paidBanner}</div>
@@ -325,7 +345,7 @@ function NextAction({
     setBusy(true);
     setErr("");
     try {
-      const res = await fetch(`${api}/${path}`, { method: "POST" });
+      const res = await call(`${api}/${path}`, { method: "POST" });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || "error");
       return data;
@@ -397,8 +417,14 @@ function NextAction({
           ) : null}
         </div>
         <button onClick={pay} disabled={busy} className={btnDark}>
-          💳 {t.payBtn} {euros(p.amountCents)}
+          💳 {t.payBtn} {euros(p.amountCents + (p.monthlyCents || 0))}
         </button>
+        {p.monthlyCents ? (
+          <p className="text-[13px] text-black/55">
+            {t.payToday} {euros(p.amountCents + p.monthlyCents)}, {t.payThen} {euros(p.monthlyCents)}
+            {t.perMonth}. {t.cancelAny}
+          </p>
+        ) : null}
       </div>
     ) : (
       <p className="text-[15px] text-black/60">{t.payNoPrice}</p>
@@ -459,7 +485,7 @@ function Uploader({
       const fd = new FormData();
       fd.append("file", f);
       fd.append("kind", kind);
-      const res = await fetch(`${api}/upload`, { method: "POST", body: fd }).catch(() => null);
+      const res = await call(`${api}/upload`, { method: "POST", body: fd }).catch(() => null);
       if (res?.ok) ok++;
       else {
         const code = res ? (await res.json().catch(() => ({}))).error : "";
@@ -535,7 +561,7 @@ function VenueForm({ client, t, api }: { client: PublicClient; t: Dict; api: str
   const save = async (e: React.FormEvent) => {
     e.preventDefault();
     setState("busy");
-    const res = await fetch(`${api}/venue`, {
+    const res = await call(`${api}/venue`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(form),
@@ -600,7 +626,7 @@ function Requests({
     e.preventDefault();
     if (!text.trim()) return;
     setState("busy");
-    const res = await fetch(`${api}/request`, {
+    const res = await call(`${api}/request`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ text }),
