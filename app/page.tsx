@@ -92,7 +92,7 @@ const translations: Record<string, any> = {
         "label": "INSTAGRAM AUTO-REPLIES",
         "description": "An assistant for your business Instagram: it will answer common customer questions (prices, opening hours, availability) while you are busy. In development.",
         "points": [
-          "Replies to Instagram messages",
+          "Replies to Instagram messages and comments",
           "Answers based on your prices and info",
           "You stay in control of conversations",
           "Built for small businesses"
@@ -126,7 +126,6 @@ const translations: Record<string, any> = {
           "Monthly content plan you approve",
           "Posts with designed covers",
           "Publishing on Instagram and Facebook",
-          "Replies to comments and questions",
           "Monthly report: what worked"
         ],
         "cta": {
@@ -267,7 +266,7 @@ const translations: Record<string, any> = {
         "label": "АВТОВІДПОВІДІ В INSTAGRAM",
         "description": "Помічник для бізнес-акаунта Instagram: відповідатиме на типові питання клієнтів (ціни, графік, наявність), коли ви зайняті. У розробці.",
         "points": [
-          "Відповіді в Direct",
+          "Відповіді в Direct і на коментарі",
           "Відповіді на основі ваших цін та інформації",
           "Контроль розмов залишається за вами",
           "Для малого бізнесу"
@@ -301,7 +300,6 @@ const translations: Record<string, any> = {
           "Контент-план на місяць, який ви погоджуєте",
           "Пости з оформленими обкладинками",
           "Публікація в Instagram і Facebook",
-          "Відповіді на коментарі й питання",
           "Звіт за місяць: що спрацювало"
         ],
         "cta": {
@@ -442,7 +440,7 @@ const translations: Record<string, any> = {
         "label": "RISPOSTE AUTOMATICHE SU INSTAGRAM",
         "description": "Un assistente per l'Instagram della tua attività: risponderà alle domande più comuni dei clienti (prezzi, orari, disponibilità) quando sei occupato. In sviluppo.",
         "points": [
-          "Risposte nei messaggi diretti",
+          "Risposte ai messaggi diretti e ai commenti",
           "Risposte basate sui tuoi prezzi e informazioni",
           "Le conversazioni restano sotto il tuo controllo",
           "Pensato per piccole imprese"
@@ -476,7 +474,6 @@ const translations: Record<string, any> = {
           "Piano contenuti mensile da approvare",
           "Post con copertine curate",
           "Pubblicazione su Instagram e Facebook",
-          "Risposte a commenti e domande",
           "Report mensile: cosa ha funzionato"
         ],
         "cta": {
@@ -617,7 +614,7 @@ const translations: Record<string, any> = {
         "label": "AUTOODPOWIEDZI NA INSTAGRAMIE",
         "description": "Asystent dla firmowego Instagrama: będzie odpowiadał na typowe pytania klientów (ceny, godziny otwarcia, dostępność), gdy jesteś zajęty. W przygotowaniu.",
         "points": [
-          "Odpowiedzi w wiadomościach prywatnych",
+          "Odpowiedzi w wiadomościach prywatnych i na komentarze",
           "Odpowiedzi na podstawie Twoich cen i informacji",
           "Kontrola nad rozmowami zostaje u Ciebie",
           "Dla małych firm"
@@ -651,7 +648,6 @@ const translations: Record<string, any> = {
           "Miesięczny plan treści do zatwierdzenia",
           "Posty z zaprojektowanymi okładkami",
           "Publikacja na Instagramie i Facebooku",
-          "Odpowiedzi na komentarze i pytania",
           "Miesięczny raport: co zadziałało"
         ],
         "cta": {
