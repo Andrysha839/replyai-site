@@ -1,793 +1,2885 @@
-// Усі тексти сайту (EN, UA, IT, PL). Назви продуктів не перекладаємо, підписи під ними перекладаємо.
+// Усі тексти сайту. Назви продуктів не перекладаємо, підписи під ними перекладаємо.
 export const translations: Record<string, any> = {
-  "en": {
-    "heroSub": "KADEX / TOOLS FOR SMALL BUSINESS",
-    "heroTitle": [
-      "MENUS.",
-      "MAPS.",
-      "AUTOMATION."
+ "en": {
+  "heroSub": "KADEX / TOOLS FOR SMALL BUSINESS",
+  "heroTitle": [
+   "MENUS.",
+   "MAPS.",
+   "AUTOMATION."
+  ],
+  "heroDesc": "Practical tools for small businesses: digital menus with WhatsApp ordering for restaurants, a good Google Maps profile, a simple website and help with social media.",
+  "exploreBtn": "SEE WHAT'S AVAILABLE",
+  "whatWeBuild": "01 / WHAT WE DO",
+  "whatWeBuildTitle": "Fewer phone calls, less manual work, more time for your actual business.",
+  "whatWeBuildDesc": "KADEX makes simple, ready-to-use tools: digital menus for restaurants, Google Maps profiles, websites, social media and automation of routine tasks. You know what you get and can use the result right away.",
+  "solutionsSection": "02 / SOLUTIONS",
+  "solutionsTitle": "TOOLS THAT HANDLE THE ROUTINE.",
+  "soonLabel": "COMING SOON",
+  "notifyLabel": "Notify me at launch",
+  "aboutSection": "03 / ABOUT KADEX",
+  "aboutTitle": "ONE BRAND. PRACTICAL TOOLS.",
+  "aboutDesc": "KADEX is a small independent brand. We build tools that can be explained in one sentence and sold at a clear price. Every product says honestly whether it is available now or still in development.",
+  "dataLabel": "MENUS",
+  "dataSub": "FOR RESTAURANTS",
+  "automationLabel": "MENUS & AUTOMATION",
+  "automationSub": "FOR SMALL BUSINESSES",
+  "connectTitle": "FOLLOW KADEX",
+  "ctaHeader": "KADEX / CONTACT",
+  "ctaTitle": "LET'S TALK.",
+  "ctaDesc": "Questions about a menu for your restaurant or any of our tools? Write to us, we usually reply within a day.",
+  "navSolutions": "SOLUTIONS",
+  "navAbout": "ABOUT",
+  "navContact": "CONTACT",
+  "selectLang": "SELECT LANGUAGE",
+  "solutionsList": [
+   {
+    "number": "01",
+    "name": "KADEX Menu",
+    "label": "DIGITAL MENUS FOR RESTAURANTS",
+    "tagline": "Your menu on the guest's phone, orders straight to your WhatsApp",
+    "description": "For pizzerias, restaurants and cafés. Guests scan a QR code, browse the menu and send their order: it arrives on your WhatsApp already written out. Fewer mistakes on the phone and less stress at rush hour. We set everything up for you.",
+    "points": [
+     "Menu with photos, prices and allergens",
+     "QR code for tables, takeaway and flyers",
+     "Orders arrive as a ready WhatsApp message",
+     "Italian and English, prices easy to update"
     ],
-    "heroDesc": "Practical tools for small businesses: digital menus with WhatsApp ordering for restaurants, a good Google Maps profile, a simple website and help with social media.",
-    "exploreBtn": "SEE WHAT'S AVAILABLE",
-    "whatWeBuild": "01 / WHAT WE DO",
-    "whatWeBuildTitle": "Fewer phone calls, less manual work, more time for your actual business.",
-    "whatWeBuildDesc": "KADEX makes simple, ready-to-use tools: digital menus for restaurants, Google Maps profiles, websites, social media and automation of routine tasks. You know what you get and can use the result right away.",
-    "solutionsSection": "02 / SOLUTIONS",
-    "solutionsTitle": "TOOLS THAT HANDLE THE ROUTINE.",
-    "soonLabel": "COMING SOON",
-    "notifyLabel": "Notify me at launch",
-    "aboutSection": "03 / ABOUT KADEX",
-    "aboutTitle": "ONE BRAND. PRACTICAL TOOLS.",
-    "aboutDesc": "KADEX is a small independent brand. We build tools that can be explained in one sentence and sold at a clear price. Every product says honestly whether it is available now or still in development.",
-    "dataLabel": "MENUS",
-    "dataSub": "FOR RESTAURANTS",
-    "automationLabel": "MENUS & AUTOMATION",
-    "automationSub": "FOR SMALL BUSINESSES",
-    "connectTitle": "FOLLOW KADEX",
-    "ctaHeader": "KADEX / CONTACT",
-    "ctaTitle": "LET'S TALK.",
-    "ctaDesc": "Questions about a menu for your restaurant or any of our tools? Write to us, we usually reply within a day.",
-    "navSolutions": "SOLUTIONS",
-    "navAbout": "ABOUT",
-    "navContact": "CONTACT",
-    "selectLang": "SELECT LANGUAGE",
-    "solutionsList": [
-      {
-        "number": "01",
-        "name": "KADEX Menu",
-        "label": "DIGITAL MENUS FOR RESTAURANTS",
-        "tagline": "Your menu on the guest's phone, orders straight to your WhatsApp",
-        "description": "For pizzerias, restaurants and cafés. Guests scan a QR code, browse the menu and send their order: it arrives on your WhatsApp already written out. Fewer mistakes on the phone and less stress at rush hour. We set everything up for you.",
-        "points": [
-          "Menu with photos, prices and allergens",
-          "QR code for tables, takeaway and flyers",
-          "Orders arrive as a ready WhatsApp message",
-          "Italian and English, prices easy to update"
-        ],
-        "pricing": "From €150 one-off setup · Hosting & updates from €15/month",
-        "cta": {
-          "label": "Get my menu",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
-        },
-        "slug": "menu"
-      },
-      {
-        "number": "02",
-        "name": "KADEX Reply",
-        "soon": true,
-        "label": "INSTAGRAM AUTO-REPLIES",
-        "description": "An assistant for your business Instagram: it will answer common customer questions (prices, opening hours, availability) while you are busy. In development.",
-        "points": [
-          "Replies to Instagram messages and comments",
-          "Answers based on your prices and info",
-          "You stay in control of conversations",
-          "Built for small businesses"
-        ],
-        "tagline": "Instagram auto-replies for your business",
-        "slug": "reply"
-      },
-      {
-        "number": "03",
-        "name": "KADEX Maps",
-        "label": "GOOGLE BUSINESS PROFILE",
-        "tagline": "Be found on Google Maps",
-        "description": "We set up and tidy your Google Business Profile so nearby customers find you, see your hours, photos and reviews.",
-        "points": [
-          "Complete profile: hours, photos, services",
-          "Correct category and contact details",
-          "Easier for local customers to call or visit",
-          "One-off setup, no long contracts"
-        ],
-        "cta": {
-          "label": "Ask about KADEX Maps",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
-        },
-        "slug": "maps"
-      },
-      {
-        "number": "04",
-        "name": "KADEX Social",
-        "label": "SOCIAL MEDIA MANAGEMENT",
-        "tagline": "We run your Instagram and Facebook",
-        "description": "We plan, design and publish posts for your business and answer comments, so your social pages stay active without taking your time.",
-        "points": [
-          "Monthly content plan you approve",
-          "Posts with designed covers",
-          "Publishing on Instagram and Facebook",
-          "Monthly report: what worked"
-        ],
-        "cta": {
-          "label": "Ask about KADEX Social",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
-        },
-        "slug": "social"
-      },
-      {
-        "number": "05",
-        "name": "KADEX Site",
-        "label": "WEBSITE FOR YOUR BUSINESS",
-        "tagline": "A simple website that works on phones",
-        "description": "A clean, fast website for your business: who you are, what you offer, how to reach you, with booking or contact options.",
-        "points": [
-          "Mobile-friendly one-page or small site",
-          "Your services, photos and contacts",
-          "Contact or booking form",
-          "We handle domain and hosting setup"
-        ],
-        "cta": {
-          "label": "Ask about KADEX Site",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
-        },
-        "slug": "site"
-      },
-      {
-        "number": "06",
-        "name": "KADEX Shifts",
-        "soon": true,
-        "label": "STAFF SCHEDULES",
-        "description": "Shift planning for small teams: the manager builds the monthly schedule, and employees see their shifts and request swaps or days off from their phone. In development.",
-        "points": [
-          "Monthly shift schedule",
-          "Shift swap requests",
-          "Day-off requests",
-          "Worked hours overview"
-        ],
-        "tagline": "Staff schedules and shift swaps",
-        "slug": "shifts"
-      },
-      {
-        "number": "07",
-        "name": "KADEX Pro",
-        "label": "EVERYTHING DONE FOR YOU",
-        "tagline": "Menu, Maps and website in one package",
-        "description": "For small businesses that do not want to deal with it themselves: we combine the tools you need and set them up together.",
-        "points": [
-          "Digital menu and QR code",
-          "Google Maps profile",
-          "Website for your business",
-          "One contact person for everything"
-        ],
-        "cta": {
-          "label": "Ask about KADEX Pro",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
-        },
-        "slug": "pro"
-      }
+    "pricing": "From €150 one-off setup · Hosting & updates from €15/month",
+    "cta": {
+     "label": "Get my menu",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
+    },
+    "slug": "menu",
+    "forWho": [
+     "Pizzerias and takeaway places",
+     "Restaurants and trattorias",
+     "Cafés and bars",
+     "Farm stays and agritourism restaurants"
+    ]
+   },
+   {
+    "number": "02",
+    "name": "KADEX Reply",
+    "soon": true,
+    "label": "INSTAGRAM AUTO-REPLIES",
+    "description": "An assistant for your business Instagram: it will answer common customer questions (prices, opening hours, availability) while you are busy. In development.",
+    "points": [
+     "Replies to Instagram messages and comments",
+     "Answers based on your prices and info",
+     "You stay in control of conversations",
+     "Built for small businesses"
     ],
-    "navHome": "HOME",
-    "readMore": "READ MORE",
-    "back": "← ALL PRODUCTS",
-    "otherProducts": "OTHER KADEX PRODUCTS",
-    "aboutLink": "READ OUR STORY",
-    "storyKicker": "OUR STORY",
-    "storyTitle": "SMALL TOOLS. HONEST WORK.",
-    "storyIntro": "KADEX is a small independent brand made in Ukraine. We build practical tools for small businesses: things that can be explained in one sentence, set up quickly and paid for at a clear price.",
-    "storyBlocks": [
-      {
-        "title": "Where it started",
-        "text": "Small businesses (a pizzeria, a café, a local shop) lose time on routine work: orders by phone, unanswered messages, an outdated Google profile, no website. Big software is too complex and expensive for them. We wanted to build something simpler."
-      },
-      {
-        "title": "What we make",
-        "text": "Small tools that do one job well: a digital menu with WhatsApp ordering, a complete Google Maps profile, a simple website, help with social media, automatic replies and staff schedules. Or all of it together, set up by one team."
-      },
-      {
-        "title": "Where we are going",
-        "text": "We are starting with restaurants and small businesses in Italy, with plans to work in other European countries. We grow step by step and only announce what really works."
-      }
+    "tagline": "Instagram auto-replies for your business",
+    "slug": "reply",
+    "forWho": [
+     "Salons and beauty studios",
+     "Shops and boutiques",
+     "Restaurants and cafés",
+     "Any business with many questions on Instagram"
+    ]
+   },
+   {
+    "number": "03",
+    "name": "KADEX Maps",
+    "label": "GOOGLE BUSINESS PROFILE",
+    "tagline": "Be found on Google Maps",
+    "description": "We set up and tidy your Google Business Profile so nearby customers find you, see your hours, photos and reviews.",
+    "points": [
+     "Complete profile: hours, photos, services",
+     "Correct category and contact details",
+     "Easier for local customers to call or visit",
+     "One-off setup, no long contracts"
     ],
-    "storyValuesTitle": "HOW WE WORK",
-    "storyValues": [
-      {
-        "title": "Simple",
-        "text": "One tool, one clear job, no complicated setup."
-      },
-      {
-        "title": "Honest",
-        "text": "Every product says whether it is available now or still in development. No hype and no hidden fees."
-      },
-      {
-        "title": "Practical",
-        "text": "You see what you get before you pay and can use the result right away."
-      }
+    "cta": {
+     "label": "Ask about KADEX Maps",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
+    },
+    "slug": "maps",
+    "forWho": [
+     "Restaurants, cafés and bars",
+     "Salons, barbers and clinics",
+     "Local shops and workshops",
+     "Any business customers search for nearby"
+    ]
+   },
+   {
+    "number": "04",
+    "name": "KADEX Social",
+    "label": "SOCIAL MEDIA MANAGEMENT",
+    "tagline": "We run your Instagram and Facebook",
+    "description": "We plan, design and publish posts for your business and answer comments, so your social pages stay active without taking your time.",
+    "points": [
+     "Monthly content plan you approve",
+     "Posts with designed covers",
+     "Publishing on Instagram and Facebook",
+     "Monthly report: what worked"
     ],
-    "langTitle": "LANGUAGE",
-    "langEurope": "EUROPE",
-    "langWorld": "WORLD",
-    "langNotice": "Translation into this language is in progress. Showing English for now.",
-    "langOnly": "FULL TRANSLATION"
-  },
-  "uk": {
-    "heroSub": "KADEX / ІНСТРУМЕНТИ ДЛЯ МАЛОГО БІЗНЕСУ",
-    "heroTitle": [
-      "МЕНЮ.",
-      "MAPS.",
-      "АВТОМАТИЗАЦІЯ."
+    "cta": {
+     "label": "Ask about KADEX Social",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
+    },
+    "slug": "social",
+    "forWho": [
+     "Restaurants and cafés",
+     "Beauty and wellness",
+     "Local shops",
+     "Businesses with no time to post regularly"
+    ]
+   },
+   {
+    "number": "05",
+    "name": "KADEX Site",
+    "label": "WEBSITE FOR YOUR BUSINESS",
+    "tagline": "A simple website that works on phones",
+    "description": "A clean, fast website for your business: who you are, what you offer, how to reach you, with booking or contact options.",
+    "points": [
+     "Mobile-friendly one-page or small site",
+     "Your services, photos and contacts",
+     "Contact or booking form",
+     "We handle domain and hosting setup"
     ],
-    "heroDesc": "Практичні інструменти для малого бізнесу: онлайн-меню із замовленнями у WhatsApp для ресторанів, профіль на Google Maps, простий сайт і допомога з соцмережами.",
-    "exploreBtn": "ЩО ДОСТУПНО ЗАРАЗ",
-    "whatWeBuild": "01 / ЩО МИ РОБИМО",
-    "whatWeBuildTitle": "Менше дзвінків і ручної роботи, більше часу на сам бізнес.",
-    "whatWeBuildDesc": "KADEX створює прості готові інструменти: онлайн-меню для ресторанів, профілі на Google Maps, сайти, соцмережі й автоматизацію рутинних задач. Ви знаєте, що отримаєте, і можете користуватися результатом одразу.",
-    "solutionsSection": "02 / РІШЕННЯ",
-    "solutionsTitle": "ІНСТРУМЕНТИ, ЩО БЕРУТЬ РУТИНУ НА СЕБЕ.",
-    "soonLabel": "СКОРО",
-    "notifyLabel": "Повідомити про запуск",
-    "aboutSection": "03 / ПРО KADEX",
-    "aboutTitle": "ОДИН БРЕНД. ПРАКТИЧНІ ІНСТРУМЕНТИ.",
-    "aboutDesc": "KADEX — невеликий незалежний бренд. Ми робимо інструменти, які можна пояснити одним реченням і продати за зрозумілою ціною. Біля кожного продукту чесно вказано, чи він доступний зараз, чи ще в розробці.",
-    "dataLabel": "МЕНЮ",
-    "dataSub": "ДЛЯ РЕСТОРАНІВ",
-    "automationLabel": "МЕНЮ Й АВТОМАТИЗАЦІЯ",
-    "automationSub": "ДЛЯ МАЛОГО БІЗНЕСУ",
-    "connectTitle": "KADEX У СОЦМЕРЕЖАХ",
-    "ctaHeader": "KADEX / КОНТАКТ",
-    "ctaTitle": "ДАВАЙТЕ ПОГОВОРИМО.",
-    "ctaDesc": "Питання щодо меню для вашого закладу чи інших наших інструментів? Напишіть нам, зазвичай відповідаємо протягом дня.",
-    "navSolutions": "РІШЕННЯ",
-    "navAbout": "ПРО НАС",
-    "navContact": "КОНТАКТИ",
-    "selectLang": "ОБРАТИ МОВУ",
-    "solutionsList": [
-      {
-        "number": "01",
-        "name": "KADEX Menu",
-        "label": "ОНЛАЙН-МЕНЮ ДЛЯ РЕСТОРАНІВ",
-        "tagline": "Ваше меню в телефоні гостя, замовлення одразу у ваш WhatsApp",
-        "description": "Для піцерій, ресторанів і кафе. Гість сканує QR-код, переглядає меню й надсилає замовлення: воно приходить вам у WhatsApp уже написаним. Менше помилок по телефону й менше стресу в години пік. Усе налаштовуємо за вас.",
-        "points": [
-          "Меню з фото, цінами й алергенами",
-          "QR-код для столиків, винесення й флаєрів",
-          "Замовлення приходить готовим повідомленням у WhatsApp",
-          "Італійською та англійською, ціни легко оновити"
-        ],
-        "pricing": "Від €150 разово за запуск · Хостинг і оновлення від €15/міс",
-        "cta": {
-          "label": "Хочу своє меню",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
-        },
-        "slug": "menu"
-      },
-      {
-        "number": "02",
-        "name": "KADEX Reply",
-        "soon": true,
-        "label": "АВТОВІДПОВІДІ В INSTAGRAM",
-        "description": "Помічник для бізнес-акаунта Instagram: відповідатиме на типові питання клієнтів (ціни, графік, наявність), коли ви зайняті. У розробці.",
-        "points": [
-          "Відповіді в Direct і на коментарі",
-          "Відповіді на основі ваших цін та інформації",
-          "Контроль розмов залишається за вами",
-          "Для малого бізнесу"
-        ],
-        "tagline": "Автовідповіді в Instagram для вашого бізнесу",
-        "slug": "reply"
-      },
-      {
-        "number": "03",
-        "name": "KADEX Maps",
-        "label": "GOOGLE-ПРОФІЛЬ БІЗНЕСУ",
-        "tagline": "Щоб вас знаходили на Google Maps",
-        "description": "Налаштовуємо й приводимо до ладу ваш профіль у Google, щоб клієнти поруч знаходили вас, бачили графік, фото й відгуки.",
-        "points": [
-          "Повний профіль: графік, фото, послуги",
-          "Правильна категорія й контакти",
-          "Місцевим клієнтам легше зателефонувати чи прийти",
-          "Разове налаштування, без довгих контрактів"
-        ],
-        "cta": {
-          "label": "Запитати про KADEX Maps",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
-        },
-        "slug": "maps"
-      },
-      {
-        "number": "04",
-        "name": "KADEX Social",
-        "label": "ВЕДЕННЯ СОЦМЕРЕЖ",
-        "tagline": "Ведемо ваші Instagram і Facebook",
-        "description": "Плануємо, оформлюємо й публікуємо пости для вашого бізнесу та відповідаємо на коментарі, щоб ваші сторінки жили без витрат вашого часу.",
-        "points": [
-          "Контент-план на місяць, який ви погоджуєте",
-          "Пости з оформленими обкладинками",
-          "Публікація в Instagram і Facebook",
-          "Звіт за місяць: що спрацювало"
-        ],
-        "cta": {
-          "label": "Запитати про KADEX Social",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
-        },
-        "slug": "social"
-      },
-      {
-        "number": "05",
-        "name": "KADEX Site",
-        "label": "САЙТ ДЛЯ БІЗНЕСУ",
-        "tagline": "Простий сайт, що добре працює на телефоні",
-        "description": "Чистий швидкий сайт: хто ви, що пропонуєте, як звʼязатися, з формою звʼязку або бронювання.",
-        "points": [
-          "Зручний на телефоні сайт-візитка",
-          "Ваші послуги, фото й контакти",
-          "Форма звʼязку або бронювання",
-          "Домен і хостинг налаштовуємо ми"
-        ],
-        "cta": {
-          "label": "Запитати про KADEX Site",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
-        },
-        "slug": "site"
-      },
-      {
-        "number": "06",
-        "name": "KADEX Shifts",
-        "soon": true,
-        "label": "ГРАФІКИ ПЕРСОНАЛУ",
-        "description": "Планування змін для невеликих команд: менеджер складає графік на місяць, а працівники бачать свої зміни й просять обмін або вихідний з телефона. У розробці.",
-        "points": [
-          "Графік змін на місяць",
-          "Запити на обмін змінами",
-          "Запити на вихідні",
-          "Облік відпрацьованих годин"
-        ],
-        "tagline": "Графіки персоналу й обмін змінами",
-        "slug": "shifts"
-      },
-      {
-        "number": "07",
-        "name": "KADEX Pro",
-        "label": "УСЕ ПІД КЛЮЧ",
-        "tagline": "Меню, Maps і сайт в одному пакеті",
-        "description": "Для малого бізнесу, який не хоче розбиратися сам: обʼєднуємо потрібні інструменти й налаштовуємо разом.",
-        "points": [
-          "Онлайн-меню та QR-код",
-          "Профіль на Google Maps",
-          "Сайт для бізнесу",
-          "Одна контактна особа на все"
-        ],
-        "cta": {
-          "label": "Запитати про KADEX Pro",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
-        },
-        "slug": "pro"
-      }
+    "cta": {
+     "label": "Ask about KADEX Site",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
+    },
+    "slug": "site",
+    "forWho": [
+     "Small restaurants and hotels",
+     "Craftsmen and service providers",
+     "Studios and freelancers",
+     "Businesses that only have social media so far"
+    ]
+   },
+   {
+    "number": "06",
+    "name": "KADEX Shifts",
+    "soon": true,
+    "label": "STAFF SCHEDULES",
+    "description": "Shift planning for small teams: the manager builds the monthly schedule, and employees see their shifts and request swaps or days off from their phone. In development.",
+    "points": [
+     "Monthly shift schedule",
+     "Shift swap requests",
+     "Day-off requests",
+     "Worked hours overview"
     ],
-    "navHome": "ГОЛОВНА",
-    "readMore": "ДОКЛАДНІШЕ",
-    "back": "← УСІ ПРОДУКТИ",
-    "otherProducts": "ІНШІ ПРОДУКТИ KADEX",
-    "aboutLink": "ПРОЧИТАТИ НАШУ ІСТОРІЮ",
-    "storyKicker": "НАША ІСТОРІЯ",
-    "storyTitle": "МАЛІ ІНСТРУМЕНТИ. ЧЕСНА РОБОТА.",
-    "storyIntro": "KADEX — невеликий незалежний бренд, створений в Україні. Ми робимо практичні інструменти для малого бізнесу: те, що можна пояснити одним реченням, швидко налаштувати й оплатити за зрозумілою ціною.",
-    "storyBlocks": [
-      {
-        "title": "З чого все почалося",
-        "text": "Малий бізнес (піцерія, кафе, місцева крамниця) втрачає час на рутину: замовлення по телефону, повідомлення без відповіді, застарілий профіль у Google, відсутній сайт. Великі програми для нього надто складні й дорогі. Ми захотіли зробити щось простіше."
-      },
-      {
-        "title": "Що ми робимо",
-        "text": "Невеликі інструменти, які добре виконують одну задачу: онлайн-меню із замовленнями у WhatsApp, повний профіль на Google Maps, простий сайт, допомога з соцмережами, автовідповіді та графіки персоналу. Або все разом, налаштоване однією командою."
-      },
-      {
-        "title": "Куди ми йдемо",
-        "text": "Починаємо з ресторанів і малого бізнесу в Італії, а далі плануємо працювати в інших країнах Європи. Росте крок за кроком, а анонсуємо лише те, що справді працює."
-      }
+    "tagline": "Staff schedules and shift swaps",
+    "slug": "shifts",
+    "forWho": [
+     "Restaurants and bars",
+     "Shops and small retail",
+     "Hotels and B&Bs",
+     "Any team with changing shifts"
+    ]
+   },
+   {
+    "number": "07",
+    "name": "KADEX Pro",
+    "label": "EVERYTHING DONE FOR YOU",
+    "tagline": "Menu, Maps and website in one package",
+    "description": "For small businesses that do not want to deal with it themselves: we combine the tools you need and set them up together.",
+    "points": [
+     "Digital menu and QR code",
+     "Google Maps profile",
+     "Website for your business",
+     "One contact person for everything"
     ],
-    "storyValuesTitle": "ЯК МИ ПРАЦЮЄМО",
-    "storyValues": [
-      {
-        "title": "Просто",
-        "text": "Один інструмент, одна зрозуміла задача, жодних складних налаштувань."
-      },
-      {
-        "title": "Чесно",
-        "text": "Кожен продукт чесно показує, чи він уже доступний, чи ще в розробці. Без хайпу й прихованих платежів."
-      },
-      {
-        "title": "Практично",
-        "text": "Ви бачите, що отримаєте, ще до оплати, і можете користуватися результатом одразу."
-      }
+    "cta": {
+     "label": "Ask about KADEX Pro",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
+    },
+    "slug": "pro",
+    "forWho": [
+     "New businesses starting from scratch",
+     "Owners with no time for digital tasks",
+     "Restaurants that want menu, Maps and site together",
+     "Anyone who prefers one contact person"
+    ]
+   }
+  ],
+  "navHome": "HOME",
+  "readMore": "READ MORE",
+  "back": "← ALL PRODUCTS",
+  "otherProducts": "OTHER KADEX PRODUCTS",
+  "aboutLink": "READ OUR STORY",
+  "storyKicker": "OUR STORY",
+  "storyTitle": "SMALL TOOLS. HONEST WORK.",
+  "storyIntro": "KADEX began with a simple observation: small businesses carry a huge amount of routine on their shoulders, and most tools were not built for them.",
+  "storyBlocks": [
+   {
+    "title": "What we noticed",
+    "text": "Behind every small business there is someone doing everything at once: taking orders by phone, answering messages late in the evening, keeping the Google profile up to date, dreaming about a website that never gets built. The routine eats the time that should go to the business itself."
+   },
+   {
+    "title": "What we decided",
+    "text": "Big software is too complex and expensive for this world. So we decided to build small, clear tools, each doing one job well and explained in one sentence: a digital menu, a Google Maps profile, a website, social media, replies to customers, staff schedules."
+   },
+   {
+    "title": "Where we are going",
+    "text": "We want any small business to get a professional digital presence quickly, at a price it sees upfront, with a real person to help. We grow step by step and only announce what truly works."
+   }
+  ],
+  "storyValuesTitle": "HOW WE WORK",
+  "storyValues": [
+   {
+    "title": "Simple",
+    "text": "One tool, one clear job, no complicated setup."
+   },
+   {
+    "title": "Honest",
+    "text": "Every product says whether it is available now or still in development. No hype and no hidden fees."
+   },
+   {
+    "title": "Practical",
+    "text": "You see what you get before you pay and can use the result right away."
+   }
+  ],
+  "langTitle": "LANGUAGE",
+  "langEurope": "EUROPE",
+  "langWorld": "WORLD",
+  "langNotice": "Translation into this language is in progress. Showing English for now.",
+  "langOnly": "FULL TRANSLATION",
+  "forWhoTitle": "WHO IT IS FOR"
+ },
+ "uk": {
+  "heroSub": "KADEX / ІНСТРУМЕНТИ ДЛЯ МАЛОГО БІЗНЕСУ",
+  "heroTitle": [
+   "МЕНЮ.",
+   "MAPS.",
+   "АВТОМАТИЗАЦІЯ."
+  ],
+  "heroDesc": "Практичні інструменти для малого бізнесу: онлайн-меню із замовленнями у WhatsApp для ресторанів, профіль на Google Maps, простий сайт і допомога з соцмережами.",
+  "exploreBtn": "ЩО ДОСТУПНО ЗАРАЗ",
+  "whatWeBuild": "01 / ЩО МИ РОБИМО",
+  "whatWeBuildTitle": "Менше дзвінків і ручної роботи, більше часу на сам бізнес.",
+  "whatWeBuildDesc": "KADEX створює прості готові інструменти: онлайн-меню для ресторанів, профілі на Google Maps, сайти, соцмережі й автоматизацію рутинних задач. Ви знаєте, що отримаєте, і можете користуватися результатом одразу.",
+  "solutionsSection": "02 / РІШЕННЯ",
+  "solutionsTitle": "ІНСТРУМЕНТИ, ЩО БЕРУТЬ РУТИНУ НА СЕБЕ.",
+  "soonLabel": "СКОРО",
+  "notifyLabel": "Повідомити про запуск",
+  "aboutSection": "03 / ПРО KADEX",
+  "aboutTitle": "ОДИН БРЕНД. ПРАКТИЧНІ ІНСТРУМЕНТИ.",
+  "aboutDesc": "KADEX — невеликий незалежний бренд. Ми робимо інструменти, які можна пояснити одним реченням і продати за зрозумілою ціною. Біля кожного продукту чесно вказано, чи він доступний зараз, чи ще в розробці.",
+  "dataLabel": "МЕНЮ",
+  "dataSub": "ДЛЯ РЕСТОРАНІВ",
+  "automationLabel": "МЕНЮ Й АВТОМАТИЗАЦІЯ",
+  "automationSub": "ДЛЯ МАЛОГО БІЗНЕСУ",
+  "connectTitle": "KADEX У СОЦМЕРЕЖАХ",
+  "ctaHeader": "KADEX / КОНТАКТ",
+  "ctaTitle": "ДАВАЙТЕ ПОГОВОРИМО.",
+  "ctaDesc": "Питання щодо меню для вашого закладу чи інших наших інструментів? Напишіть нам, зазвичай відповідаємо протягом дня.",
+  "navSolutions": "РІШЕННЯ",
+  "navAbout": "ПРО НАС",
+  "navContact": "КОНТАКТИ",
+  "selectLang": "ОБРАТИ МОВУ",
+  "solutionsList": [
+   {
+    "number": "01",
+    "name": "KADEX Menu",
+    "label": "ОНЛАЙН-МЕНЮ ДЛЯ РЕСТОРАНІВ",
+    "tagline": "Ваше меню в телефоні гостя, замовлення одразу у ваш WhatsApp",
+    "description": "Для піцерій, ресторанів і кафе. Гість сканує QR-код, переглядає меню й надсилає замовлення: воно приходить вам у WhatsApp уже написаним. Менше помилок по телефону й менше стресу в години пік. Усе налаштовуємо за вас.",
+    "points": [
+     "Меню з фото, цінами й алергенами",
+     "QR-код для столиків, винесення й флаєрів",
+     "Замовлення приходить готовим повідомленням у WhatsApp",
+     "Італійською та англійською, ціни легко оновити"
     ],
-    "langTitle": "МОВА",
-    "langEurope": "ЄВРОПА",
-    "langWorld": "СВІТ",
-    "langNotice": "Переклад цією мовою ще в роботі. Поки показуємо англійською.",
-    "langOnly": "ПОВНИЙ ПЕРЕКЛАД"
-  },
-  "it": {
-    "heroSub": "KADEX / STRUMENTI PER PICCOLE IMPRESE",
-    "heroTitle": [
-      "MENU.",
-      "MAPS.",
-      "AUTOMAZIONE."
+    "pricing": "Від €150 разово за запуск · Хостинг і оновлення від €15/міс",
+    "cta": {
+     "label": "Хочу своє меню",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
+    },
+    "slug": "menu",
+    "forWho": [
+     "Піцерії та заклади на винос",
+     "Ресторани й траторії",
+     "Кафе й бари",
+     "Агротуризми та ресторани при фермах"
+    ]
+   },
+   {
+    "number": "02",
+    "name": "KADEX Reply",
+    "soon": true,
+    "label": "АВТОВІДПОВІДІ В INSTAGRAM",
+    "description": "Помічник для бізнес-акаунта Instagram: відповідатиме на типові питання клієнтів (ціни, графік, наявність), коли ви зайняті. У розробці.",
+    "points": [
+     "Відповіді в Direct і на коментарі",
+     "Відповіді на основі ваших цін та інформації",
+     "Контроль розмов залишається за вами",
+     "Для малого бізнесу"
     ],
-    "heroDesc": "Strumenti pratici per le piccole imprese: menu digitali con ordini su WhatsApp per ristoranti, un buon profilo su Google Maps, un sito semplice e aiuto con i social.",
-    "exploreBtn": "COSA È DISPONIBILE",
-    "whatWeBuild": "01 / COSA FACCIAMO",
-    "whatWeBuildTitle": "Meno telefonate e lavoro manuale, più tempo per la tua attività.",
-    "whatWeBuildDesc": "KADEX realizza strumenti semplici e pronti all'uso: menu digitali per ristoranti, profili Google Maps, siti web, social e automazione dei compiti ripetitivi. Sai cosa ottieni e il risultato si usa subito.",
-    "solutionsSection": "02 / SOLUZIONI",
-    "solutionsTitle": "STRUMENTI CHE FANNO IL LAVORO RIPETITIVO.",
-    "soonLabel": "IN ARRIVO",
-    "notifyLabel": "Avvisami al lancio",
-    "aboutSection": "03 / CHI SIAMO",
-    "aboutTitle": "UN MARCHIO. STRUMENTI CONCRETI.",
-    "aboutDesc": "KADEX è un piccolo marchio indipendente. Creiamo strumenti che si spiegano in una frase e si vendono a un prezzo chiaro. Per ogni prodotto indichiamo onestamente se è già disponibile o ancora in sviluppo.",
-    "dataLabel": "MENU",
-    "dataSub": "PER RISTORANTI",
-    "automationLabel": "MENU E AUTOMAZIONE",
-    "automationSub": "PER PICCOLE IMPRESE",
-    "connectTitle": "SEGUI KADEX",
-    "ctaHeader": "KADEX / CONTATTI",
-    "ctaTitle": "PARLIAMONE.",
-    "ctaDesc": "Domande su un menu per il tuo locale o su un altro dei nostri strumenti? Scrivici, di solito rispondiamo entro un giorno.",
-    "navSolutions": "SOLUZIONI",
-    "navAbout": "CHI SIAMO",
-    "navContact": "CONTATTI",
-    "selectLang": "SELEZIONA LINGUA",
-    "solutionsList": [
-      {
-        "number": "01",
-        "name": "KADEX Menu",
-        "label": "MENU DIGITALI PER RISTORANTI",
-        "tagline": "Il tuo menu sul telefono del cliente, gli ordini direttamente sul tuo WhatsApp",
-        "description": "Per pizzerie, trattorie e ristoranti. Il cliente inquadra il QR code, sfoglia il menu e invia l'ordine: vi arriva su WhatsApp già scritto. Meno errori al telefono e meno stress nelle ore di punta. Alla configurazione pensiamo noi.",
-        "points": [
-          "Menu con foto, prezzi e allergeni",
-          "QR code per tavoli, asporto e volantini",
-          "Gli ordini arrivano come messaggio WhatsApp già pronto",
-          "In italiano e inglese, prezzi facili da aggiornare"
-        ],
-        "pricing": "Da 150 € una tantum per l'attivazione · Hosting e aggiornamenti da 15 €/mese",
-        "cta": {
-          "label": "Voglio il mio menu",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20richiesta"
-        },
-        "slug": "menu"
-      },
-      {
-        "number": "02",
-        "name": "KADEX Reply",
-        "soon": true,
-        "label": "RISPOSTE AUTOMATICHE SU INSTAGRAM",
-        "description": "Un assistente per l'Instagram della tua attività: risponderà alle domande più comuni dei clienti (prezzi, orari, disponibilità) quando sei occupato. In sviluppo.",
-        "points": [
-          "Risposte ai messaggi diretti e ai commenti",
-          "Risposte basate sui tuoi prezzi e informazioni",
-          "Le conversazioni restano sotto il tuo controllo",
-          "Pensato per piccole imprese"
-        ],
-        "tagline": "Risposte automatiche su Instagram per la tua attività",
-        "slug": "reply"
-      },
-      {
-        "number": "03",
-        "name": "KADEX Maps",
-        "label": "PROFILO GOOGLE DELL'ATTIVITÀ",
-        "tagline": "Fatti trovare su Google Maps",
-        "description": "Configuriamo e sistemiamo il tuo profilo Google Business, così i clienti vicini ti trovano e vedono orari, foto e recensioni.",
-        "points": [
-          "Profilo completo: orari, foto, servizi",
-          "Categoria e contatti corretti",
-          "Più facile chiamarti o venirti a trovare",
-          "Configurazione una tantum, senza contratti lunghi"
-        ],
-        "cta": {
-          "label": "Chiedi di KADEX Maps",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
-        },
-        "slug": "maps"
-      },
-      {
-        "number": "04",
-        "name": "KADEX Social",
-        "label": "GESTIONE DEI SOCIAL",
-        "tagline": "Gestiamo il tuo Instagram e Facebook",
-        "description": "Pianifichiamo, progettiamo e pubblichiamo i post per la tua attività e rispondiamo ai commenti, così le tue pagine restano attive senza rubarti tempo.",
-        "points": [
-          "Piano contenuti mensile da approvare",
-          "Post con copertine curate",
-          "Pubblicazione su Instagram e Facebook",
-          "Report mensile: cosa ha funzionato"
-        ],
-        "cta": {
-          "label": "Chiedi di KADEX Social",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
-        },
-        "slug": "social"
-      },
-      {
-        "number": "05",
-        "name": "KADEX Site",
-        "label": "SITO PER LA TUA ATTIVITÀ",
-        "tagline": "Un sito semplice che funziona da telefono",
-        "description": "Un sito pulito e veloce: chi sei, cosa offri, come contattarti, con modulo di contatto o prenotazione.",
-        "points": [
-          "Sito vetrina adatto al telefono",
-          "Servizi, foto e contatti",
-          "Modulo di contatto o prenotazione",
-          "Dominio e hosting a nostro carico"
-        ],
-        "cta": {
-          "label": "Chiedi di KADEX Site",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
-        },
-        "slug": "site"
-      },
-      {
-        "number": "06",
-        "name": "KADEX Shifts",
-        "soon": true,
-        "label": "TURNI DEL PERSONALE",
-        "description": "Pianificazione dei turni per piccoli team: il responsabile crea il calendario del mese, i dipendenti vedono i propri turni e chiedono cambi o giorni liberi dal telefono. In sviluppo.",
-        "points": [
-          "Turni mensili",
-          "Richieste di cambio turno",
-          "Richieste di giorni liberi",
-          "Riepilogo ore lavorate"
-        ],
-        "tagline": "Turni del personale e cambi turno",
-        "slug": "shifts"
-      },
-      {
-        "number": "07",
-        "name": "KADEX Pro",
-        "label": "TUTTO CHIAVI IN MANO",
-        "tagline": "Menu, Maps e sito in un unico pacchetto",
-        "description": "Per le piccole attività che non vogliono occuparsene: uniamo gli strumenti che servono e li configuriamo insieme.",
-        "points": [
-          "Menu digitale e codice QR",
-          "Profilo Google Maps",
-          "Sito per la tua attività",
-          "Un unico referente per tutto"
-        ],
-        "cta": {
-          "label": "Chiedi di KADEX Pro",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
-        },
-        "slug": "pro"
-      }
+    "tagline": "Автовідповіді в Instagram для вашого бізнесу",
+    "slug": "reply",
+    "forWho": [
+     "Салони краси й б'юті-студії",
+     "Магазини й бутики",
+     "Ресторани й кафе",
+     "Будь-який бізнес, якому багато пишуть в Instagram"
+    ]
+   },
+   {
+    "number": "03",
+    "name": "KADEX Maps",
+    "label": "GOOGLE-ПРОФІЛЬ БІЗНЕСУ",
+    "tagline": "Щоб вас знаходили на Google Maps",
+    "description": "Налаштовуємо й приводимо до ладу ваш профіль у Google, щоб клієнти поруч знаходили вас, бачили графік, фото й відгуки.",
+    "points": [
+     "Повний профіль: графік, фото, послуги",
+     "Правильна категорія й контакти",
+     "Місцевим клієнтам легше зателефонувати чи прийти",
+     "Разове налаштування, без довгих контрактів"
     ],
-    "navHome": "HOME",
-    "readMore": "SCOPRI DI PIÙ",
-    "back": "← TUTTI I PRODOTTI",
-    "otherProducts": "ALTRI PRODOTTI KADEX",
-    "aboutLink": "LEGGI LA NOSTRA STORIA",
-    "storyKicker": "LA NOSTRA STORIA",
-    "storyTitle": "PICCOLI STRUMENTI. LAVORO ONESTO.",
-    "storyIntro": "KADEX è un piccolo marchio indipendente nato in Ucraina. Realizziamo strumenti pratici per le piccole imprese: cose che si spiegano in una frase, si configurano in fretta e si pagano a un prezzo chiaro.",
-    "storyBlocks": [
-      {
-        "title": "Da dove siamo partiti",
-        "text": "Le piccole attività (una pizzeria, un bar, un negozio di quartiere) perdono tempo in lavori ripetitivi: ordini al telefono, messaggi senza risposta, un profilo Google non aggiornato, nessun sito. I grandi software sono troppo complessi e costosi per loro. Volevamo creare qualcosa di più semplice."
-      },
-      {
-        "title": "Cosa realizziamo",
-        "text": "Piccoli strumenti che fanno bene un solo lavoro: menu digitale con ordini su WhatsApp, profilo Google Maps completo, un sito semplice, aiuto con i social, risposte automatiche e turni del personale. Oppure tutto insieme, configurato da un unico team."
-      },
-      {
-        "title": "Dove stiamo andando",
-        "text": "Partiamo da ristoranti e piccole imprese in Italia, con l'idea di lavorare in altri paesi europei. Cresciamo passo dopo passo e annunciamo solo ciò che funziona davvero."
-      }
+    "cta": {
+     "label": "Запитати про KADEX Maps",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
+    },
+    "slug": "maps",
+    "forWho": [
+     "Ресторани, кафе й бари",
+     "Салони, барбершопи й клініки",
+     "Місцеві магазини й майстерні",
+     "Будь-який бізнес, якого клієнти шукають поруч"
+    ]
+   },
+   {
+    "number": "04",
+    "name": "KADEX Social",
+    "label": "ВЕДЕННЯ СОЦМЕРЕЖ",
+    "tagline": "Ведемо ваші Instagram і Facebook",
+    "description": "Плануємо, оформлюємо й публікуємо пости для вашого бізнесу та відповідаємо на коментарі, щоб ваші сторінки жили без витрат вашого часу.",
+    "points": [
+     "Контент-план на місяць, який ви погоджуєте",
+     "Пости з оформленими обкладинками",
+     "Публікація в Instagram і Facebook",
+     "Звіт за місяць: що спрацювало"
     ],
-    "storyValuesTitle": "COME LAVORIAMO",
-    "storyValues": [
-      {
-        "title": "Semplice",
-        "text": "Uno strumento, un compito chiaro, nessuna configurazione complicata."
-      },
-      {
-        "title": "Onesto",
-        "text": "Ogni prodotto dice chiaramente se è già disponibile o ancora in sviluppo. Niente hype, niente costi nascosti."
-      },
-      {
-        "title": "Pratico",
-        "text": "Vedi cosa ottieni prima di pagare e puoi usare subito il risultato."
-      }
+    "cta": {
+     "label": "Запитати про KADEX Social",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
+    },
+    "slug": "social",
+    "forWho": [
+     "Ресторани й кафе",
+     "Б'юті та велнес",
+     "Місцеві магазини",
+     "Бізнес, у якого немає часу постити регулярно"
+    ]
+   },
+   {
+    "number": "05",
+    "name": "KADEX Site",
+    "label": "САЙТ ДЛЯ БІЗНЕСУ",
+    "tagline": "Простий сайт, що добре працює на телефоні",
+    "description": "Чистий швидкий сайт: хто ви, що пропонуєте, як звʼязатися, з формою звʼязку або бронювання.",
+    "points": [
+     "Зручний на телефоні сайт-візитка",
+     "Ваші послуги, фото й контакти",
+     "Форма звʼязку або бронювання",
+     "Домен і хостинг налаштовуємо ми"
     ],
-    "langTitle": "LINGUA",
-    "langEurope": "EUROPA",
-    "langWorld": "MONDO",
-    "langNotice": "La traduzione in questa lingua è in corso. Per ora mostriamo l'inglese.",
-    "langOnly": "TRADUZIONE COMPLETA"
-  },
-  "pl": {
-    "heroSub": "KADEX / NARZĘDZIA DLA MAŁYCH FIRM",
-    "heroTitle": [
-      "MENU.",
-      "MAPS.",
-      "AUTOMATYZACJA."
+    "cta": {
+     "label": "Запитати про KADEX Site",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
+    },
+    "slug": "site",
+    "forWho": [
+     "Малі ресторани й готелі",
+     "Майстри та надавачі послуг",
+     "Студії й фрилансери",
+     "Бізнес, який поки має лише соцмережі"
+    ]
+   },
+   {
+    "number": "06",
+    "name": "KADEX Shifts",
+    "soon": true,
+    "label": "ГРАФІКИ ПЕРСОНАЛУ",
+    "description": "Планування змін для невеликих команд: менеджер складає графік на місяць, а працівники бачать свої зміни й просять обмін або вихідний з телефона. У розробці.",
+    "points": [
+     "Графік змін на місяць",
+     "Запити на обмін змінами",
+     "Запити на вихідні",
+     "Облік відпрацьованих годин"
     ],
-    "heroDesc": "Praktyczne narzędzia dla małych firm: menu online z zamówieniami przez WhatsApp dla restauracji, dobry profil w Google Maps, prosta strona i pomoc w social mediach.",
-    "exploreBtn": "CO JEST DOSTĘPNE",
-    "whatWeBuild": "01 / CO ROBIMY",
-    "whatWeBuildTitle": "Mniej telefonów i ręcznej pracy, więcej czasu na biznes.",
-    "whatWeBuildDesc": "KADEX tworzy proste, gotowe narzędzia: menu online dla restauracji, profile w Google Maps, strony internetowe, social media i automatyzację powtarzalnych zadań. Wiesz, co dostajesz, i korzystasz z efektu od razu.",
-    "solutionsSection": "02 / ROZWIĄZANIA",
-    "solutionsTitle": "NARZĘDZIA, KTÓRE PRZEJMUJĄ RUTYNĘ.",
-    "soonLabel": "WKRÓTCE",
-    "notifyLabel": "Powiadom mnie o starcie",
-    "aboutSection": "03 / O KADEX",
-    "aboutTitle": "JEDNA MARKA. PRAKTYCZNE NARZĘDZIA.",
-    "aboutDesc": "KADEX to mała, niezależna marka. Tworzymy narzędzia, które da się wyjaśnić jednym zdaniem i sprzedać po jasnej cenie. Przy każdym produkcie uczciwie piszemy, czy jest już dostępny, czy jeszcze w przygotowaniu.",
-    "dataLabel": "MENU",
-    "dataSub": "DLA RESTAURACJI",
-    "automationLabel": "MENU I AUTOMATYZACJA",
-    "automationSub": "DLA MAŁYCH FIRM",
-    "connectTitle": "KADEX W MEDIACH",
-    "ctaHeader": "KADEX / KONTAKT",
-    "ctaTitle": "POROZMAWIAJMY.",
-    "ctaDesc": "Pytania o menu dla Twojego lokalu lub inne nasze narzędzia? Napisz do nas, zwykle odpowiadamy w ciągu dnia.",
-    "navSolutions": "ROZWIĄZANIA",
-    "navAbout": "O NAS",
-    "navContact": "KONTAKT",
-    "selectLang": "WYBIERZ JĘZYK",
-    "solutionsList": [
-      {
-        "number": "01",
-        "name": "KADEX Menu",
-        "label": "MENU ONLINE DLA RESTAURACJI",
-        "tagline": "Twoje menu w telefonie gościa, zamówienia prosto na Twój WhatsApp",
-        "description": "Dla pizzerii, restauracji i kawiarni. Gość skanuje kod QR, przegląda menu i wysyła zamówienie: trafia ono na Twój WhatsApp już spisane. Mniej pomyłek przez telefon i mniej stresu w godzinach szczytu. Wszystko konfigurujemy za Ciebie.",
-        "points": [
-          "Menu ze zdjęciami, cenami i alergenami",
-          "Kod QR na stoliki, na wynos i na ulotki",
-          "Zamówienia przychodzą jako gotowa wiadomość WhatsApp",
-          "Po włosku i angielsku, łatwa zmiana cen"
-        ],
-        "pricing": "Od 150 € jednorazowo za uruchomienie · Hosting i aktualizacje od 15 €/miesiąc",
-        "cta": {
-          "label": "Chcę swoje menu",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20zapytanie"
-        },
-        "slug": "menu"
-      },
-      {
-        "number": "02",
-        "name": "KADEX Reply",
-        "soon": true,
-        "label": "AUTOODPOWIEDZI NA INSTAGRAMIE",
-        "description": "Asystent dla firmowego Instagrama: będzie odpowiadał na typowe pytania klientów (ceny, godziny otwarcia, dostępność), gdy jesteś zajęty. W przygotowaniu.",
-        "points": [
-          "Odpowiedzi w wiadomościach prywatnych i na komentarze",
-          "Odpowiedzi na podstawie Twoich cen i informacji",
-          "Kontrola nad rozmowami zostaje u Ciebie",
-          "Dla małych firm"
-        ],
-        "tagline": "Automatyczne odpowiedzi na Instagramie dla Twojej firmy",
-        "slug": "reply"
-      },
-      {
-        "number": "03",
-        "name": "KADEX Maps",
-        "label": "PROFIL FIRMY W GOOGLE",
-        "tagline": "Bądź widoczny w Google Maps",
-        "description": "Konfigurujemy i porządkujemy Twój profil w Google, aby klienci z okolicy Cię znajdowali i widzieli godziny, zdjęcia i opinie.",
-        "points": [
-          "Pełny profil: godziny, zdjęcia, usługi",
-          "Właściwa kategoria i dane kontaktowe",
-          "Łatwiej zadzwonić lub przyjść",
-          "Jednorazowa konfiguracja, bez długich umów"
-        ],
-        "cta": {
-          "label": "Zapytaj o KADEX Maps",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
-        },
-        "slug": "maps"
-      },
-      {
-        "number": "04",
-        "name": "KADEX Social",
-        "label": "PROWADZENIE SOCIAL MEDIÓW",
-        "tagline": "Prowadzimy Twój Instagram i Facebook",
-        "description": "Planujemy, projektujemy i publikujemy posty dla Twojej firmy oraz odpowiadamy na komentarze, aby Twoje strony były aktywne bez zabierania Ci czasu.",
-        "points": [
-          "Miesięczny plan treści do zatwierdzenia",
-          "Posty z zaprojektowanymi okładkami",
-          "Publikacja na Instagramie i Facebooku",
-          "Miesięczny raport: co zadziałało"
-        ],
-        "cta": {
-          "label": "Zapytaj o KADEX Social",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
-        },
-        "slug": "social"
-      },
-      {
-        "number": "05",
-        "name": "KADEX Site",
-        "label": "STRONA DLA TWOJEJ FIRMY",
-        "tagline": "Prosta strona, która działa na telefonie",
-        "description": "Czysta, szybka strona: kim jesteś, co oferujesz, jak się skontaktować, z formularzem kontaktu lub rezerwacji.",
-        "points": [
-          "Strona wizytówka dla telefonów",
-          "Usługi, zdjęcia i kontakt",
-          "Formularz kontaktu lub rezerwacji",
-          "Domenę i hosting konfigurujemy my"
-        ],
-        "cta": {
-          "label": "Zapytaj o KADEX Site",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
-        },
-        "slug": "site"
-      },
-      {
-        "number": "06",
-        "name": "KADEX Shifts",
-        "soon": true,
-        "label": "GRAFIKI PRACOWNIKÓW",
-        "description": "Planowanie zmian dla małych zespołów: kierownik układa grafik na miesiąc, a pracownicy widzą swoje zmiany i proszą o zamianę lub wolne z telefonu. W przygotowaniu.",
-        "points": [
-          "Miesięczny grafik zmian",
-          "Prośby o zamianę zmian",
-          "Prośby o dni wolne",
-          "Podsumowanie przepracowanych godzin"
-        ],
-        "tagline": "Grafiki pracowników i zamiany zmian",
-        "slug": "shifts"
-      },
-      {
-        "number": "07",
-        "name": "KADEX Pro",
-        "label": "WSZYSTKO POD KLUCZ",
-        "tagline": "Menu, Maps i strona w jednym pakiecie",
-        "description": "Dla małych firm, które nie chcą zajmować się tym same: łączymy potrzebne narzędzia i konfigurujemy je razem.",
-        "points": [
-          "Cyfrowe menu i kod QR",
-          "Profil w Google Maps",
-          "Strona dla firmy",
-          "Jeden opiekun do wszystkiego"
-        ],
-        "cta": {
-          "label": "Zapytaj o KADEX Pro",
-          "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
-        },
-        "slug": "pro"
-      }
+    "tagline": "Графіки персоналу й обмін змінами",
+    "slug": "shifts",
+    "forWho": [
+     "Ресторани й бари",
+     "Магазини й невелика роздрібна торгівля",
+     "Готелі та B&B",
+     "Будь-яка команда зі змінним графіком"
+    ]
+   },
+   {
+    "number": "07",
+    "name": "KADEX Pro",
+    "label": "УСЕ ПІД КЛЮЧ",
+    "tagline": "Меню, Maps і сайт в одному пакеті",
+    "description": "Для малого бізнесу, який не хоче розбиратися сам: обʼєднуємо потрібні інструменти й налаштовуємо разом.",
+    "points": [
+     "Онлайн-меню та QR-код",
+     "Профіль на Google Maps",
+     "Сайт для бізнесу",
+     "Одна контактна особа на все"
     ],
-    "navHome": "STRONA GŁÓWNA",
-    "readMore": "CZYTAJ WIĘCEJ",
-    "back": "← WSZYSTKIE PRODUKTY",
-    "otherProducts": "INNE PRODUKTY KADEX",
-    "aboutLink": "PRZECZYTAJ NASZĄ HISTORIĘ",
-    "storyKicker": "NASZA HISTORIA",
-    "storyTitle": "MAŁE NARZĘDZIA. UCZCIWA PRACA.",
-    "storyIntro": "KADEX to mała, niezależna marka stworzona w Ukrainie. Robimy praktyczne narzędzia dla małych firm: rzeczy, które da się wyjaśnić jednym zdaniem, szybko skonfigurować i kupić po jasnej cenie.",
-    "storyBlocks": [
-      {
-        "title": "Skąd to się wzięło",
-        "text": "Małe firmy (pizzeria, kawiarnia, lokalny sklep) tracą czas na rutynę: zamówienia telefoniczne, wiadomości bez odpowiedzi, nieaktualny profil w Google, brak strony. Duże programy są dla nich zbyt skomplikowane i drogie. Chcieliśmy zrobić coś prostszego."
-      },
-      {
-        "title": "Co robimy",
-        "text": "Małe narzędzia, które dobrze wykonują jedno zadanie: menu online z zamówieniami przez WhatsApp, pełny profil w Google Maps, prosta strona, pomoc w social mediach, automatyczne odpowiedzi i grafiki pracowników. Albo wszystko razem, skonfigurowane przez jeden zespół."
-      },
-      {
-        "title": "Dokąd zmierzamy",
-        "text": "Zaczynamy od restauracji i małych firm we Włoszech, z planem pracy w innych krajach Europy. Rośniemy krok po kroku i ogłaszamy tylko to, co naprawdę działa."
-      }
+    "cta": {
+     "label": "Запитати про KADEX Pro",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
+    },
+    "slug": "pro",
+    "forWho": [
+     "Нові бізнеси, що починають з нуля",
+     "Власники, яким нема коли займатися цифровими справами",
+     "Ресторани, що хочуть меню, Maps і сайт разом",
+     "Усі, хто воліє мати одну контактну особу"
+    ]
+   }
+  ],
+  "navHome": "ГОЛОВНА",
+  "readMore": "ДОКЛАДНІШЕ",
+  "back": "← УСІ ПРОДУКТИ",
+  "otherProducts": "ІНШІ ПРОДУКТИ KADEX",
+  "aboutLink": "ПРОЧИТАТИ НАШУ ІСТОРІЮ",
+  "storyKicker": "НАША ІСТОРІЯ",
+  "storyTitle": "МАЛІ ІНСТРУМЕНТИ. ЧЕСНА РОБОТА.",
+  "storyIntro": "KADEX почався з простого спостереження: малий бізнес тягне на собі величезну кількість рутини, а більшість інструментів створені не для нього.",
+  "storyBlocks": [
+   {
+    "title": "Що ми помітили",
+    "text": "За кожним малим бізнесом стоїть людина, яка робить усе одночасно: приймає замовлення по телефону, пізно ввечері відповідає на повідомлення, підтримує профіль у Google, мріє про сайт, який так і не зʼявляється. Рутина забирає час, який мав би йти на сам бізнес."
+   },
+   {
+    "title": "Що ми вирішили",
+    "text": "Великі програми надто складні й дорогі для такого бізнесу. Тож ми вирішили робити невеликі зрозумілі інструменти, кожен з яких добре виконує одну задачу й пояснюється одним реченням: онлайн-меню, профіль на Google Maps, сайт, соцмережі, відповіді клієнтам, графіки персоналу."
+   },
+   {
+    "title": "Куди ми йдемо",
+    "text": "Ми хочемо, щоб будь-який малий бізнес міг швидко отримати професійну присутність в інтернеті за ціною, яку видно наперед, і з живою людиною, яка допоможе. Ми ростемо крок за кроком і анонсуємо лише те, що справді працює."
+   }
+  ],
+  "storyValuesTitle": "ЯК МИ ПРАЦЮЄМО",
+  "storyValues": [
+   {
+    "title": "Просто",
+    "text": "Один інструмент, одна зрозуміла задача, жодних складних налаштувань."
+   },
+   {
+    "title": "Чесно",
+    "text": "Кожен продукт чесно показує, чи він уже доступний, чи ще в розробці. Без хайпу й прихованих платежів."
+   },
+   {
+    "title": "Практично",
+    "text": "Ви бачите, що отримаєте, ще до оплати, і можете користуватися результатом одразу."
+   }
+  ],
+  "langTitle": "МОВА",
+  "langEurope": "ЄВРОПА",
+  "langWorld": "СВІТ",
+  "langNotice": "Переклад цією мовою ще в роботі. Поки показуємо англійською.",
+  "langOnly": "ПОВНИЙ ПЕРЕКЛАД",
+  "forWhoTitle": "КОМУ ЦЕ ПІДХОДИТЬ"
+ },
+ "it": {
+  "heroSub": "KADEX / STRUMENTI PER PICCOLE IMPRESE",
+  "heroTitle": [
+   "MENU.",
+   "MAPS.",
+   "AUTOMAZIONE."
+  ],
+  "heroDesc": "Strumenti pratici per le piccole imprese: menu digitali con ordini su WhatsApp per ristoranti, un buon profilo su Google Maps, un sito semplice e aiuto con i social.",
+  "exploreBtn": "COSA È DISPONIBILE",
+  "whatWeBuild": "01 / COSA FACCIAMO",
+  "whatWeBuildTitle": "Meno telefonate e lavoro manuale, più tempo per la tua attività.",
+  "whatWeBuildDesc": "KADEX realizza strumenti semplici e pronti all'uso: menu digitali per ristoranti, profili Google Maps, siti web, social e automazione dei compiti ripetitivi. Sai cosa ottieni e il risultato si usa subito.",
+  "solutionsSection": "02 / SOLUZIONI",
+  "solutionsTitle": "STRUMENTI CHE FANNO IL LAVORO RIPETITIVO.",
+  "soonLabel": "IN ARRIVO",
+  "notifyLabel": "Avvisami al lancio",
+  "aboutSection": "03 / CHI SIAMO",
+  "aboutTitle": "UN MARCHIO. STRUMENTI CONCRETI.",
+  "aboutDesc": "KADEX è un piccolo marchio indipendente. Creiamo strumenti che si spiegano in una frase e si vendono a un prezzo chiaro. Per ogni prodotto indichiamo onestamente se è già disponibile o ancora in sviluppo.",
+  "dataLabel": "MENU",
+  "dataSub": "PER RISTORANTI",
+  "automationLabel": "MENU E AUTOMAZIONE",
+  "automationSub": "PER PICCOLE IMPRESE",
+  "connectTitle": "SEGUI KADEX",
+  "ctaHeader": "KADEX / CONTATTI",
+  "ctaTitle": "PARLIAMONE.",
+  "ctaDesc": "Domande su un menu per il tuo locale o su un altro dei nostri strumenti? Scrivici, di solito rispondiamo entro un giorno.",
+  "navSolutions": "SOLUZIONI",
+  "navAbout": "CHI SIAMO",
+  "navContact": "CONTATTI",
+  "selectLang": "SELEZIONA LINGUA",
+  "solutionsList": [
+   {
+    "number": "01",
+    "name": "KADEX Menu",
+    "label": "MENU DIGITALI PER RISTORANTI",
+    "tagline": "Il tuo menu sul telefono del cliente, gli ordini direttamente sul tuo WhatsApp",
+    "description": "Per pizzerie, trattorie e ristoranti. Il cliente inquadra il QR code, sfoglia il menu e invia l'ordine: vi arriva su WhatsApp già scritto. Meno errori al telefono e meno stress nelle ore di punta. Alla configurazione pensiamo noi.",
+    "points": [
+     "Menu con foto, prezzi e allergeni",
+     "QR code per tavoli, asporto e volantini",
+     "Gli ordini arrivano come messaggio WhatsApp già pronto",
+     "In italiano e inglese, prezzi facili da aggiornare"
     ],
-    "storyValuesTitle": "JAK PRACUJEMY",
-    "storyValues": [
-      {
-        "title": "Prosto",
-        "text": "Jedno narzędzie, jedno jasne zadanie, bez skomplikowanej konfiguracji."
-      },
-      {
-        "title": "Uczciwie",
-        "text": "Przy każdym produkcie piszemy, czy jest już dostępny, czy jeszcze w przygotowaniu. Bez szumu i ukrytych opłat."
-      },
-      {
-        "title": "Praktycznie",
-        "text": "Widzisz, co dostajesz, zanim zapłacisz, i korzystasz z efektu od razu."
-      }
+    "pricing": "Da 150 € una tantum per l'attivazione · Hosting e aggiornamenti da 15 €/mese",
+    "cta": {
+     "label": "Voglio il mio menu",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20richiesta"
+    },
+    "slug": "menu",
+    "forWho": [
+     "Pizzerie e locali da asporto",
+     "Ristoranti e trattorie",
+     "Bar e caffetterie",
+     "Agriturismi e ristoranti di campagna"
+    ]
+   },
+   {
+    "number": "02",
+    "name": "KADEX Reply",
+    "soon": true,
+    "label": "RISPOSTE AUTOMATICHE SU INSTAGRAM",
+    "description": "Un assistente per l'Instagram della tua attività: risponderà alle domande più comuni dei clienti (prezzi, orari, disponibilità) quando sei occupato. In sviluppo.",
+    "points": [
+     "Risposte ai messaggi diretti e ai commenti",
+     "Risposte basate sui tuoi prezzi e informazioni",
+     "Le conversazioni restano sotto il tuo controllo",
+     "Pensato per piccole imprese"
     ],
-    "langTitle": "JĘZYK",
-    "langEurope": "EUROPA",
-    "langWorld": "ŚWIAT",
-    "langNotice": "Tłumaczenie na ten język jest w przygotowaniu. Na razie pokazujemy angielski.",
-    "langOnly": "PEŁNE TŁUMACZENIE"
-  }
+    "tagline": "Risposte automatiche su Instagram per la tua attività",
+    "slug": "reply",
+    "forWho": [
+     "Saloni e centri estetici",
+     "Negozi e boutique",
+     "Ristoranti e bar",
+     "Ogni attività che riceve molte domande su Instagram"
+    ]
+   },
+   {
+    "number": "03",
+    "name": "KADEX Maps",
+    "label": "PROFILO GOOGLE DELL'ATTIVITÀ",
+    "tagline": "Fatti trovare su Google Maps",
+    "description": "Configuriamo e sistemiamo il tuo profilo Google Business, così i clienti vicini ti trovano e vedono orari, foto e recensioni.",
+    "points": [
+     "Profilo completo: orari, foto, servizi",
+     "Categoria e contatti corretti",
+     "Più facile chiamarti o venirti a trovare",
+     "Configurazione una tantum, senza contratti lunghi"
+    ],
+    "cta": {
+     "label": "Chiedi di KADEX Maps",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
+    },
+    "slug": "maps",
+    "forWho": [
+     "Ristoranti, bar e caffè",
+     "Saloni, barbieri e studi medici",
+     "Negozi e botteghe di quartiere",
+     "Ogni attività che i clienti cercano nei dintorni"
+    ]
+   },
+   {
+    "number": "04",
+    "name": "KADEX Social",
+    "label": "GESTIONE DEI SOCIAL",
+    "tagline": "Gestiamo il tuo Instagram e Facebook",
+    "description": "Pianifichiamo, progettiamo e pubblichiamo i post per la tua attività e rispondiamo ai commenti, così le tue pagine restano attive senza rubarti tempo.",
+    "points": [
+     "Piano contenuti mensile da approvare",
+     "Post con copertine curate",
+     "Pubblicazione su Instagram e Facebook",
+     "Report mensile: cosa ha funzionato"
+    ],
+    "cta": {
+     "label": "Chiedi di KADEX Social",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
+    },
+    "slug": "social",
+    "forWho": [
+     "Ristoranti e bar",
+     "Bellezza e benessere",
+     "Negozi di quartiere",
+     "Attività senza tempo per pubblicare con regolarità"
+    ]
+   },
+   {
+    "number": "05",
+    "name": "KADEX Site",
+    "label": "SITO PER LA TUA ATTIVITÀ",
+    "tagline": "Un sito semplice che funziona da telefono",
+    "description": "Un sito pulito e veloce: chi sei, cosa offri, come contattarti, con modulo di contatto o prenotazione.",
+    "points": [
+     "Sito vetrina adatto al telefono",
+     "Servizi, foto e contatti",
+     "Modulo di contatto o prenotazione",
+     "Dominio e hosting a nostro carico"
+    ],
+    "cta": {
+     "label": "Chiedi di KADEX Site",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
+    },
+    "slug": "site",
+    "forWho": [
+     "Piccoli ristoranti e hotel",
+     "Artigiani e fornitori di servizi",
+     "Studi e liberi professionisti",
+     "Attività che per ora hanno solo i social"
+    ]
+   },
+   {
+    "number": "06",
+    "name": "KADEX Shifts",
+    "soon": true,
+    "label": "TURNI DEL PERSONALE",
+    "description": "Pianificazione dei turni per piccoli team: il responsabile crea il calendario del mese, i dipendenti vedono i propri turni e chiedono cambi o giorni liberi dal telefono. In sviluppo.",
+    "points": [
+     "Turni mensili",
+     "Richieste di cambio turno",
+     "Richieste di giorni liberi",
+     "Riepilogo ore lavorate"
+    ],
+    "tagline": "Turni del personale e cambi turno",
+    "slug": "shifts",
+    "forWho": [
+     "Ristoranti e bar",
+     "Negozi e piccolo commercio",
+     "Hotel e B&B",
+     "Ogni team con turni variabili"
+    ]
+   },
+   {
+    "number": "07",
+    "name": "KADEX Pro",
+    "label": "TUTTO CHIAVI IN MANO",
+    "tagline": "Menu, Maps e sito in un unico pacchetto",
+    "description": "Per le piccole attività che non vogliono occuparsene: uniamo gli strumenti che servono e li configuriamo insieme.",
+    "points": [
+     "Menu digitale e codice QR",
+     "Profilo Google Maps",
+     "Sito per la tua attività",
+     "Un unico referente per tutto"
+    ],
+    "cta": {
+     "label": "Chiedi di KADEX Pro",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
+    },
+    "slug": "pro",
+    "forWho": [
+     "Nuove attività che partono da zero",
+     "Titolari senza tempo per il digitale",
+     "Ristoranti che vogliono menu, Maps e sito insieme",
+     "Chi preferisce un unico referente"
+    ]
+   }
+  ],
+  "navHome": "HOME",
+  "readMore": "SCOPRI DI PIÙ",
+  "back": "← TUTTI I PRODOTTI",
+  "otherProducts": "ALTRI PRODOTTI KADEX",
+  "aboutLink": "LEGGI LA NOSTRA STORIA",
+  "storyKicker": "LA NOSTRA STORIA",
+  "storyTitle": "PICCOLI STRUMENTI. LAVORO ONESTO.",
+  "storyIntro": "KADEX nasce da un'osservazione semplice: le piccole attività si portano addosso una quantità enorme di lavoro ripetitivo, e la maggior parte degli strumenti non è pensata per loro.",
+  "storyBlocks": [
+   {
+    "title": "Cosa abbiamo notato",
+    "text": "Dietro ogni piccola attività c'è una persona che fa tutto insieme: prende ordini al telefono, risponde ai messaggi a tarda sera, tiene aggiornato il profilo Google, sogna un sito che non viene mai fatto. La routine si mangia il tempo che dovrebbe andare all'attività stessa."
+   },
+   {
+    "title": "Cosa abbiamo deciso",
+    "text": "I grandi software sono troppo complessi e costosi per questo mondo. Così abbiamo deciso di creare strumenti piccoli e chiari, ognuno capace di fare bene un lavoro e spiegabile in una frase: un menu digitale, un profilo Google Maps, un sito, i social, le risposte ai clienti, i turni del personale."
+   },
+   {
+    "title": "Dove stiamo andando",
+    "text": "Vogliamo che ogni piccola attività possa avere in fretta una presenza digitale professionale, a un prezzo chiaro fin dall'inizio e con una persona vera che aiuta. Cresciamo passo dopo passo e annunciamo solo ciò che funziona davvero."
+   }
+  ],
+  "storyValuesTitle": "COME LAVORIAMO",
+  "storyValues": [
+   {
+    "title": "Semplice",
+    "text": "Uno strumento, un compito chiaro, nessuna configurazione complicata."
+   },
+   {
+    "title": "Onesto",
+    "text": "Ogni prodotto dice chiaramente se è già disponibile o ancora in sviluppo. Niente hype, niente costi nascosti."
+   },
+   {
+    "title": "Pratico",
+    "text": "Vedi cosa ottieni prima di pagare e puoi usare subito il risultato."
+   }
+  ],
+  "langTitle": "LINGUA",
+  "langEurope": "EUROPA",
+  "langWorld": "MONDO",
+  "langNotice": "La traduzione in questa lingua è in corso. Per ora mostriamo l'inglese.",
+  "langOnly": "TRADUZIONE COMPLETA",
+  "forWhoTitle": "PER CHI È"
+ },
+ "pl": {
+  "heroSub": "KADEX / NARZĘDZIA DLA MAŁYCH FIRM",
+  "heroTitle": [
+   "MENU.",
+   "MAPS.",
+   "AUTOMATYZACJA."
+  ],
+  "heroDesc": "Praktyczne narzędzia dla małych firm: menu online z zamówieniami przez WhatsApp dla restauracji, dobry profil w Google Maps, prosta strona i pomoc w social mediach.",
+  "exploreBtn": "CO JEST DOSTĘPNE",
+  "whatWeBuild": "01 / CO ROBIMY",
+  "whatWeBuildTitle": "Mniej telefonów i ręcznej pracy, więcej czasu na biznes.",
+  "whatWeBuildDesc": "KADEX tworzy proste, gotowe narzędzia: menu online dla restauracji, profile w Google Maps, strony internetowe, social media i automatyzację powtarzalnych zadań. Wiesz, co dostajesz, i korzystasz z efektu od razu.",
+  "solutionsSection": "02 / ROZWIĄZANIA",
+  "solutionsTitle": "NARZĘDZIA, KTÓRE PRZEJMUJĄ RUTYNĘ.",
+  "soonLabel": "WKRÓTCE",
+  "notifyLabel": "Powiadom mnie o starcie",
+  "aboutSection": "03 / O KADEX",
+  "aboutTitle": "JEDNA MARKA. PRAKTYCZNE NARZĘDZIA.",
+  "aboutDesc": "KADEX to mała, niezależna marka. Tworzymy narzędzia, które da się wyjaśnić jednym zdaniem i sprzedać po jasnej cenie. Przy każdym produkcie uczciwie piszemy, czy jest już dostępny, czy jeszcze w przygotowaniu.",
+  "dataLabel": "MENU",
+  "dataSub": "DLA RESTAURACJI",
+  "automationLabel": "MENU I AUTOMATYZACJA",
+  "automationSub": "DLA MAŁYCH FIRM",
+  "connectTitle": "KADEX W MEDIACH",
+  "ctaHeader": "KADEX / KONTAKT",
+  "ctaTitle": "POROZMAWIAJMY.",
+  "ctaDesc": "Pytania o menu dla Twojego lokalu lub inne nasze narzędzia? Napisz do nas, zwykle odpowiadamy w ciągu dnia.",
+  "navSolutions": "ROZWIĄZANIA",
+  "navAbout": "O NAS",
+  "navContact": "KONTAKT",
+  "selectLang": "WYBIERZ JĘZYK",
+  "solutionsList": [
+   {
+    "number": "01",
+    "name": "KADEX Menu",
+    "label": "MENU ONLINE DLA RESTAURACJI",
+    "tagline": "Twoje menu w telefonie gościa, zamówienia prosto na Twój WhatsApp",
+    "description": "Dla pizzerii, restauracji i kawiarni. Gość skanuje kod QR, przegląda menu i wysyła zamówienie: trafia ono na Twój WhatsApp już spisane. Mniej pomyłek przez telefon i mniej stresu w godzinach szczytu. Wszystko konfigurujemy za Ciebie.",
+    "points": [
+     "Menu ze zdjęciami, cenami i alergenami",
+     "Kod QR na stoliki, na wynos i na ulotki",
+     "Zamówienia przychodzą jako gotowa wiadomość WhatsApp",
+     "Po włosku i angielsku, łatwa zmiana cen"
+    ],
+    "pricing": "Od 150 € jednorazowo za uruchomienie · Hosting i aktualizacje od 15 €/miesiąc",
+    "cta": {
+     "label": "Chcę swoje menu",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20zapytanie"
+    },
+    "slug": "menu",
+    "forWho": [
+     "Pizzerie i lokale z jedzeniem na wynos",
+     "Restauracje i trattorie",
+     "Kawiarnie i bary",
+     "Agroturystyki i restauracje przy gospodarstwach"
+    ]
+   },
+   {
+    "number": "02",
+    "name": "KADEX Reply",
+    "soon": true,
+    "label": "AUTOODPOWIEDZI NA INSTAGRAMIE",
+    "description": "Asystent dla firmowego Instagrama: będzie odpowiadał na typowe pytania klientów (ceny, godziny otwarcia, dostępność), gdy jesteś zajęty. W przygotowaniu.",
+    "points": [
+     "Odpowiedzi w wiadomościach prywatnych i na komentarze",
+     "Odpowiedzi na podstawie Twoich cen i informacji",
+     "Kontrola nad rozmowami zostaje u Ciebie",
+     "Dla małych firm"
+    ],
+    "tagline": "Automatyczne odpowiedzi na Instagramie dla Twojej firmy",
+    "slug": "reply",
+    "forWho": [
+     "Salony i studia kosmetyczne",
+     "Sklepy i butiki",
+     "Restauracje i kawiarnie",
+     "Każda firma, której pisze wielu klientów na Instagramie"
+    ]
+   },
+   {
+    "number": "03",
+    "name": "KADEX Maps",
+    "label": "PROFIL FIRMY W GOOGLE",
+    "tagline": "Bądź widoczny w Google Maps",
+    "description": "Konfigurujemy i porządkujemy Twój profil w Google, aby klienci z okolicy Cię znajdowali i widzieli godziny, zdjęcia i opinie.",
+    "points": [
+     "Pełny profil: godziny, zdjęcia, usługi",
+     "Właściwa kategoria i dane kontaktowe",
+     "Łatwiej zadzwonić lub przyjść",
+     "Jednorazowa konfiguracja, bez długich umów"
+    ],
+    "cta": {
+     "label": "Zapytaj o KADEX Maps",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
+    },
+    "slug": "maps",
+    "forWho": [
+     "Restauracje, kawiarnie i bary",
+     "Salony, barberzy i gabinety",
+     "Lokalne sklepy i warsztaty",
+     "Każda firma, której klienci szukają w okolicy"
+    ]
+   },
+   {
+    "number": "04",
+    "name": "KADEX Social",
+    "label": "PROWADZENIE SOCIAL MEDIÓW",
+    "tagline": "Prowadzimy Twój Instagram i Facebook",
+    "description": "Planujemy, projektujemy i publikujemy posty dla Twojej firmy oraz odpowiadamy na komentarze, aby Twoje strony były aktywne bez zabierania Ci czasu.",
+    "points": [
+     "Miesięczny plan treści do zatwierdzenia",
+     "Posty z zaprojektowanymi okładkami",
+     "Publikacja na Instagramie i Facebooku",
+     "Miesięczny raport: co zadziałało"
+    ],
+    "cta": {
+     "label": "Zapytaj o KADEX Social",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
+    },
+    "slug": "social",
+    "forWho": [
+     "Restauracje i kawiarnie",
+     "Uroda i wellness",
+     "Lokalne sklepy",
+     "Firmy bez czasu na regularne publikowanie"
+    ]
+   },
+   {
+    "number": "05",
+    "name": "KADEX Site",
+    "label": "STRONA DLA TWOJEJ FIRMY",
+    "tagline": "Prosta strona, która działa na telefonie",
+    "description": "Czysta, szybka strona: kim jesteś, co oferujesz, jak się skontaktować, z formularzem kontaktu lub rezerwacji.",
+    "points": [
+     "Strona wizytówka dla telefonów",
+     "Usługi, zdjęcia i kontakt",
+     "Formularz kontaktu lub rezerwacji",
+     "Domenę i hosting konfigurujemy my"
+    ],
+    "cta": {
+     "label": "Zapytaj o KADEX Site",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
+    },
+    "slug": "site",
+    "forWho": [
+     "Małe restauracje i hotele",
+     "Rzemieślnicy i usługodawcy",
+     "Studia i freelancerzy",
+     "Firmy, które na razie mają tylko social media"
+    ]
+   },
+   {
+    "number": "06",
+    "name": "KADEX Shifts",
+    "soon": true,
+    "label": "GRAFIKI PRACOWNIKÓW",
+    "description": "Planowanie zmian dla małych zespołów: kierownik układa grafik na miesiąc, a pracownicy widzą swoje zmiany i proszą o zamianę lub wolne z telefonu. W przygotowaniu.",
+    "points": [
+     "Miesięczny grafik zmian",
+     "Prośby o zamianę zmian",
+     "Prośby o dni wolne",
+     "Podsumowanie przepracowanych godzin"
+    ],
+    "tagline": "Grafiki pracowników i zamiany zmian",
+    "slug": "shifts",
+    "forWho": [
+     "Restauracje i bary",
+     "Sklepy i drobny handel",
+     "Hotele i pensjonaty",
+     "Każdy zespół ze zmiennym grafikiem"
+    ]
+   },
+   {
+    "number": "07",
+    "name": "KADEX Pro",
+    "label": "WSZYSTKO POD KLUCZ",
+    "tagline": "Menu, Maps i strona w jednym pakiecie",
+    "description": "Dla małych firm, które nie chcą zajmować się tym same: łączymy potrzebne narzędzia i konfigurujemy je razem.",
+    "points": [
+     "Cyfrowe menu i kod QR",
+     "Profil w Google Maps",
+     "Strona dla firmy",
+     "Jeden opiekun do wszystkiego"
+    ],
+    "cta": {
+     "label": "Zapytaj o KADEX Pro",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
+    },
+    "slug": "pro",
+    "forWho": [
+     "Nowe firmy zaczynające od zera",
+     "Właściciele bez czasu na sprawy cyfrowe",
+     "Restauracje, które chcą menu, Maps i stronę razem",
+     "Każdy, kto woli jednego opiekuna"
+    ]
+   }
+  ],
+  "navHome": "STRONA GŁÓWNA",
+  "readMore": "CZYTAJ WIĘCEJ",
+  "back": "← WSZYSTKIE PRODUKTY",
+  "otherProducts": "INNE PRODUKTY KADEX",
+  "aboutLink": "PRZECZYTAJ NASZĄ HISTORIĘ",
+  "storyKicker": "NASZA HISTORIA",
+  "storyTitle": "MAŁE NARZĘDZIA. UCZCIWA PRACA.",
+  "storyIntro": "KADEX zaczął się od prostej obserwacji: małe firmy dźwigają ogromną ilość rutyny, a większość narzędzi nie powstała z myślą o nich.",
+  "storyBlocks": [
+   {
+    "title": "Co zauważyliśmy",
+    "text": "Za każdą małą firmą stoi ktoś, kto robi wszystko naraz: przyjmuje zamówienia przez telefon, późnym wieczorem odpisuje na wiadomości, pilnuje profilu w Google, marzy o stronie, która nigdy nie powstaje. Rutyna zjada czas, który powinien iść na samą firmę."
+   },
+   {
+    "title": "Co postanowiliśmy",
+    "text": "Duże programy są zbyt skomplikowane i drogie dla tego świata. Postanowiliśmy więc tworzyć małe, jasne narzędzia, z których każde dobrze robi jedno zadanie i da się je opisać jednym zdaniem: menu online, profil w Google Maps, strona, social media, odpowiedzi dla klientów, grafiki pracowników."
+   },
+   {
+    "title": "Dokąd zmierzamy",
+    "text": "Chcemy, aby każda mała firma mogła szybko zdobyć profesjonalną obecność w sieci, po cenie znanej z góry i z prawdziwą osobą do pomocy. Rośniemy krok po kroku i ogłaszamy tylko to, co naprawdę działa."
+   }
+  ],
+  "storyValuesTitle": "JAK PRACUJEMY",
+  "storyValues": [
+   {
+    "title": "Prosto",
+    "text": "Jedno narzędzie, jedno jasne zadanie, bez skomplikowanej konfiguracji."
+   },
+   {
+    "title": "Uczciwie",
+    "text": "Przy każdym produkcie piszemy, czy jest już dostępny, czy jeszcze w przygotowaniu. Bez szumu i ukrytych opłat."
+   },
+   {
+    "title": "Praktycznie",
+    "text": "Widzisz, co dostajesz, zanim zapłacisz, i korzystasz z efektu od razu."
+   }
+  ],
+  "langTitle": "JĘZYK",
+  "langEurope": "EUROPA",
+  "langWorld": "ŚWIAT",
+  "langNotice": "Tłumaczenie na ten język jest w przygotowaniu. Na razie pokazujemy angielski.",
+  "langOnly": "PEŁNE TŁUMACZENIE",
+  "forWhoTitle": "DLA KOGO"
+ },
+ "de": {
+  "heroSub": "KADEX / TOOLS FÜR KLEINE UNTERNEHMEN",
+  "heroTitle": [
+   "MENÜS.",
+   "MAPS.",
+   "AUTOMATION."
+  ],
+  "heroDesc": "Praktische Tools für kleine Unternehmen: digitale Speisekarten mit WhatsApp-Bestellung für Restaurants, ein gutes Google-Maps-Profil, eine einfache Website und Hilfe bei Social Media.",
+  "exploreBtn": "DAS ANGEBOT ANSEHEN",
+  "whatWeBuild": "01 / WAS WIR TUN",
+  "whatWeBuildTitle": "Weniger Anrufe, weniger Handarbeit, mehr Zeit für Ihr eigentliches Geschäft.",
+  "whatWeBuildDesc": "KADEX baut einfache, gebrauchsfertige Tools: digitale Speisekarten für Restaurants, Google-Maps-Profile, Websites, Social Media und die Automatisierung von Routineaufgaben. Sie wissen, was Sie bekommen, und können das Ergebnis sofort nutzen.",
+  "solutionsSection": "02 / LÖSUNGEN",
+  "solutionsTitle": "TOOLS, DIE DIE ROUTINE ÜBERNEHMEN.",
+  "soonLabel": "DEMNÄCHST",
+  "notifyLabel": "Bei Start benachrichtigen",
+  "aboutSection": "03 / ÜBER KADEX",
+  "aboutTitle": "EINE MARKE. PRAKTISCHE TOOLS.",
+  "aboutDesc": "KADEX ist eine kleine, unabhängige Marke. Wir bauen Tools, die man in einem Satz erklären und zu einem klaren Preis verkaufen kann. Bei jedem Produkt steht ehrlich, ob es schon verfügbar oder noch in Entwicklung ist.",
+  "dataLabel": "MENUS",
+  "dataSub": "FOR RESTAURANTS",
+  "automationLabel": "MENUS & AUTOMATION",
+  "automationSub": "FOR SMALL BUSINESSES",
+  "connectTitle": "FOLLOW KADEX",
+  "ctaHeader": "KADEX / KONTAKT",
+  "ctaTitle": "SPRECHEN WIR DARÜBER.",
+  "ctaDesc": "Fragen zu einer Speisekarte für Ihr Lokal oder zu einem unserer Tools? Schreiben Sie uns, wir antworten meist innerhalb eines Tages.",
+  "navSolutions": "LÖSUNGEN",
+  "navAbout": "ÜBER UNS",
+  "navContact": "KONTAKT",
+  "selectLang": "SELECT LANGUAGE",
+  "solutionsList": [
+   {
+    "number": "01",
+    "name": "KADEX Menu",
+    "label": "DIGITALE SPEISEKARTEN FÜR RESTAURANTS",
+    "tagline": "Ihre Speisekarte auf dem Handy des Gastes, Bestellungen direkt auf Ihr WhatsApp",
+    "description": "Für Pizzerien, Restaurants und Cafés. Gäste scannen einen QR-Code, sehen die Karte und senden ihre Bestellung: Sie kommt fertig formuliert auf Ihr WhatsApp. Weniger Fehler am Telefon und weniger Stress zu Stoßzeiten. Wir richten alles für Sie ein.",
+    "points": [
+     "Karte mit Fotos, Preisen und Allergenen",
+     "QR-Code für Tische, Takeaway und Flyer",
+     "Bestellung als fertige WhatsApp-Nachricht",
+     "Italienisch und Englisch, Preise leicht änderbar"
+    ],
+    "forWho": [
+     "Pizzerien und Takeaway-Lokale",
+     "Restaurants und Trattorien",
+     "Cafés und Bars",
+     "Bauernhof-Restaurants und Agritourismo"
+    ],
+    "slug": "menu",
+    "pricing": "Ab 150 € einmalige Einrichtung · Hosting & Updates ab 15 €/Monat",
+    "cta": {
+     "label": "Meine Karte anfragen",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
+    }
+   },
+   {
+    "number": "02",
+    "name": "KADEX Reply",
+    "label": "INSTAGRAM-AUTOANTWORTEN",
+    "tagline": "Instagram-Autoantworten für Ihr Unternehmen",
+    "description": "Ein Assistent für das Instagram Ihres Unternehmens: Er beantwortet häufige Kundenfragen (Preise, Öffnungszeiten, Verfügbarkeit), während Sie beschäftigt sind. In Entwicklung.",
+    "points": [
+     "Antworten auf Instagram-Nachrichten und Kommentare",
+     "Antworten auf Basis Ihrer Preise und Infos",
+     "Sie behalten die Kontrolle über Gespräche",
+     "Für kleine Unternehmen gemacht"
+    ],
+    "forWho": [
+     "Salons und Beauty-Studios",
+     "Geschäfte und Boutiquen",
+     "Restaurants und Cafés",
+     "Jedes Unternehmen mit vielen Fragen auf Instagram"
+    ],
+    "slug": "reply",
+    "soon": true
+   },
+   {
+    "number": "03",
+    "name": "KADEX Maps",
+    "label": "GOOGLE-UNTERNEHMENSPROFIL",
+    "tagline": "Auf Google Maps gefunden werden",
+    "description": "Wir richten Ihr Google-Unternehmensprofil ein und bringen es in Ordnung, damit Kunden in der Nähe Sie finden und Öffnungszeiten, Fotos und Bewertungen sehen.",
+    "points": [
+     "Vollständiges Profil: Zeiten, Fotos, Leistungen",
+     "Richtige Kategorie und Kontaktdaten",
+     "Kunden vor Ort können leichter anrufen oder vorbeikommen",
+     "Einmalige Einrichtung, keine langen Verträge"
+    ],
+    "forWho": [
+     "Restaurants, Cafés und Bars",
+     "Salons, Barbiere und Praxen",
+     "Lokale Geschäfte und Werkstätten",
+     "Jedes Unternehmen, das Kunden in der Nähe suchen"
+    ],
+    "slug": "maps",
+    "cta": {
+     "label": "Nach KADEX Maps fragen",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
+    }
+   },
+   {
+    "number": "04",
+    "name": "KADEX Social",
+    "label": "SOCIAL-MEDIA-BETREUUNG",
+    "tagline": "Wir betreuen Ihr Instagram und Facebook",
+    "description": "Wir planen, gestalten und veröffentlichen Beiträge für Ihr Unternehmen, damit Ihre Social-Media-Seiten aktiv bleiben, ohne Ihre Zeit zu kosten.",
+    "points": [
+     "Monatlicher Inhaltsplan zur Freigabe",
+     "Beiträge mit gestalteten Covern",
+     "Veröffentlichung auf Instagram und Facebook",
+     "Monatsbericht: Was hat funktioniert"
+    ],
+    "forWho": [
+     "Restaurants und Cafés",
+     "Beauty und Wellness",
+     "Lokale Geschäfte",
+     "Unternehmen ohne Zeit für regelmäßige Posts"
+    ],
+    "slug": "social",
+    "cta": {
+     "label": "Nach KADEX Social fragen",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
+    }
+   },
+   {
+    "number": "05",
+    "name": "KADEX Site",
+    "label": "WEBSITE FÜR IHR UNTERNEHMEN",
+    "tagline": "Eine einfache Website, die auf dem Handy funktioniert",
+    "description": "Eine saubere, schnelle Website für Ihr Unternehmen: wer Sie sind, was Sie anbieten, wie man Sie erreicht, mit Kontakt- oder Buchungsmöglichkeit.",
+    "points": [
+     "Handyfreundliche Ein- oder Kleinseitenwebsite",
+     "Ihre Leistungen, Fotos und Kontakte",
+     "Kontakt- oder Buchungsformular",
+     "Domain und Hosting richten wir ein"
+    ],
+    "forWho": [
+     "Kleine Restaurants und Hotels",
+     "Handwerker und Dienstleister",
+     "Studios und Freiberufler",
+     "Unternehmen, die bisher nur Social Media haben"
+    ],
+    "slug": "site",
+    "cta": {
+     "label": "Nach KADEX Site fragen",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
+    }
+   },
+   {
+    "number": "06",
+    "name": "KADEX Shifts",
+    "label": "DIENSTPLÄNE",
+    "tagline": "Dienstpläne und Schichttausch",
+    "description": "Schichtplanung für kleine Teams: Die Leitung erstellt den Monatsplan, und Mitarbeitende sehen ihre Schichten und bitten per Handy um Tausch oder freie Tage. In Entwicklung.",
+    "points": [
+     "Monatlicher Schichtplan",
+     "Anfragen zum Schichttausch",
+     "Anfragen für freie Tage",
+     "Übersicht der Arbeitsstunden"
+    ],
+    "forWho": [
+     "Restaurants und Bars",
+     "Geschäfte und kleiner Einzelhandel",
+     "Hotels und Pensionen",
+     "Jedes Team mit wechselnden Schichten"
+    ],
+    "slug": "shifts",
+    "soon": true
+   },
+   {
+    "number": "07",
+    "name": "KADEX Pro",
+    "label": "ALLES AUS EINER HAND",
+    "tagline": "Menü, Maps und Website in einem Paket",
+    "description": "Für kleine Unternehmen, die sich nicht selbst darum kümmern wollen: Wir kombinieren die nötigen Tools und richten sie gemeinsam ein.",
+    "points": [
+     "Digitale Speisekarte und QR-Code",
+     "Google-Maps-Profil",
+     "Website für Ihr Unternehmen",
+     "Ein Ansprechpartner für alles"
+    ],
+    "forWho": [
+     "Neue Unternehmen, die bei null starten",
+     "Inhaber ohne Zeit für Digitales",
+     "Restaurants, die Karte, Maps und Website zusammen wollen",
+     "Alle, die einen einzigen Ansprechpartner bevorzugen"
+    ],
+    "slug": "pro",
+    "cta": {
+     "label": "Nach KADEX Pro fragen",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
+    }
+   }
+  ],
+  "navHome": "START",
+  "readMore": "MEHR LESEN",
+  "back": "← ALLE PRODUKTE",
+  "otherProducts": "WEITERE KADEX-PRODUKTE",
+  "aboutLink": "UNSERE GESCHICHTE LESEN",
+  "storyKicker": "UNSERE GESCHICHTE",
+  "storyTitle": "KLEINE TOOLS. EHRLICHE ARBEIT.",
+  "storyIntro": "KADEX begann mit einer einfachen Beobachtung: Kleine Unternehmen tragen enorm viel Routine auf ihren Schultern, und die meisten Tools wurden nicht für sie gebaut.",
+  "storyBlocks": [
+   {
+    "title": "Was uns aufgefallen ist",
+    "text": "Hinter jedem kleinen Unternehmen steht jemand, der alles gleichzeitig macht: Bestellungen am Telefon annehmen, spätabends Nachrichten beantworten, das Google-Profil pflegen, von einer Website träumen, die nie entsteht. Die Routine frisst die Zeit, die dem Geschäft selbst gehören sollte."
+   },
+   {
+    "title": "Was wir beschlossen haben",
+    "text": "Große Software ist für diese Welt zu komplex und zu teuer. Also bauen wir kleine, klare Tools, die jeweils eine Aufgabe gut erledigen und sich in einem Satz erklären lassen: eine digitale Speisekarte, ein Google-Maps-Profil, eine Website, Social Media, Antworten an Kunden, Dienstpläne."
+   },
+   {
+    "title": "Wohin wir gehen",
+    "text": "Wir wollen, dass jedes kleine Unternehmen schnell einen professionellen digitalen Auftritt bekommt, zu einem Preis, den es vorher kennt, und mit einem echten Menschen, der hilft. Wir wachsen Schritt für Schritt und kündigen nur an, was wirklich funktioniert."
+   }
+  ],
+  "storyValuesTitle": "SO ARBEITEN WIR",
+  "storyValues": [
+   {
+    "title": "Einfach",
+    "text": "Ein Tool, eine klare Aufgabe, keine komplizierte Einrichtung."
+   },
+   {
+    "title": "Ehrlich",
+    "text": "Jedes Produkt sagt, ob es schon verfügbar oder noch in Entwicklung ist. Kein Hype, keine versteckten Kosten."
+   },
+   {
+    "title": "Praktisch",
+    "text": "Sie sehen vor der Zahlung, was Sie bekommen, und können das Ergebnis sofort nutzen."
+   }
+  ],
+  "langTitle": "SPRACHE",
+  "langEurope": "EUROPA",
+  "langWorld": "WELT",
+  "langNotice": "Translation into this language is in progress. Showing English for now.",
+  "langOnly": "VOLLSTÄNDIGE ÜBERSETZUNG",
+  "forWhoTitle": "FÜR WEN"
+ },
+ "fr": {
+  "heroSub": "KADEX / OUTILS POUR PETITES ENTREPRISES",
+  "heroTitle": [
+   "MENUS.",
+   "MAPS.",
+   "AUTOMATISATION."
+  ],
+  "heroDesc": "Des outils pratiques pour les petites entreprises : menus numériques avec commande WhatsApp pour les restaurants, un bon profil Google Maps, un site simple et de l'aide pour les réseaux sociaux.",
+  "exploreBtn": "VOIR L'OFFRE",
+  "whatWeBuild": "01 / CE QUE NOUS FAISONS",
+  "whatWeBuildTitle": "Moins d'appels, moins de travail manuel, plus de temps pour votre vrai métier.",
+  "whatWeBuildDesc": "KADEX crée des outils simples et prêts à l'emploi : menus numériques pour restaurants, profils Google Maps, sites web, réseaux sociaux et automatisation des tâches répétitives. Vous savez ce que vous obtenez et pouvez utiliser le résultat tout de suite.",
+  "solutionsSection": "02 / SOLUTIONS",
+  "solutionsTitle": "DES OUTILS QUI GÈRENT LA ROUTINE.",
+  "soonLabel": "BIENTÔT",
+  "notifyLabel": "Me prévenir au lancement",
+  "aboutSection": "03 / À PROPOS DE KADEX",
+  "aboutTitle": "UNE MARQUE. DES OUTILS PRATIQUES.",
+  "aboutDesc": "KADEX est une petite marque indépendante. Nous créons des outils qui s'expliquent en une phrase et se vendent à un prix clair. Chaque produit indique honnêtement s'il est disponible ou encore en développement.",
+  "dataLabel": "MENUS",
+  "dataSub": "FOR RESTAURANTS",
+  "automationLabel": "MENUS & AUTOMATION",
+  "automationSub": "FOR SMALL BUSINESSES",
+  "connectTitle": "FOLLOW KADEX",
+  "ctaHeader": "KADEX / CONTACT",
+  "ctaTitle": "PARLONS-EN.",
+  "ctaDesc": "Une question sur un menu pour votre restaurant ou sur l'un de nos outils ? Écrivez-nous, nous répondons en général sous un jour.",
+  "navSolutions": "SOLUTIONS",
+  "navAbout": "À PROPOS",
+  "navContact": "CONTACT",
+  "selectLang": "SELECT LANGUAGE",
+  "solutionsList": [
+   {
+    "number": "01",
+    "name": "KADEX Menu",
+    "label": "MENUS NUMÉRIQUES POUR RESTAURANTS",
+    "tagline": "Votre menu sur le téléphone du client, les commandes directement sur votre WhatsApp",
+    "description": "Pour pizzerias, restaurants et cafés. Les clients scannent un QR code, parcourent le menu et envoient leur commande : elle arrive sur votre WhatsApp déjà rédigée. Moins d'erreurs au téléphone et moins de stress au coup de feu. Nous installons tout pour vous.",
+    "points": [
+     "Menu avec photos, prix et allergènes",
+     "QR code pour les tables, la vente à emporter et les flyers",
+     "Commande reçue en message WhatsApp prêt à l'emploi",
+     "Italien et anglais, prix faciles à modifier"
+    ],
+    "forWho": [
+     "Pizzerias et établissements à emporter",
+     "Restaurants et trattorias",
+     "Cafés et bars",
+     "Fermes-auberges et restaurants agritouristiques"
+    ],
+    "slug": "menu",
+    "pricing": "À partir de 150 € de mise en place unique · Hébergement et mises à jour à partir de 15 €/mois",
+    "cta": {
+     "label": "Je veux mon menu",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
+    }
+   },
+   {
+    "number": "02",
+    "name": "KADEX Reply",
+    "label": "RÉPONSES AUTOMATIQUES INSTAGRAM",
+    "tagline": "Réponses automatiques Instagram pour votre entreprise",
+    "description": "Un assistant pour l'Instagram de votre entreprise : il répondra aux questions courantes des clients (prix, horaires, disponibilité) pendant que vous êtes occupé. En développement.",
+    "points": [
+     "Réponses aux messages et commentaires Instagram",
+     "Réponses basées sur vos prix et informations",
+     "Vous gardez le contrôle des conversations",
+     "Conçu pour les petites entreprises"
+    ],
+    "forWho": [
+     "Salons et instituts de beauté",
+     "Boutiques et magasins",
+     "Restaurants et cafés",
+     "Toute entreprise qui reçoit beaucoup de questions sur Instagram"
+    ],
+    "slug": "reply",
+    "soon": true
+   },
+   {
+    "number": "03",
+    "name": "KADEX Maps",
+    "label": "PROFIL GOOGLE DE L'ENTREPRISE",
+    "tagline": "Soyez trouvé sur Google Maps",
+    "description": "Nous configurons et mettons en ordre votre fiche Google Business Profile pour que les clients proches vous trouvent et voient vos horaires, photos et avis.",
+    "points": [
+     "Profil complet : horaires, photos, services",
+     "Bonne catégorie et coordonnées exactes",
+     "Plus facile d'appeler ou de venir pour les clients locaux",
+     "Mise en place unique, sans long contrat"
+    ],
+    "forWho": [
+     "Restaurants, cafés et bars",
+     "Salons, barbiers et cabinets",
+     "Commerces locaux et ateliers",
+     "Toute entreprise que les clients cherchent à proximité"
+    ],
+    "slug": "maps",
+    "cta": {
+     "label": "Demander KADEX Maps",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
+    }
+   },
+   {
+    "number": "04",
+    "name": "KADEX Social",
+    "label": "GESTION DES RÉSEAUX SOCIAUX",
+    "tagline": "Nous gérons votre Instagram et Facebook",
+    "description": "Nous planifions, concevons et publions des posts pour votre entreprise, pour que vos pages restent actives sans vous prendre de temps.",
+    "points": [
+     "Plan de contenu mensuel à valider",
+     "Posts avec visuels de couverture soignés",
+     "Publication sur Instagram et Facebook",
+     "Rapport mensuel : ce qui a marché"
+    ],
+    "forWho": [
+     "Restaurants et cafés",
+     "Beauté et bien-être",
+     "Commerces locaux",
+     "Entreprises sans temps pour publier régulièrement"
+    ],
+    "slug": "social",
+    "cta": {
+     "label": "Demander KADEX Social",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
+    }
+   },
+   {
+    "number": "05",
+    "name": "KADEX Site",
+    "label": "SITE WEB POUR VOTRE ENTREPRISE",
+    "tagline": "Un site simple qui fonctionne sur mobile",
+    "description": "Un site propre et rapide pour votre entreprise : qui vous êtes, ce que vous proposez, comment vous joindre, avec contact ou réservation.",
+    "points": [
+     "Site d'une page ou petit site adapté au mobile",
+     "Vos services, photos et coordonnées",
+     "Formulaire de contact ou de réservation",
+     "Nous gérons domaine et hébergement"
+    ],
+    "forWho": [
+     "Petits restaurants et hôtels",
+     "Artisans et prestataires de services",
+     "Studios et indépendants",
+     "Entreprises qui n'ont encore que les réseaux sociaux"
+    ],
+    "slug": "site",
+    "cta": {
+     "label": "Demander KADEX Site",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
+    }
+   },
+   {
+    "number": "06",
+    "name": "KADEX Shifts",
+    "label": "PLANNINGS DU PERSONNEL",
+    "tagline": "Plannings du personnel et échanges de postes",
+    "description": "Planification des postes pour les petites équipes : le responsable crée le planning du mois, et les employés voient leurs postes et demandent un échange ou un jour de congé depuis leur téléphone. En développement.",
+    "points": [
+     "Planning mensuel des postes",
+     "Demandes d'échange de poste",
+     "Demandes de jours de congé",
+     "Aperçu des heures travaillées"
+    ],
+    "forWho": [
+     "Restaurants et bars",
+     "Magasins et petit commerce",
+     "Hôtels et chambres d'hôtes",
+     "Toute équipe aux horaires variables"
+    ],
+    "slug": "shifts",
+    "soon": true
+   },
+   {
+    "number": "07",
+    "name": "KADEX Pro",
+    "label": "TOUT CLÉ EN MAIN",
+    "tagline": "Menu, Maps et site web en un seul pack",
+    "description": "Pour les petites entreprises qui ne veulent pas s'en occuper elles-mêmes : nous combinons les outils nécessaires et les installons ensemble.",
+    "points": [
+     "Menu numérique et QR code",
+     "Profil Google Maps",
+     "Site web pour votre entreprise",
+     "Un seul interlocuteur pour tout"
+    ],
+    "forWho": [
+     "Nouvelles entreprises qui partent de zéro",
+     "Dirigeants sans temps pour le numérique",
+     "Restaurants qui veulent menu, Maps et site ensemble",
+     "Tous ceux qui préfèrent un seul interlocuteur"
+    ],
+    "slug": "pro",
+    "cta": {
+     "label": "Demander KADEX Pro",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
+    }
+   }
+  ],
+  "navHome": "ACCUEIL",
+  "readMore": "EN SAVOIR PLUS",
+  "back": "← TOUS LES PRODUITS",
+  "otherProducts": "AUTRES PRODUITS KADEX",
+  "aboutLink": "LIRE NOTRE HISTOIRE",
+  "storyKicker": "NOTRE HISTOIRE",
+  "storyTitle": "PETITS OUTILS. TRAVAIL HONNÊTE.",
+  "storyIntro": "KADEX est né d'une observation simple : les petites entreprises portent sur leurs épaules une énorme quantité de tâches répétitives, et la plupart des outils n'ont pas été conçus pour elles.",
+  "storyBlocks": [
+   {
+    "title": "Ce que nous avons remarqué",
+    "text": "Derrière chaque petite entreprise, il y a quelqu'un qui fait tout en même temps : prendre des commandes par téléphone, répondre aux messages tard le soir, tenir à jour le profil Google, rêver d'un site qui ne voit jamais le jour. La routine dévore le temps qui devrait revenir à l'activité elle-même."
+   },
+   {
+    "title": "Ce que nous avons décidé",
+    "text": "Les grands logiciels sont trop complexes et trop chers pour ce monde. Nous avons donc décidé de créer de petits outils clairs, chacun faisant bien une seule chose et s'expliquant en une phrase : un menu numérique, un profil Google Maps, un site, les réseaux sociaux, les réponses aux clients, les plannings du personnel."
+   },
+   {
+    "title": "Où nous allons",
+    "text": "Nous voulons que chaque petite entreprise obtienne vite une présence numérique professionnelle, à un prix connu d'avance, avec une vraie personne pour l'aider. Nous avançons pas à pas et n'annonçons que ce qui fonctionne vraiment."
+   }
+  ],
+  "storyValuesTitle": "NOTRE FAÇON DE TRAVAILLER",
+  "storyValues": [
+   {
+    "title": "Simple",
+    "text": "Un outil, une tâche claire, aucune configuration compliquée."
+   },
+   {
+    "title": "Honnête",
+    "text": "Chaque produit dit s'il est déjà disponible ou encore en développement. Pas de battage, pas de frais cachés."
+   },
+   {
+    "title": "Pratique",
+    "text": "Vous voyez ce que vous obtenez avant de payer et pouvez utiliser le résultat tout de suite."
+   }
+  ],
+  "langTitle": "LANGUE",
+  "langEurope": "EUROPE",
+  "langWorld": "MONDE",
+  "langNotice": "Translation into this language is in progress. Showing English for now.",
+  "langOnly": "TRADUCTION COMPLÈTE",
+  "forWhoTitle": "POUR QUI"
+ },
+ "es": {
+  "heroSub": "KADEX / HERRAMIENTAS PARA PEQUEÑOS NEGOCIOS",
+  "heroTitle": [
+   "MENÚS.",
+   "MAPS.",
+   "AUTOMATIZACIÓN."
+  ],
+  "heroDesc": "Herramientas prácticas para pequeños negocios: menús digitales con pedidos por WhatsApp para restaurantes, un buen perfil de Google Maps, una web sencilla y ayuda con las redes sociales.",
+  "exploreBtn": "VER LO QUE OFRECEMOS",
+  "whatWeBuild": "01 / QUÉ HACEMOS",
+  "whatWeBuildTitle": "Menos llamadas, menos trabajo manual, más tiempo para tu negocio de verdad.",
+  "whatWeBuildDesc": "KADEX crea herramientas sencillas y listas para usar: menús digitales para restaurantes, perfiles de Google Maps, webs, redes sociales y automatización de tareas repetitivas. Sabes lo que recibes y puedes usar el resultado de inmediato.",
+  "solutionsSection": "02 / SOLUCIONES",
+  "solutionsTitle": "HERRAMIENTAS QUE SE ENCARGAN DE LA RUTINA.",
+  "soonLabel": "PRÓXIMAMENTE",
+  "notifyLabel": "Avisarme del lanzamiento",
+  "aboutSection": "03 / SOBRE KADEX",
+  "aboutTitle": "UNA MARCA. HERRAMIENTAS PRÁCTICAS.",
+  "aboutDesc": "KADEX es una pequeña marca independiente. Creamos herramientas que se explican en una frase y se venden a un precio claro. Cada producto dice con honestidad si ya está disponible o sigue en desarrollo.",
+  "dataLabel": "MENUS",
+  "dataSub": "FOR RESTAURANTS",
+  "automationLabel": "MENUS & AUTOMATION",
+  "automationSub": "FOR SMALL BUSINESSES",
+  "connectTitle": "FOLLOW KADEX",
+  "ctaHeader": "KADEX / CONTACTO",
+  "ctaTitle": "HABLEMOS.",
+  "ctaDesc": "¿Preguntas sobre un menú para tu local o sobre alguna de nuestras herramientas? Escríbenos, solemos responder en un día.",
+  "navSolutions": "SOLUCIONES",
+  "navAbout": "NOSOTROS",
+  "navContact": "CONTACTO",
+  "selectLang": "SELECT LANGUAGE",
+  "solutionsList": [
+   {
+    "number": "01",
+    "name": "KADEX Menu",
+    "label": "MENÚS DIGITALES PARA RESTAURANTES",
+    "tagline": "Tu menú en el móvil del cliente, pedidos directos a tu WhatsApp",
+    "description": "Para pizzerías, restaurantes y cafeterías. Los clientes escanean un código QR, ven la carta y envían su pedido: te llega a WhatsApp ya escrito. Menos errores por teléfono y menos estrés en las horas punta. Lo dejamos todo configurado.",
+    "points": [
+     "Carta con fotos, precios y alérgenos",
+     "Código QR para mesas, comida para llevar y folletos",
+     "El pedido llega como mensaje de WhatsApp listo",
+     "Italiano e inglés, precios fáciles de actualizar"
+    ],
+    "forWho": [
+     "Pizzerías y locales de comida para llevar",
+     "Restaurantes y trattorias",
+     "Cafeterías y bares",
+     "Agroturismos y restaurantes de granja"
+    ],
+    "slug": "menu",
+    "pricing": "Desde 150 € de puesta en marcha única · Alojamiento y actualizaciones desde 15 €/mes",
+    "cta": {
+     "label": "Quiero mi menú",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
+    }
+   },
+   {
+    "number": "02",
+    "name": "KADEX Reply",
+    "label": "RESPUESTAS AUTOMÁTICAS EN INSTAGRAM",
+    "tagline": "Respuestas automáticas en Instagram para tu negocio",
+    "description": "Un asistente para el Instagram de tu negocio: responderá a las preguntas habituales de los clientes (precios, horarios, disponibilidad) mientras estás ocupado. En desarrollo.",
+    "points": [
+     "Respuestas a mensajes y comentarios de Instagram",
+     "Respuestas basadas en tus precios e información",
+     "Tú mantienes el control de las conversaciones",
+     "Pensado para pequeños negocios"
+    ],
+    "forWho": [
+     "Salones y centros de belleza",
+     "Tiendas y boutiques",
+     "Restaurantes y cafeterías",
+     "Cualquier negocio con muchas preguntas en Instagram"
+    ],
+    "slug": "reply",
+    "soon": true
+   },
+   {
+    "number": "03",
+    "name": "KADEX Maps",
+    "label": "PERFIL DE GOOGLE DEL NEGOCIO",
+    "tagline": "Que te encuentren en Google Maps",
+    "description": "Configuramos y ordenamos tu perfil de empresa de Google para que los clientes cercanos te encuentren y vean tus horarios, fotos y reseñas.",
+    "points": [
+     "Perfil completo: horarios, fotos, servicios",
+     "Categoría y datos de contacto correctos",
+     "Más fácil que te llamen o te visiten",
+     "Configuración única, sin contratos largos"
+    ],
+    "forWho": [
+     "Restaurantes, cafeterías y bares",
+     "Salones, barberías y clínicas",
+     "Tiendas y talleres locales",
+     "Cualquier negocio que los clientes buscan cerca"
+    ],
+    "slug": "maps",
+    "cta": {
+     "label": "Preguntar por KADEX Maps",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
+    }
+   },
+   {
+    "number": "04",
+    "name": "KADEX Social",
+    "label": "GESTIÓN DE REDES SOCIALES",
+    "tagline": "Gestionamos tu Instagram y Facebook",
+    "description": "Planificamos, diseñamos y publicamos posts para tu negocio, para que tus redes sigan activas sin quitarte tiempo.",
+    "points": [
+     "Plan de contenidos mensual que tú apruebas",
+     "Publicaciones con portadas diseñadas",
+     "Publicación en Instagram y Facebook",
+     "Informe mensual: qué ha funcionado"
+    ],
+    "forWho": [
+     "Restaurantes y cafeterías",
+     "Belleza y bienestar",
+     "Tiendas locales",
+     "Negocios sin tiempo para publicar con regularidad"
+    ],
+    "slug": "social",
+    "cta": {
+     "label": "Preguntar por KADEX Social",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
+    }
+   },
+   {
+    "number": "05",
+    "name": "KADEX Site",
+    "label": "WEB PARA TU NEGOCIO",
+    "tagline": "Una web sencilla que funciona en el móvil",
+    "description": "Una web limpia y rápida para tu negocio: quién eres, qué ofreces, cómo contactarte, con opción de contacto o reserva.",
+    "points": [
+     "Web de una página o pequeña, adaptada al móvil",
+     "Tus servicios, fotos y contactos",
+     "Formulario de contacto o reserva",
+     "Nos encargamos del dominio y el alojamiento"
+    ],
+    "forWho": [
+     "Pequeños restaurantes y hoteles",
+     "Artesanos y proveedores de servicios",
+     "Estudios y autónomos",
+     "Negocios que de momento solo tienen redes sociales"
+    ],
+    "slug": "site",
+    "cta": {
+     "label": "Preguntar por KADEX Site",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
+    }
+   },
+   {
+    "number": "06",
+    "name": "KADEX Shifts",
+    "label": "TURNOS DEL PERSONAL",
+    "tagline": "Turnos del personal y cambios de turno",
+    "description": "Planificación de turnos para equipos pequeños: el responsable crea el horario mensual y los empleados ven sus turnos y piden cambios o días libres desde el móvil. En desarrollo.",
+    "points": [
+     "Horario mensual de turnos",
+     "Solicitudes de cambio de turno",
+     "Solicitudes de días libres",
+     "Resumen de horas trabajadas"
+    ],
+    "forWho": [
+     "Restaurantes y bares",
+     "Tiendas y pequeño comercio",
+     "Hoteles y B&B",
+     "Cualquier equipo con turnos cambiantes"
+    ],
+    "slug": "shifts",
+    "soon": true
+   },
+   {
+    "number": "07",
+    "name": "KADEX Pro",
+    "label": "TODO LLAVE EN MANO",
+    "tagline": "Menú, Maps y web en un solo paquete",
+    "description": "Para pequeños negocios que no quieren ocuparse ellos mismos: combinamos las herramientas que necesitas y las configuramos juntas.",
+    "points": [
+     "Menú digital y código QR",
+     "Perfil de Google Maps",
+     "Web para tu negocio",
+     "Una sola persona de contacto para todo"
+    ],
+    "forWho": [
+     "Negocios nuevos que empiezan de cero",
+     "Dueños sin tiempo para lo digital",
+     "Restaurantes que quieren menú, Maps y web juntos",
+     "Quien prefiere un único interlocutor"
+    ],
+    "slug": "pro",
+    "cta": {
+     "label": "Preguntar por KADEX Pro",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
+    }
+   }
+  ],
+  "navHome": "INICIO",
+  "readMore": "LEER MÁS",
+  "back": "← TODOS LOS PRODUCTOS",
+  "otherProducts": "OTROS PRODUCTOS KADEX",
+  "aboutLink": "LEER NUESTRA HISTORIA",
+  "storyKicker": "NUESTRA HISTORIA",
+  "storyTitle": "HERRAMIENTAS PEQUEÑAS. TRABAJO HONESTO.",
+  "storyIntro": "KADEX nació de una observación sencilla: los pequeños negocios cargan con una enorme cantidad de rutina, y la mayoría de las herramientas no se hicieron pensando en ellos.",
+  "storyBlocks": [
+   {
+    "title": "Lo que notamos",
+    "text": "Detrás de cada pequeño negocio hay alguien que lo hace todo a la vez: atender pedidos por teléfono, responder mensajes a última hora de la noche, mantener el perfil de Google al día, soñar con una web que nunca se hace. La rutina se come el tiempo que debería dedicarse al negocio."
+   },
+   {
+    "title": "Lo que decidimos",
+    "text": "El software grande es demasiado complejo y caro para este mundo. Así que decidimos crear herramientas pequeñas y claras, cada una con una sola tarea bien hecha y explicable en una frase: un menú digital, un perfil de Google Maps, una web, redes sociales, respuestas a clientes, turnos del personal."
+   },
+   {
+    "title": "Hacia dónde vamos",
+    "text": "Queremos que cualquier pequeño negocio consiga rápido una presencia digital profesional, a un precio que conoce de antemano y con una persona real que le ayude. Crecemos paso a paso y solo anunciamos lo que de verdad funciona."
+   }
+  ],
+  "storyValuesTitle": "CÓMO TRABAJAMOS",
+  "storyValues": [
+   {
+    "title": "Sencillo",
+    "text": "Una herramienta, una tarea clara, sin configuraciones complicadas."
+   },
+   {
+    "title": "Honesto",
+    "text": "Cada producto dice si ya está disponible o aún en desarrollo. Sin humo ni costes ocultos."
+   },
+   {
+    "title": "Práctico",
+    "text": "Ves lo que recibes antes de pagar y puedes usar el resultado de inmediato."
+   }
+  ],
+  "langTitle": "IDIOMA",
+  "langEurope": "EUROPA",
+  "langWorld": "MUNDO",
+  "langNotice": "Translation into this language is in progress. Showing English for now.",
+  "langOnly": "TRADUCCIÓN COMPLETA",
+  "forWhoTitle": "PARA QUIÉN"
+ },
+ "pt": {
+  "heroSub": "KADEX / FERRAMENTAS PARA PEQUENOS NEGÓCIOS",
+  "heroTitle": [
+   "MENUS.",
+   "MAPS.",
+   "AUTOMAÇÃO."
+  ],
+  "heroDesc": "Ferramentas práticas para pequenos negócios: menus digitais com pedidos por WhatsApp para restaurantes, um bom perfil no Google Maps, um site simples e ajuda com as redes sociais.",
+  "exploreBtn": "VER O QUE OFERECEMOS",
+  "whatWeBuild": "01 / O QUE FAZEMOS",
+  "whatWeBuildTitle": "Menos chamadas, menos trabalho manual, mais tempo para o seu negócio de verdade.",
+  "whatWeBuildDesc": "A KADEX cria ferramentas simples e prontas a usar: menus digitais para restaurantes, perfis no Google Maps, sites, redes sociais e automação de tarefas repetitivas. Sabe o que recebe e pode usar o resultado logo.",
+  "solutionsSection": "02 / SOLUÇÕES",
+  "solutionsTitle": "FERRAMENTAS QUE TRATAM DA ROTINA.",
+  "soonLabel": "EM BREVE",
+  "notifyLabel": "Avisem-me no lançamento",
+  "aboutSection": "03 / SOBRE A KADEX",
+  "aboutTitle": "UMA MARCA. FERRAMENTAS PRÁTICAS.",
+  "aboutDesc": "A KADEX é uma pequena marca independente. Criamos ferramentas que se explicam numa frase e se vendem a um preço claro. Cada produto diz com honestidade se já está disponível ou ainda em desenvolvimento.",
+  "dataLabel": "MENUS",
+  "dataSub": "FOR RESTAURANTS",
+  "automationLabel": "MENUS & AUTOMATION",
+  "automationSub": "FOR SMALL BUSINESSES",
+  "connectTitle": "FOLLOW KADEX",
+  "ctaHeader": "KADEX / CONTACTO",
+  "ctaTitle": "VAMOS FALAR.",
+  "ctaDesc": "Dúvidas sobre um menu para o seu espaço ou sobre outra das nossas ferramentas? Escreva-nos, costumamos responder em um dia.",
+  "navSolutions": "SOLUÇÕES",
+  "navAbout": "SOBRE",
+  "navContact": "CONTACTO",
+  "selectLang": "SELECT LANGUAGE",
+  "solutionsList": [
+   {
+    "number": "01",
+    "name": "KADEX Menu",
+    "label": "MENUS DIGITAIS PARA RESTAURANTES",
+    "tagline": "O seu menu no telemóvel do cliente, pedidos diretos para o seu WhatsApp",
+    "description": "Para pizzarias, restaurantes e cafés. Os clientes leem um código QR, veem o menu e enviam o pedido: chega ao seu WhatsApp já escrito. Menos erros ao telefone e menos stress nas horas de ponta. Tratamos de tudo por si.",
+    "points": [
+     "Menu com fotos, preços e alergénios",
+     "Código QR para mesas, takeaway e folhetos",
+     "O pedido chega como mensagem de WhatsApp pronta",
+     "Italiano e inglês, preços fáceis de atualizar"
+    ],
+    "forWho": [
+     "Pizzarias e locais de takeaway",
+     "Restaurantes e tratorias",
+     "Cafés e bares",
+     "Turismo rural e restaurantes de quinta"
+    ],
+    "slug": "menu",
+    "pricing": "A partir de 150 € de configuração única · Alojamento e atualizações a partir de 15 €/mês",
+    "cta": {
+     "label": "Quero o meu menu",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
+    }
+   },
+   {
+    "number": "02",
+    "name": "KADEX Reply",
+    "label": "RESPOSTAS AUTOMÁTICAS NO INSTAGRAM",
+    "tagline": "Respostas automáticas no Instagram para o seu negócio",
+    "description": "Um assistente para o Instagram do seu negócio: responderá às perguntas habituais dos clientes (preços, horários, disponibilidade) enquanto está ocupado. Em desenvolvimento.",
+    "points": [
+     "Respostas a mensagens e comentários do Instagram",
+     "Respostas com base nos seus preços e informações",
+     "Mantém o controlo das conversas",
+     "Pensado para pequenos negócios"
+    ],
+    "forWho": [
+     "Salões e centros de estética",
+     "Lojas e boutiques",
+     "Restaurantes e cafés",
+     "Qualquer negócio com muitas perguntas no Instagram"
+    ],
+    "slug": "reply",
+    "soon": true
+   },
+   {
+    "number": "03",
+    "name": "KADEX Maps",
+    "label": "PERFIL GOOGLE DO NEGÓCIO",
+    "tagline": "Seja encontrado no Google Maps",
+    "description": "Configuramos e organizamos o seu perfil de empresa no Google para que os clientes próximos o encontrem e vejam horários, fotos e avaliações.",
+    "points": [
+     "Perfil completo: horários, fotos, serviços",
+     "Categoria e contactos corretos",
+     "Mais fácil ligarem ou visitarem",
+     "Configuração única, sem contratos longos"
+    ],
+    "forWho": [
+     "Restaurantes, cafés e bares",
+     "Salões, barbeiros e clínicas",
+     "Lojas e oficinas locais",
+     "Qualquer negócio que os clientes procuram por perto"
+    ],
+    "slug": "maps",
+    "cta": {
+     "label": "Perguntar sobre KADEX Maps",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
+    }
+   },
+   {
+    "number": "04",
+    "name": "KADEX Social",
+    "label": "GESTÃO DE REDES SOCIAIS",
+    "tagline": "Gerimos o seu Instagram e Facebook",
+    "description": "Planeamos, desenhamos e publicamos posts para o seu negócio, para que as suas páginas fiquem ativas sem lhe tirar tempo.",
+    "points": [
+     "Plano de conteúdos mensal que aprova",
+     "Publicações com capas desenhadas",
+     "Publicação no Instagram e Facebook",
+     "Relatório mensal: o que funcionou"
+    ],
+    "forWho": [
+     "Restaurantes e cafés",
+     "Beleza e bem-estar",
+     "Lojas locais",
+     "Negócios sem tempo para publicar com regularidade"
+    ],
+    "slug": "social",
+    "cta": {
+     "label": "Perguntar sobre KADEX Social",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
+    }
+   },
+   {
+    "number": "05",
+    "name": "KADEX Site",
+    "label": "SITE PARA O SEU NEGÓCIO",
+    "tagline": "Um site simples que funciona no telemóvel",
+    "description": "Um site limpo e rápido para o seu negócio: quem é, o que oferece, como contactá-lo, com opção de contacto ou reserva.",
+    "points": [
+     "Site de uma página ou pequeno, adaptado ao telemóvel",
+     "Os seus serviços, fotos e contactos",
+     "Formulário de contacto ou reserva",
+     "Tratamos do domínio e do alojamento"
+    ],
+    "forWho": [
+     "Pequenos restaurantes e hotéis",
+     "Artesãos e prestadores de serviços",
+     "Estúdios e freelancers",
+     "Negócios que por agora só têm redes sociais"
+    ],
+    "slug": "site",
+    "cta": {
+     "label": "Perguntar sobre KADEX Site",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
+    }
+   },
+   {
+    "number": "06",
+    "name": "KADEX Shifts",
+    "label": "ESCALAS DE PESSOAL",
+    "tagline": "Escalas de pessoal e trocas de turno",
+    "description": "Planeamento de turnos para equipas pequenas: o responsável cria a escala mensal e os funcionários veem os seus turnos e pedem trocas ou folgas pelo telemóvel. Em desenvolvimento.",
+    "points": [
+     "Escala mensal de turnos",
+     "Pedidos de troca de turno",
+     "Pedidos de folga",
+     "Resumo das horas trabalhadas"
+    ],
+    "forWho": [
+     "Restaurantes e bares",
+     "Lojas e pequeno comércio",
+     "Hotéis e alojamentos",
+     "Qualquer equipa com turnos variáveis"
+    ],
+    "slug": "shifts",
+    "soon": true
+   },
+   {
+    "number": "07",
+    "name": "KADEX Pro",
+    "label": "TUDO CHAVE NA MÃO",
+    "tagline": "Menu, Maps e site num só pacote",
+    "description": "Para pequenos negócios que não querem tratar disto sozinhos: combinamos as ferramentas de que precisa e configuramo-las em conjunto.",
+    "points": [
+     "Menu digital e código QR",
+     "Perfil no Google Maps",
+     "Site para o seu negócio",
+     "Uma só pessoa de contacto para tudo"
+    ],
+    "forWho": [
+     "Negócios novos que começam do zero",
+     "Donos sem tempo para o digital",
+     "Restaurantes que querem menu, Maps e site juntos",
+     "Quem prefere um único interlocutor"
+    ],
+    "slug": "pro",
+    "cta": {
+     "label": "Perguntar sobre KADEX Pro",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
+    }
+   }
+  ],
+  "navHome": "INÍCIO",
+  "readMore": "LER MAIS",
+  "back": "← TODOS OS PRODUTOS",
+  "otherProducts": "OUTROS PRODUTOS KADEX",
+  "aboutLink": "LER A NOSSA HISTÓRIA",
+  "storyKicker": "A NOSSA HISTÓRIA",
+  "storyTitle": "FERRAMENTAS PEQUENAS. TRABALHO HONESTO.",
+  "storyIntro": "A KADEX nasceu de uma observação simples: os pequenos negócios carregam uma enorme quantidade de rotina, e a maioria das ferramentas não foi feita para eles.",
+  "storyBlocks": [
+   {
+    "title": "O que notámos",
+    "text": "Por trás de cada pequeno negócio há alguém que faz tudo ao mesmo tempo: atender pedidos por telefone, responder a mensagens ao fim da noite, manter o perfil do Google atualizado, sonhar com um site que nunca chega a existir. A rotina consome o tempo que devia ir para o próprio negócio."
+   },
+   {
+    "title": "O que decidimos",
+    "text": "O software grande é demasiado complexo e caro para este mundo. Por isso decidimos criar ferramentas pequenas e claras, cada uma a fazer bem uma só tarefa e explicável numa frase: um menu digital, um perfil no Google Maps, um site, redes sociais, respostas a clientes, escalas de pessoal."
+   },
+   {
+    "title": "Para onde vamos",
+    "text": "Queremos que qualquer pequeno negócio tenha depressa uma presença digital profissional, a um preço que conhece à partida e com uma pessoa real para ajudar. Crescemos passo a passo e só anunciamos o que realmente funciona."
+   }
+  ],
+  "storyValuesTitle": "COMO TRABALHAMOS",
+  "storyValues": [
+   {
+    "title": "Simples",
+    "text": "Uma ferramenta, uma tarefa clara, sem configurações complicadas."
+   },
+   {
+    "title": "Honesto",
+    "text": "Cada produto diz se já está disponível ou ainda em desenvolvimento. Sem exageros nem custos escondidos."
+   },
+   {
+    "title": "Prático",
+    "text": "Vê o que recebe antes de pagar e pode usar o resultado logo."
+   }
+  ],
+  "langTitle": "IDIOMA",
+  "langEurope": "EUROPA",
+  "langWorld": "MUNDO",
+  "langNotice": "Translation into this language is in progress. Showing English for now.",
+  "langOnly": "TRADUÇÃO COMPLETA",
+  "forWhoTitle": "PARA QUEM"
+ },
+ "nl": {
+  "heroSub": "KADEX / TOOLS VOOR KLEINE BEDRIJVEN",
+  "heroTitle": [
+   "MENU'S.",
+   "MAPS.",
+   "AUTOMATISERING."
+  ],
+  "heroDesc": "Praktische tools voor kleine bedrijven: digitale menu's met WhatsApp-bestellingen voor restaurants, een goed Google Maps-profiel, een eenvoudige website en hulp bij social media.",
+  "exploreBtn": "BEKIJK ONS AANBOD",
+  "whatWeBuild": "01 / WAT WE DOEN",
+  "whatWeBuildTitle": "Minder telefoontjes, minder handwerk, meer tijd voor je eigenlijke bedrijf.",
+  "whatWeBuildDesc": "KADEX maakt eenvoudige, kant-en-klare tools: digitale menu's voor restaurants, Google Maps-profielen, websites, social media en automatisering van routinetaken. Je weet wat je krijgt en kunt het resultaat meteen gebruiken.",
+  "solutionsSection": "02 / OPLOSSINGEN",
+  "solutionsTitle": "TOOLS DIE DE ROUTINE OVERNEMEN.",
+  "soonLabel": "BINNENKORT",
+  "notifyLabel": "Breng me op de hoogte bij de lancering",
+  "aboutSection": "03 / OVER KADEX",
+  "aboutTitle": "ÉÉN MERK. PRAKTISCHE TOOLS.",
+  "aboutDesc": "KADEX is een klein, onafhankelijk merk. We bouwen tools die je in één zin kunt uitleggen en voor een duidelijke prijs verkopen. Bij elk product staat eerlijk of het al beschikbaar is of nog in ontwikkeling.",
+  "dataLabel": "MENUS",
+  "dataSub": "FOR RESTAURANTS",
+  "automationLabel": "MENUS & AUTOMATION",
+  "automationSub": "FOR SMALL BUSINESSES",
+  "connectTitle": "FOLLOW KADEX",
+  "ctaHeader": "KADEX / CONTACT",
+  "ctaTitle": "LATEN WE PRATEN.",
+  "ctaDesc": "Vragen over een menu voor je zaak of over een van onze tools? Schrijf ons, we antwoorden meestal binnen een dag.",
+  "navSolutions": "OPLOSSINGEN",
+  "navAbout": "OVER ONS",
+  "navContact": "CONTACT",
+  "selectLang": "SELECT LANGUAGE",
+  "solutionsList": [
+   {
+    "number": "01",
+    "name": "KADEX Menu",
+    "label": "DIGITALE MENU'S VOOR RESTAURANTS",
+    "tagline": "Je menu op de telefoon van de gast, bestellingen rechtstreeks naar je WhatsApp",
+    "description": "Voor pizzeria's, restaurants en cafés. Gasten scannen een QR-code, bekijken het menu en sturen hun bestelling: die komt kant-en-klaar op je WhatsApp binnen. Minder fouten aan de telefoon en minder stress op drukke momenten. Wij regelen alles voor je.",
+    "points": [
+     "Menu met foto's, prijzen en allergenen",
+     "QR-code voor tafels, afhaal en flyers",
+     "Bestelling komt als kant-en-klaar WhatsApp-bericht binnen",
+     "Italiaans en Engels, prijzen eenvoudig aan te passen"
+    ],
+    "forWho": [
+     "Pizzeria's en afhaalzaken",
+     "Restaurants en trattoria's",
+     "Cafés en bars",
+     "Agriturismo's en boerderijrestaurants"
+    ],
+    "slug": "menu",
+    "pricing": "Vanaf € 150 eenmalige set-up · Hosting en updates vanaf € 15/maand",
+    "cta": {
+     "label": "Ik wil mijn menu",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
+    }
+   },
+   {
+    "number": "02",
+    "name": "KADEX Reply",
+    "label": "INSTAGRAM-AUTOMATISCHE ANTWOORDEN",
+    "tagline": "Automatische Instagram-antwoorden voor je bedrijf",
+    "description": "Een assistent voor het Instagram van je bedrijf: hij beantwoordt veelgestelde klantvragen (prijzen, openingstijden, beschikbaarheid) terwijl jij bezig bent. In ontwikkeling.",
+    "points": [
+     "Antwoorden op Instagram-berichten en reacties",
+     "Antwoorden op basis van jouw prijzen en info",
+     "Jij houdt de controle over gesprekken",
+     "Gemaakt voor kleine bedrijven"
+    ],
+    "forWho": [
+     "Salons en schoonheidsstudio's",
+     "Winkels en boetieks",
+     "Restaurants en cafés",
+     "Elk bedrijf met veel vragen op Instagram"
+    ],
+    "slug": "reply",
+    "soon": true
+   },
+   {
+    "number": "03",
+    "name": "KADEX Maps",
+    "label": "GOOGLE BEDRIJFSPROFIEL",
+    "tagline": "Word gevonden op Google Maps",
+    "description": "Wij richten je Google Bedrijfsprofiel in en maken het netjes, zodat klanten in de buurt je vinden en je openingstijden, foto's en reviews zien.",
+    "points": [
+     "Compleet profiel: tijden, foto's, diensten",
+     "Juiste categorie en contactgegevens",
+     "Makkelijker bellen of langskomen voor klanten in de buurt",
+     "Eenmalige set-up, geen lange contracten"
+    ],
+    "forWho": [
+     "Restaurants, cafés en bars",
+     "Salons, barbiers en praktijken",
+     "Lokale winkels en werkplaatsen",
+     "Elk bedrijf dat klanten in de buurt zoeken"
+    ],
+    "slug": "maps",
+    "cta": {
+     "label": "Vraag naar KADEX Maps",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
+    }
+   },
+   {
+    "number": "04",
+    "name": "KADEX Social",
+    "label": "SOCIAL MEDIA-BEHEER",
+    "tagline": "Wij beheren je Instagram en Facebook",
+    "description": "Wij plannen, ontwerpen en publiceren posts voor je bedrijf, zodat je socials actief blijven zonder jouw tijd te kosten.",
+    "points": [
+     "Maandelijks contentplan dat jij goedkeurt",
+     "Posts met ontworpen covers",
+     "Publicatie op Instagram en Facebook",
+     "Maandrapport: wat werkte"
+    ],
+    "forWho": [
+     "Restaurants en cafés",
+     "Beauty en wellness",
+     "Lokale winkels",
+     "Bedrijven zonder tijd om regelmatig te posten"
+    ],
+    "slug": "social",
+    "cta": {
+     "label": "Vraag naar KADEX Social",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
+    }
+   },
+   {
+    "number": "05",
+    "name": "KADEX Site",
+    "label": "WEBSITE VOOR JE BEDRIJF",
+    "tagline": "Een eenvoudige website die op de telefoon werkt",
+    "description": "Een nette, snelle website voor je bedrijf: wie je bent, wat je aanbiedt, hoe je bereikbaar bent, met contact- of reserveringsmogelijkheid.",
+    "points": [
+     "Mobielvriendelijke one-pager of kleine site",
+     "Je diensten, foto's en contactgegevens",
+     "Contact- of reserveringsformulier",
+     "Wij regelen domein en hosting"
+    ],
+    "forWho": [
+     "Kleine restaurants en hotels",
+     "Ambachtslieden en dienstverleners",
+     "Studio's en zzp'ers",
+     "Bedrijven die voorlopig alleen social media hebben"
+    ],
+    "slug": "site",
+    "cta": {
+     "label": "Vraag naar KADEX Site",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
+    }
+   },
+   {
+    "number": "06",
+    "name": "KADEX Shifts",
+    "label": "PERSONEELSROOSTERS",
+    "tagline": "Personeelsroosters en dienstruil",
+    "description": "Dienstplanning voor kleine teams: de manager maakt het maandrooster en medewerkers zien hun diensten en vragen vanaf hun telefoon om ruil of vrije dagen. In ontwikkeling.",
+    "points": [
+     "Maandelijks dienstrooster",
+     "Verzoeken om dienstruil",
+     "Verzoeken om vrije dagen",
+     "Overzicht van gewerkte uren"
+    ],
+    "forWho": [
+     "Restaurants en bars",
+     "Winkels en kleine detailhandel",
+     "Hotels en B&B's",
+     "Elk team met wisselende diensten"
+    ],
+    "slug": "shifts",
+    "soon": true
+   },
+   {
+    "number": "07",
+    "name": "KADEX Pro",
+    "label": "ALLES VOOR JE GEREGELD",
+    "tagline": "Menu, Maps en website in één pakket",
+    "description": "Voor kleine bedrijven die het niet zelf willen doen: wij combineren de tools die je nodig hebt en zetten ze samen op.",
+    "points": [
+     "Digitaal menu en QR-code",
+     "Google Maps-profiel",
+     "Website voor je bedrijf",
+     "Eén aanspreekpunt voor alles"
+    ],
+    "forWho": [
+     "Nieuwe bedrijven die bij nul beginnen",
+     "Eigenaren zonder tijd voor digitale zaken",
+     "Restaurants die menu, Maps en site samen willen",
+     "Iedereen die één aanspreekpunt prefereert"
+    ],
+    "slug": "pro",
+    "cta": {
+     "label": "Vraag naar KADEX Pro",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
+    }
+   }
+  ],
+  "navHome": "HOME",
+  "readMore": "LEES MEER",
+  "back": "← ALLE PRODUCTEN",
+  "otherProducts": "ANDERE KADEX-PRODUCTEN",
+  "aboutLink": "LEES ONS VERHAAL",
+  "storyKicker": "ONS VERHAAL",
+  "storyTitle": "KLEINE TOOLS. EERLIJK WERK.",
+  "storyIntro": "KADEX begon met een eenvoudige waarneming: kleine bedrijven dragen enorm veel routine op hun schouders, en de meeste tools zijn niet voor hen gemaakt.",
+  "storyBlocks": [
+   {
+    "title": "Wat ons opviel",
+    "text": "Achter elk klein bedrijf staat iemand die alles tegelijk doet: bestellingen aannemen aan de telefoon, laat in de avond berichten beantwoorden, het Google-profiel bijhouden, dromen van een website die er nooit komt. De routine vreet de tijd op die naar het bedrijf zelf zou moeten gaan."
+   },
+   {
+    "title": "Wat we besloten",
+    "text": "Grote software is te complex en te duur voor deze wereld. Daarom maken we kleine, duidelijke tools die elk één taak goed doen en in één zin uit te leggen zijn: een digitaal menu, een Google Maps-profiel, een website, social media, antwoorden aan klanten, personeelsroosters."
+   },
+   {
+    "title": "Waar we naartoe gaan",
+    "text": "We willen dat elk klein bedrijf snel een professionele digitale aanwezigheid krijgt, voor een prijs die vooraf bekend is en met een echt mens die helpt. We groeien stap voor stap en kondigen alleen aan wat echt werkt."
+   }
+  ],
+  "storyValuesTitle": "ZO WERKEN WE",
+  "storyValues": [
+   {
+    "title": "Eenvoudig",
+    "text": "Eén tool, één duidelijke taak, geen ingewikkelde installatie."
+   },
+   {
+    "title": "Eerlijk",
+    "text": "Elk product zegt of het al beschikbaar is of nog in ontwikkeling. Geen hype en geen verborgen kosten."
+   },
+   {
+    "title": "Praktisch",
+    "text": "Je ziet wat je krijgt voordat je betaalt en kunt het resultaat meteen gebruiken."
+   }
+  ],
+  "langTitle": "TAAL",
+  "langEurope": "EUROPA",
+  "langWorld": "WERELD",
+  "langNotice": "Translation into this language is in progress. Showing English for now.",
+  "langOnly": "VOLLEDIGE VERTALING",
+  "forWhoTitle": "VOOR WIE"
+ },
+ "zh": {
+  "heroSub": "KADEX / 小型企业实用工具",
+  "heroTitle": [
+   "菜单。",
+   "MAPS。",
+   "自动化。"
+  ],
+  "heroDesc": "为小型企业打造的实用工具：支持 WhatsApp 下单的餐厅电子菜单、完善的 Google Maps 商家资料、简洁的网站，以及社交媒体运营帮助。",
+  "exploreBtn": "查看产品",
+  "whatWeBuild": "01 / 我们做什么",
+  "whatWeBuildTitle": "更少的电话，更少的手工，更多时间留给真正的生意。",
+  "whatWeBuildDesc": "KADEX 制作简单、即用的工具：餐厅电子菜单、Google Maps 商家资料、网站、社交媒体，以及日常事务自动化。您清楚知道会得到什么，成果可立即使用。",
+  "solutionsSection": "02 / 解决方案",
+  "solutionsTitle": "接管日常琐事的工具。",
+  "soonLabel": "即将推出",
+  "notifyLabel": "上线时通知我",
+  "aboutSection": "03 / 关于 KADEX",
+  "aboutTitle": "一个品牌。实用工具。",
+  "aboutDesc": "KADEX 是一个小型独立品牌。我们制作可以一句话讲清楚、价格透明的工具。每个产品都会如实说明是已上线还是仍在开发中。",
+  "dataLabel": "MENUS",
+  "dataSub": "FOR RESTAURANTS",
+  "automationLabel": "MENUS & AUTOMATION",
+  "automationSub": "FOR SMALL BUSINESSES",
+  "connectTitle": "FOLLOW KADEX",
+  "ctaHeader": "KADEX / 联系",
+  "ctaTitle": "聊一聊吧。",
+  "ctaDesc": "想了解适合您店铺的菜单或我们的其他工具？请给我们写信，通常一天内回复。",
+  "navSolutions": "解决方案",
+  "navAbout": "关于",
+  "navContact": "联系",
+  "selectLang": "SELECT LANGUAGE",
+  "solutionsList": [
+   {
+    "number": "01",
+    "name": "KADEX Menu",
+    "label": "餐厅电子菜单",
+    "tagline": "菜单在顾客手机上，订单直接发到您的 WhatsApp",
+    "description": "适合披萨店、餐厅和咖啡馆。顾客扫描二维码、浏览菜单并发送订单：订单会以写好的内容出现在您的 WhatsApp 上。电话点单出错更少，高峰时段压力更小。一切由我们为您设置。",
+    "points": [
+     "带照片、价格和过敏原的菜单",
+     "适用于桌台、外卖和传单的二维码",
+     "订单以现成的 WhatsApp 消息送达",
+     "意大利语和英语，价格易于更新"
+    ],
+    "forWho": [
+     "披萨店和外卖店",
+     "餐厅和家常小馆",
+     "咖啡馆和酒吧",
+     "农家乐和乡村餐厅"
+    ],
+    "slug": "menu",
+    "pricing": "一次性设置 150 欧元起 · 托管与更新 15 欧元/月起",
+    "cta": {
+     "label": "我要我的菜单",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
+    }
+   },
+   {
+    "number": "02",
+    "name": "KADEX Reply",
+    "label": "INSTAGRAM 自动回复",
+    "tagline": "为您的生意提供 Instagram 自动回复",
+    "description": "为您企业 Instagram 打造的助手：在您忙碌时回答客户的常见问题（价格、营业时间、是否有货）。开发中。",
+    "points": [
+     "回复 Instagram 私信和评论",
+     "根据您的价格和信息作答",
+     "对话始终由您掌控",
+     "为小型企业而设计"
+    ],
+    "forWho": [
+     "美容院和美容工作室",
+     "商店和精品店",
+     "餐厅和咖啡馆",
+     "在 Instagram 上常被询问的任何生意"
+    ],
+    "slug": "reply",
+    "soon": true
+   },
+   {
+    "number": "03",
+    "name": "KADEX Maps",
+    "label": "GOOGLE 商家资料",
+    "tagline": "让客户在 Google Maps 上找到您",
+    "description": "我们为您设置并整理 Google 商家资料，让附近的客户找到您，看到营业时间、照片和评价。",
+    "points": [
+     "完整资料：时间、照片、服务",
+     "正确的类别和联系方式",
+     "本地客户更容易打电话或上门",
+     "一次性设置，无长期合同"
+    ],
+    "forWho": [
+     "餐厅、咖啡馆和酒吧",
+     "美容院、理发店和诊所",
+     "本地商店和作坊",
+     "客户会在附近搜索的任何生意"
+    ],
+    "slug": "maps",
+    "cta": {
+     "label": "咨询 KADEX Maps",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
+    }
+   },
+   {
+    "number": "04",
+    "name": "KADEX Social",
+    "label": "社交媒体运营",
+    "tagline": "我们为您运营 Instagram 和 Facebook",
+    "description": "我们为您的企业策划、设计并发布帖子，让您的社交页面保持活跃而不占用您的时间。",
+    "points": [
+     "每月内容计划，由您确认",
+     "带精心设计封面的帖子",
+     "发布到 Instagram 和 Facebook",
+     "月度报告：哪些有效"
+    ],
+    "forWho": [
+     "餐厅和咖啡馆",
+     "美容与健康",
+     "本地商店",
+     "没时间定期发帖的企业"
+    ],
+    "slug": "social",
+    "cta": {
+     "label": "咨询 KADEX Social",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
+    }
+   },
+   {
+    "number": "05",
+    "name": "KADEX Site",
+    "label": "企业网站",
+    "tagline": "一个手机上好用的简洁网站",
+    "description": "为您的企业打造干净、快速的网站：您是谁、提供什么、如何联系，并带有联系或预订功能。",
+    "points": [
+     "适配手机的单页或小型网站",
+     "您的服务、照片和联系方式",
+     "联系或预订表单",
+     "我们负责域名和托管设置"
+    ],
+    "forWho": [
+     "小型餐厅和酒店",
+     "手艺人和服务提供者",
+     "工作室和自由职业者",
+     "目前只有社交媒体的企业"
+    ],
+    "slug": "site",
+    "cta": {
+     "label": "咨询 KADEX Site",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
+    }
+   },
+   {
+    "number": "06",
+    "name": "KADEX Shifts",
+    "label": "员工排班",
+    "tagline": "员工排班与换班",
+    "description": "小团队的排班工具：经理制作月度排班表，员工在手机上查看班次并申请换班或休假。开发中。",
+    "points": [
+     "月度排班表",
+     "换班申请",
+     "休假申请",
+     "工时概览"
+    ],
+    "forWho": [
+     "餐厅和酒吧",
+     "商店和小型零售",
+     "酒店和民宿",
+     "任何班次多变的团队"
+    ],
+    "slug": "shifts",
+    "soon": true
+   },
+   {
+    "number": "07",
+    "name": "KADEX Pro",
+    "label": "全程代办",
+    "tagline": "菜单、Maps 和网站，一个套餐搞定",
+    "description": "适合不想自己操心的小企业：我们把您需要的工具组合起来，一起设置好。",
+    "points": [
+     "电子菜单和二维码",
+     "Google Maps 资料",
+     "企业网站",
+     "一个联系人负责一切"
+    ],
+    "forWho": [
+     "从零起步的新企业",
+     "没时间处理数字事务的老板",
+     "想同时拥有菜单、Maps 和网站的餐厅",
+     "偏好单一联系人的任何人"
+    ],
+    "slug": "pro",
+    "cta": {
+     "label": "咨询 KADEX Pro",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
+    }
+   }
+  ],
+  "navHome": "首页",
+  "readMore": "了解更多",
+  "back": "← 全部产品",
+  "otherProducts": "KADEX 其他产品",
+  "aboutLink": "阅读我们的故事",
+  "storyKicker": "我们的故事",
+  "storyTitle": "小工具。诚实的工作。",
+  "storyIntro": "KADEX 始于一个简单的观察：小型企业肩上扛着大量日常琐事，而大多数工具并不是为它们设计的。",
+  "storyBlocks": [
+   {
+    "title": "我们注意到的",
+    "text": "每家小企业背后都有一个同时做所有事的人：电话接单、深夜回复消息、维护谷歌资料、梦想着一个始终没做出来的网站。琐事吞掉了本该用在生意上的时间。"
+   },
+   {
+    "title": "我们的决定",
+    "text": "大型软件对这样的世界来说太复杂、太昂贵。所以我们决定做小而清晰的工具，每个只把一件事做好，一句话就能讲明白：电子菜单、Google Maps 资料、网站、社交媒体、客户回复、员工排班。"
+   },
+   {
+    "title": "我们的方向",
+    "text": "我们希望任何小企业都能快速拥有专业的线上形象，价格事先透明，并有真人协助。我们一步一步成长，只宣布真正可用的东西。"
+   }
+  ],
+  "storyValuesTitle": "我们的工作方式",
+  "storyValues": [
+   {
+    "title": "简单",
+    "text": "一个工具，一个明确的任务，没有复杂的设置。"
+   },
+   {
+    "title": "诚实",
+    "text": "每个产品都会说明是已上线还是仍在开发中。不夸大，无隐藏费用。"
+   },
+   {
+    "title": "实用",
+    "text": "付款前就能看到您将得到什么，成果可立即使用。"
+   }
+  ],
+  "langTitle": "语言",
+  "langEurope": "欧洲",
+  "langWorld": "世界",
+  "langNotice": "Translation into this language is in progress. Showing English for now.",
+  "langOnly": "完整翻译",
+  "forWhoTitle": "适合谁"
+ },
+ "ar": {
+  "heroSub": "KADEX / أدوات عملية للأعمال الصغيرة",
+  "heroTitle": [
+   "القوائم.",
+   "MAPS.",
+   "الأتمتة."
+  ],
+  "heroDesc": "أدوات عملية للأعمال الصغيرة: قوائم طعام رقمية مع الطلب عبر واتساب للمطاعم، وملف جيد على خرائط جوجل، وموقع بسيط، ومساعدة في وسائل التواصل الاجتماعي.",
+  "exploreBtn": "اطّلع على ما نقدمه",
+  "whatWeBuild": "01 / ماذا نفعل",
+  "whatWeBuildTitle": "مكالمات أقل، عمل يدوي أقل، ووقت أكثر لعملك الحقيقي.",
+  "whatWeBuildDesc": "تصنع KADEX أدوات بسيطة وجاهزة للاستخدام: قوائم طعام رقمية للمطاعم، وملفات خرائط جوجل، ومواقع إلكترونية، ووسائل تواصل اجتماعي، وأتمتة للمهام المتكررة. تعرف ما ستحصل عليه ويمكنك استخدام النتيجة فورًا.",
+  "solutionsSection": "02 / الحلول",
+  "solutionsTitle": "أدوات تتولى الأعمال الروتينية.",
+  "soonLabel": "قريبًا",
+  "notifyLabel": "أبلغني عند الإطلاق",
+  "aboutSection": "03 / عن KADEX",
+  "aboutTitle": "علامة واحدة. أدوات عملية.",
+  "aboutDesc": "KADEX علامة صغيرة ومستقلة. نصنع أدوات يمكن شرحها في جملة واحدة وبيعها بسعر واضح. يوضح كل منتج بصدق ما إذا كان متاحًا الآن أو ما زال قيد التطوير.",
+  "dataLabel": "MENUS",
+  "dataSub": "FOR RESTAURANTS",
+  "automationLabel": "MENUS & AUTOMATION",
+  "automationSub": "FOR SMALL BUSINESSES",
+  "connectTitle": "FOLLOW KADEX",
+  "ctaHeader": "KADEX / تواصل",
+  "ctaTitle": "لنتحدث.",
+  "ctaDesc": "هل لديك أسئلة عن قائمة طعام لمطعمك أو عن أي من أدواتنا؟ راسلنا، وعادةً نرد خلال يوم.",
+  "navSolutions": "الحلول",
+  "navAbout": "من نحن",
+  "navContact": "تواصل",
+  "selectLang": "SELECT LANGUAGE",
+  "solutionsList": [
+   {
+    "number": "01",
+    "name": "KADEX Menu",
+    "label": "قوائم طعام رقمية للمطاعم",
+    "tagline": "قائمتك على هاتف الضيف، والطلبات مباشرة إلى واتساب الخاص بك",
+    "description": "للبيتزريات والمطاعم والمقاهي. يمسح الضيوف رمز QR ويتصفحون القائمة ويرسلون طلبهم: يصلك على واتساب مكتوبًا جاهزًا. أخطاء أقل عبر الهاتف وضغط أقل في أوقات الذروة. نجهّز كل شيء لك.",
+    "points": [
+     "قائمة بالصور والأسعار ومسببات الحساسية",
+     "رمز QR للطاولات والطلبات الخارجية والمنشورات",
+     "يصل الطلب كرسالة واتساب جاهزة",
+     "الإيطالية والإنجليزية، وتحديث الأسعار سهل"
+    ],
+    "forWho": [
+     "البيتزريات ومحلات الطلبات الخارجية",
+     "المطاعم والترتوريات",
+     "المقاهي والبارات",
+     "المزارع السياحية ومطاعم الريف"
+    ],
+    "slug": "menu",
+    "pricing": "ابتداءً من 150 يورو للإعداد لمرة واحدة · الاستضافة والتحديثات ابتداءً من 15 يورو/شهريًا",
+    "cta": {
+     "label": "أريد قائمتي",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
+    }
+   },
+   {
+    "number": "02",
+    "name": "KADEX Reply",
+    "label": "ردود تلقائية على إنستغرام",
+    "tagline": "ردود تلقائية على إنستغرام لعملك",
+    "description": "مساعد لحساب إنستغرام الخاص بعملك: سيجيب عن أسئلة العملاء الشائعة (الأسعار، ساعات العمل، التوفر) أثناء انشغالك. قيد التطوير.",
+    "points": [
+     "ردود على رسائل إنستغرام وتعليقاته",
+     "إجابات بناءً على أسعارك ومعلوماتك",
+     "تبقى مسيطرًا على المحادثات",
+     "مصمم للأعمال الصغيرة"
+    ],
+    "forWho": [
+     "صالونات التجميل ومراكزه",
+     "المتاجر والبوتيكات",
+     "المطاعم والمقاهي",
+     "أي عمل يتلقى أسئلة كثيرة على إنستغرام"
+    ],
+    "slug": "reply",
+    "soon": true
+   },
+   {
+    "number": "03",
+    "name": "KADEX Maps",
+    "label": "ملف النشاط على جوجل",
+    "tagline": "لِيَجدك العملاء على خرائط جوجل",
+    "description": "نُعدّ ملف نشاطك التجاري على جوجل ونرتّبه ليجدك العملاء القريبون ويروا ساعات العمل والصور والتقييمات.",
+    "points": [
+     "ملف كامل: الأوقات والصور والخدمات",
+     "الفئة وبيانات الاتصال الصحيحة",
+     "أسهل للعملاء المحليين الاتصال أو الزيارة",
+     "إعداد لمرة واحدة دون عقود طويلة"
+    ],
+    "forWho": [
+     "المطاعم والمقاهي والبارات",
+     "الصالونات والحلاقون والعيادات",
+     "المتاجر والورش المحلية",
+     "أي عمل يبحث عنه العملاء في محيطهم"
+    ],
+    "slug": "maps",
+    "cta": {
+     "label": "اسأل عن KADEX Maps",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
+    }
+   },
+   {
+    "number": "04",
+    "name": "KADEX Social",
+    "label": "إدارة وسائل التواصل",
+    "tagline": "ندير حساباتك على إنستغرام وفيسبوك",
+    "description": "نخطط ونصمم وننشر المنشورات لعملك ونبقي صفحاتك نشطة دون أن نأخذ من وقتك.",
+    "points": [
+     "خطة محتوى شهرية توافق عليها",
+     "منشورات بأغلفة مصممة",
+     "النشر على إنستغرام وفيسبوك",
+     "تقرير شهري: ما الذي نجح"
+    ],
+    "forWho": [
+     "المطاعم والمقاهي",
+     "التجميل والعافية",
+     "المتاجر المحلية",
+     "أعمال لا وقت لديها للنشر بانتظام"
+    ],
+    "slug": "social",
+    "cta": {
+     "label": "اسأل عن KADEX Social",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
+    }
+   },
+   {
+    "number": "05",
+    "name": "KADEX Site",
+    "label": "موقع لعملك",
+    "tagline": "موقع بسيط يعمل جيدًا على الهاتف",
+    "description": "موقع نظيف وسريع لعملك: من أنت، وماذا تقدم، وكيف يتواصل العملاء معك، مع خيار التواصل أو الحجز.",
+    "points": [
+     "موقع من صفحة واحدة أو صغير ومتوافق مع الهاتف",
+     "خدماتك وصورك وبيانات الاتصال",
+     "نموذج تواصل أو حجز",
+     "نتولى إعداد النطاق والاستضافة"
+    ],
+    "forWho": [
+     "المطاعم والفنادق الصغيرة",
+     "الحرفيون ومقدمو الخدمات",
+     "الاستوديوهات والعاملون لحسابهم",
+     "أعمال لديها حاليًا وسائل تواصل فقط"
+    ],
+    "slug": "site",
+    "cta": {
+     "label": "اسأل عن KADEX Site",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
+    }
+   },
+   {
+    "number": "06",
+    "name": "KADEX Shifts",
+    "label": "جداول الموظفين",
+    "tagline": "جداول الموظفين وتبديل المناوبات",
+    "description": "تخطيط مناوبات للفرق الصغيرة: ينشئ المدير الجدول الشهري، ويرى الموظفون مناوباتهم ويطلبون التبديل أو الإجازة من هواتفهم. قيد التطوير.",
+    "points": [
+     "جدول مناوبات شهري",
+     "طلبات تبديل المناوبات",
+     "طلبات الإجازات",
+     "نظرة على ساعات العمل"
+    ],
+    "forWho": [
+     "المطاعم والبارات",
+     "المتاجر وتجارة التجزئة الصغيرة",
+     "الفنادق والنُّزُل",
+     "أي فريق بمناوبات متغيرة"
+    ],
+    "slug": "shifts",
+    "soon": true
+   },
+   {
+    "number": "07",
+    "name": "KADEX Pro",
+    "label": "كل شيء جاهز لك",
+    "tagline": "القائمة والخرائط والموقع في باقة واحدة",
+    "description": "للأعمال الصغيرة التي لا تريد الانشغال بذلك بنفسها: نجمع الأدوات التي تحتاجها ونُعدّها معًا.",
+    "points": [
+     "قائمة رقمية ورمز QR",
+     "ملف خرائط جوجل",
+     "موقع لعملك",
+     "شخص واحد للتواصل في كل شيء"
+    ],
+    "forWho": [
+     "أعمال جديدة تبدأ من الصفر",
+     "أصحاب أعمال بلا وقت للأمور الرقمية",
+     "مطاعم تريد القائمة والخرائط والموقع معًا",
+     "كل من يفضّل جهة اتصال واحدة"
+    ],
+    "slug": "pro",
+    "cta": {
+     "label": "اسأل عن KADEX Pro",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
+    }
+   }
+  ],
+  "navHome": "الرئيسية",
+  "readMore": "اقرأ المزيد",
+  "back": "جميع المنتجات ←",
+  "otherProducts": "منتجات KADEX الأخرى",
+  "aboutLink": "اقرأ قصتنا",
+  "storyKicker": "قصتنا",
+  "storyTitle": "أدوات صغيرة. عمل صادق.",
+  "storyIntro": "بدأت KADEX بملاحظة بسيطة: الأعمال الصغيرة تحمل على عاتقها كمًّا هائلًا من الروتين، ومعظم الأدوات لم تُصمَّم لأجلها.",
+  "storyBlocks": [
+   {
+    "title": "ما لاحظناه",
+    "text": "خلف كل عمل صغير شخص يفعل كل شيء في وقت واحد: يستقبل الطلبات بالهاتف، ويرد على الرسائل في وقت متأخر من الليل، ويحدّث ملف جوجل، ويحلم بموقع لا يرى النور. الروتين يلتهم الوقت الذي يجب أن يذهب إلى العمل نفسه."
+   },
+   {
+    "title": "ما قررناه",
+    "text": "البرامج الكبيرة معقدة ومكلفة جدًا لهذا العالم. لذلك قررنا صنع أدوات صغيرة وواضحة، كل منها تؤدي مهمة واحدة بإتقان ويمكن شرحها في جملة: قائمة طعام رقمية، وملف خرائط جوجل، وموقع، ووسائل تواصل، وردود على العملاء، وجداول الموظفين."
+   },
+   {
+    "title": "إلى أين نتجه",
+    "text": "نريد أن يحصل أي عمل صغير بسرعة على حضور رقمي احترافي، بسعر يعرفه مسبقًا ومع شخص حقيقي يساعده. ننمو خطوة بخطوة ولا نعلن إلا عما يعمل فعلًا."
+   }
+  ],
+  "storyValuesTitle": "كيف نعمل",
+  "storyValues": [
+   {
+    "title": "بسيط",
+    "text": "أداة واحدة، ومهمة واضحة، ودون إعدادات معقدة."
+   },
+   {
+    "title": "صادق",
+    "text": "يوضح كل منتج ما إذا كان متاحًا الآن أو قيد التطوير. دون مبالغة ودون رسوم خفية."
+   },
+   {
+    "title": "عملي",
+    "text": "ترى ما ستحصل عليه قبل الدفع ويمكنك استخدام النتيجة فورًا."
+   }
+  ],
+  "langTitle": "اللغة",
+  "langEurope": "أوروبا",
+  "langWorld": "العالم",
+  "langNotice": "Translation into this language is in progress. Showing English for now.",
+  "langOnly": "ترجمة كاملة",
+  "forWhoTitle": "لمن هذا"
+ },
+ "ja": {
+  "heroSub": "KADEX / 小規模ビジネスのための実用ツール",
+  "heroTitle": [
+   "メニュー。",
+   "MAPS。",
+   "自動化。"
+  ],
+  "heroDesc": "小規模ビジネスのための実用ツール。WhatsApp 注文対応の飲食店向けデジタルメニュー、整った Google マップのプロフィール、シンプルなウェブサイト、SNS運用のサポート。",
+  "exploreBtn": "サービスを見る",
+  "whatWeBuild": "01 / 私たちの仕事",
+  "whatWeBuildTitle": "電話を減らし、手作業を減らし、本来のビジネスに使う時間を増やす。",
+  "whatWeBuildDesc": "KADEX は、すぐに使えるシンプルなツールを作っています。飲食店向けデジタルメニュー、Google マップのプロフィール、ウェブサイト、SNS、そして日常業務の自動化。何が得られるかが明確で、成果をすぐに使えます。",
+  "solutionsSection": "02 / ソリューション",
+  "solutionsTitle": "日々の手間を引き受けるツール。",
+  "soonLabel": "近日公開",
+  "notifyLabel": "公開時に通知を受け取る",
+  "aboutSection": "03 / KADEX について",
+  "aboutTitle": "ひとつのブランド。実用的なツール。",
+  "aboutDesc": "KADEX は小さな独立系ブランドです。一文で説明でき、明確な価格で提供できるツールを作っています。各製品は、すでに利用可能か開発中かを正直にお伝えします。",
+  "dataLabel": "MENUS",
+  "dataSub": "FOR RESTAURANTS",
+  "automationLabel": "MENUS & AUTOMATION",
+  "automationSub": "FOR SMALL BUSINESSES",
+  "connectTitle": "FOLLOW KADEX",
+  "ctaHeader": "KADEX / お問い合わせ",
+  "ctaTitle": "お話ししましょう。",
+  "ctaDesc": "お店のメニューや他のツールについてご質問は？ ご連絡ください。通常1日以内にお返事します。",
+  "navSolutions": "ソリューション",
+  "navAbout": "私たちについて",
+  "navContact": "お問い合わせ",
+  "selectLang": "SELECT LANGUAGE",
+  "solutionsList": [
+   {
+    "number": "01",
+    "name": "KADEX Menu",
+    "label": "飲食店向けデジタルメニュー",
+    "tagline": "お客様のスマホにメニューを、注文はそのままあなたの WhatsApp へ",
+    "description": "ピザ店、レストラン、カフェ向け。お客様は QR コードを読み取ってメニューを見て注文を送信。注文は書き起こされた状態で WhatsApp に届きます。電話での間違いが減り、混雑時のストレスも軽減。設定はすべてお任せください。",
+    "points": [
+     "写真・価格・アレルゲン付きメニュー",
+     "テーブル、テイクアウト、チラシ用の QR コード",
+     "注文は完成した WhatsApp メッセージで届く",
+     "イタリア語と英語、価格の更新も簡単"
+    ],
+    "forWho": [
+     "ピザ店・テイクアウト店",
+     "レストラン・トラットリア",
+     "カフェ・バー",
+     "農家民宿・田舎のレストラン"
+    ],
+    "slug": "menu",
+    "pricing": "初期設定は一回限り150ユーロから · ホスティングと更新は月15ユーロから",
+    "cta": {
+     "label": "自分のメニューを作る",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
+    }
+   },
+   {
+    "number": "02",
+    "name": "KADEX Reply",
+    "label": "INSTAGRAM 自動返信",
+    "tagline": "お店のための Instagram 自動返信",
+    "description": "ビジネス用 Instagram のアシスタント。お忙しい間に、価格・営業時間・在庫などのよくある質問に答えます。開発中。",
+    "points": [
+     "Instagram のメッセージとコメントに返信",
+     "あなたの価格や情報に基づく回答",
+     "会話の主導権はあなたに",
+     "小規模ビジネス向けに設計"
+    ],
+    "forWho": [
+     "サロン・ビューティースタジオ",
+     "ショップ・ブティック",
+     "レストラン・カフェ",
+     "Instagram で質問が多い全てのビジネス"
+    ],
+    "slug": "reply",
+    "soon": true
+   },
+   {
+    "number": "03",
+    "name": "KADEX Maps",
+    "label": "GOOGLE ビジネスプロフィール",
+    "tagline": "Google マップで見つけてもらう",
+    "description": "Google ビジネスプロフィールを設定して整え、近くのお客様があなたを見つけ、営業時間・写真・口コミを確認できるようにします。",
+    "points": [
+     "完全なプロフィール：営業時間・写真・サービス",
+     "正しいカテゴリと連絡先",
+     "地元のお客様が電話・来店しやすく",
+     "一回限りの設定、長期契約なし"
+    ],
+    "forWho": [
+     "レストラン・カフェ・バー",
+     "サロン・理容室・クリニック",
+     "地元の店・工房",
+     "お客様が近くで探す全てのビジネス"
+    ],
+    "slug": "maps",
+    "cta": {
+     "label": "KADEX Maps について聞く",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
+    }
+   },
+   {
+    "number": "04",
+    "name": "KADEX Social",
+    "label": "SNS 運用代行",
+    "tagline": "Instagram と Facebook を運用します",
+    "description": "ビジネスの投稿を企画・デザイン・公開し、お時間をいただかずに SNS ページを活発に保ちます。",
+    "points": [
+     "承認いただく月間コンテンツ計画",
+     "デザインされたカバー付き投稿",
+     "Instagram と Facebook への投稿",
+     "月次レポート：何が効果的だったか"
+    ],
+    "forWho": [
+     "レストラン・カフェ",
+     "美容・ウェルネス",
+     "地元のお店",
+     "定期的に投稿する時間がないビジネス"
+    ],
+    "slug": "social",
+    "cta": {
+     "label": "KADEX Social について聞く",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
+    }
+   },
+   {
+    "number": "05",
+    "name": "KADEX Site",
+    "label": "ビジネス用ウェブサイト",
+    "tagline": "スマホで見やすいシンプルなサイト",
+    "description": "あなたのビジネスのための、すっきりして速いウェブサイト。あなたは誰で、何を提供し、どう連絡できるか。問い合わせや予約機能付き。",
+    "points": [
+     "スマホ対応の1ページまたは小規模サイト",
+     "サービス・写真・連絡先",
+     "問い合わせまたは予約フォーム",
+     "ドメインとホスティングの設定もお任せ"
+    ],
+    "forWho": [
+     "小さなレストランやホテル",
+     "職人・サービス提供者",
+     "スタジオ・フリーランス",
+     "今はSNSだけのビジネス"
+    ],
+    "slug": "site",
+    "cta": {
+     "label": "KADEX Site について聞く",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
+    }
+   },
+   {
+    "number": "06",
+    "name": "KADEX Shifts",
+    "label": "スタッフのシフト表",
+    "tagline": "スタッフのシフト表とシフト交代",
+    "description": "小さなチーム向けのシフト管理。マネージャーが月間シフトを作成し、スタッフはスマホでシフトを確認して交代や休みを申請できます。開発中。",
+    "points": [
+     "月間シフト表",
+     "シフト交代の申請",
+     "休暇の申請",
+     "勤務時間の一覧"
+    ],
+    "forWho": [
+     "レストラン・バー",
+     "ショップ・小規模小売",
+     "ホテル・民宿",
+     "シフトが変わる全てのチーム"
+    ],
+    "slug": "shifts",
+    "soon": true
+   },
+   {
+    "number": "07",
+    "name": "KADEX Pro",
+    "label": "まるごとお任せ",
+    "tagline": "メニュー、マップ、サイトをひとつのパッケージで",
+    "description": "自分では手が回らない小さなビジネスのために。必要なツールを組み合わせ、まとめて設定します。",
+    "points": [
+     "デジタルメニューと QR コード",
+     "Google マップのプロフィール",
+     "ビジネス用ウェブサイト",
+     "窓口はひとり"
+    ],
+    "forWho": [
+     "ゼロから始める新しいビジネス",
+     "デジタル作業の時間がないオーナー",
+     "メニュー・マップ・サイトをまとめて欲しいレストラン",
+     "窓口をひとつにしたい方"
+    ],
+    "slug": "pro",
+    "cta": {
+     "label": "KADEX Pro について聞く",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
+    }
+   }
+  ],
+  "navHome": "ホーム",
+  "readMore": "詳しく見る",
+  "back": "← すべての製品",
+  "otherProducts": "KADEX のその他の製品",
+  "aboutLink": "私たちのストーリーを読む",
+  "storyKicker": "私たちのストーリー",
+  "storyTitle": "小さなツール。誠実な仕事。",
+  "storyIntro": "KADEX は、ある単純な気づきから始まりました。小さなビジネスは膨大な日常業務を背負っていて、ほとんどのツールは彼らのために作られていない、ということです。",
+  "storyBlocks": [
+   {
+    "title": "私たちが気づいたこと",
+    "text": "小さなビジネスの裏には、すべてを同時にこなす人がいます。電話で注文を受け、夜遅くにメッセージに返信し、Google のプロフィールを更新し、いつまでも作れないウェブサイトを夢見る。日常業務が、本来ビジネス自体に使うべき時間を食いつぶしています。"
+   },
+   {
+    "title": "私たちが決めたこと",
+    "text": "大きなソフトウェアは、この世界には複雑で高価すぎます。そこで、ひとつの仕事をきちんとこなし、一文で説明できる小さく分かりやすいツールを作ることにしました。デジタルメニュー、Google マップのプロフィール、ウェブサイト、SNS、お客様への返信、スタッフのシフト表です。"
+   },
+   {
+    "title": "私たちの向かう先",
+    "text": "どんな小さなビジネスでも、事前に分かる価格で、助けてくれる本物の人と一緒に、すばやくプロフェッショナルなデジタル上の存在感を持てるように。一歩ずつ成長し、本当に機能するものだけを発表します。"
+   }
+  ],
+  "storyValuesTitle": "私たちの働き方",
+  "storyValues": [
+   {
+    "title": "シンプル",
+    "text": "ひとつのツール、明確なひとつの仕事、複雑な設定なし。"
+   },
+   {
+    "title": "誠実",
+    "text": "各製品は、すでに利用可能か開発中かをお伝えします。誇大表現も隠れた費用もありません。"
+   },
+   {
+    "title": "実用的",
+    "text": "支払う前に何が得られるかが分かり、成果をすぐに使えます。"
+   }
+  ],
+  "langTitle": "言語",
+  "langEurope": "ヨーロッパ",
+  "langWorld": "世界",
+  "langNotice": "Translation into this language is in progress. Showing English for now.",
+  "langOnly": "完全翻訳",
+  "forWhoTitle": "こんな方に"
+ }
 };
 
 export const productSlugs = ["menu", "reply", "maps", "social", "site", "shifts", "pro"];

@@ -29,6 +29,17 @@ export default function ProductView({ slug }: { slug: string }) {
         ))}
       </div>
 
+      {p.forWho && (
+        <div className="mt-14 border-t border-white/10 pt-10">
+          <h2 className="text-[13px] tracking-[0.3em] text-[#d7c6a5]">{t.forWhoTitle}</h2>
+          <div className="mt-6 flex flex-wrap gap-3">
+            {p.forWho.map((w: string) => (
+              <span key={w} className="border border-white/20 bg-white/[0.03] px-4 py-2 text-base text-white/80">{w}</span>
+            ))}
+          </div>
+        </div>
+      )}
+
       {p.pricing && <p className="mt-10 text-[13px] tracking-[0.14em] text-[#d7c6a5]">{p.pricing}</p>}
 
       <div className="mt-10 flex flex-wrap items-center gap-6">

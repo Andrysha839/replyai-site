@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { createContext, useContext, useEffect, useRef, useState } from "react";
 import { translations } from "@/lib/content";
-import { LANGS, TRANSLATED, abbrOf, detectBrowserLang } from "@/lib/langs";
+import { LANGS, RTL, TRANSLATED, abbrOf, detectBrowserLang } from "@/lib/langs";
 
 type Ctx = { lang: string; t: any; fallback: boolean };
 const SiteCtx = createContext<Ctx>({ lang: "en", t: translations.en, fallback: false });
@@ -188,7 +188,7 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
 
   return (
     <SiteCtx.Provider value={{ lang, t, fallback }}>
-      <div className="min-h-screen bg-[#111211] text-[#f1eee7] selection:bg-[#d7c6a5] selection:text-black">
+      <div dir={RTL.includes(lang) && !fallback ? "rtl" : "ltr"} className="min-h-screen bg-[#111211] text-[#f1eee7] selection:bg-[#d7c6a5] selection:text-black">
         <header className="fixed left-0 right-0 top-0 z-50 border-b border-white/10 bg-[#111211]/90 backdrop-blur-xl">
           <div className="mx-auto flex h-[78px] max-w-[1400px] items-center justify-between px-6 lg:px-10">
             <Link href="/" className="flex items-center gap-3">
