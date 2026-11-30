@@ -52,7 +52,7 @@ export const translations: Record<string, any> = {
     "slug": "menu",
     "forWho": [
      "Pizzerias and takeaway places",
-     "Restaurants and trattorias",
+     "Restaurants and family-run eateries",
      "Cafés and bars",
      "Farm stays and agritourism restaurants"
     ]
@@ -292,7 +292,7 @@ export const translations: Record<string, any> = {
     "slug": "menu",
     "forWho": [
      "Піцерії та заклади на винос",
-     "Ресторани й траторії",
+     "Ресторани й сімейні заклади",
      "Кафе й бари",
      "Агротуризми та ресторани при фермах"
     ]
@@ -772,7 +772,7 @@ export const translations: Record<string, any> = {
     "slug": "menu",
     "forWho": [
      "Pizzerie i lokale z jedzeniem na wynos",
-     "Restauracje i trattorie",
+     "Restauracje i rodzinne lokale",
      "Kawiarnie i bary",
      "Agroturystyki i restauracje przy gospodarstwach"
     ]
@@ -1006,7 +1006,7 @@ export const translations: Record<string, any> = {
     ],
     "forWho": [
      "Pizzerien und Takeaway-Lokale",
-     "Restaurants und Trattorien",
+     "Restaurants und Familienbetriebe",
      "Cafés und Bars",
      "Bauernhof-Restaurants und Agritourismo"
     ],
@@ -1246,7 +1246,7 @@ export const translations: Record<string, any> = {
     ],
     "forWho": [
      "Pizzerias et établissements à emporter",
-     "Restaurants et trattorias",
+     "Restaurants et établissements familiaux",
      "Cafés et bars",
      "Fermes-auberges et restaurants agritouristiques"
     ],
@@ -1486,7 +1486,7 @@ export const translations: Record<string, any> = {
     ],
     "forWho": [
      "Pizzerías y locales de comida para llevar",
-     "Restaurantes y trattorias",
+     "Restaurantes y locales familiares",
      "Cafeterías y bares",
      "Agroturismos y restaurantes de granja"
     ],
@@ -1726,7 +1726,7 @@ export const translations: Record<string, any> = {
     ],
     "forWho": [
      "Pizzarias e locais de takeaway",
-     "Restaurantes e tratorias",
+     "Restaurantes e casas de pasto familiares",
      "Cafés e bares",
      "Turismo rural e restaurantes de quinta"
     ],
@@ -1966,7 +1966,7 @@ export const translations: Record<string, any> = {
     ],
     "forWho": [
      "Pizzeria's en afhaalzaken",
-     "Restaurants en trattoria's",
+     "Restaurants en familiebedrijven",
      "Cafés en bars",
      "Agriturismo's en boerderijrestaurants"
     ],
@@ -2446,7 +2446,7 @@ export const translations: Record<string, any> = {
     ],
     "forWho": [
      "البيتزريات ومحلات الطلبات الخارجية",
-     "المطاعم والترتوريات",
+     "المطاعم والمطاعم العائلية",
      "المقاهي والبارات",
      "المزارع السياحية ومطاعم الريف"
     ],

@@ -1,5 +1,5 @@
 // KADEX Menu: генератор онлайн-меню з тексту або фото. Ключ у Redis: menu:{slug} -> JSON Menu.
-import { randomBytes } from "crypto";
+import { randomBytes, timingSafeEqual } from "crypto";
 import { kvEnabled, kvGetJson, kvSetJson } from "./kv";
 
 export type MenuItem = { name: string; desc?: string; price?: number };
@@ -138,4 +138,10 @@ export function sanitize(cats: unknown): MenuCategory[] {
     .filter((c) => c.title && c.items.length);
 }
 
-export const adminOk = (key: unknown) => Boolean(process.env.MENU_ADMIN_KEY) && key === process.env.MENU_ADMIN_KEY;
+export const adminOk = (key: unknown) => {
+  const real = process.env.MENU_ADMIN_KEY;
+  if (!real || typeof key !== "string") return false;
+  const a = Buffer.from(key);
+  const b = Buffer.from(real);
+  return a.length === b.length && timingSafeEqual(a, b);
+};
