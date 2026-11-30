@@ -118,6 +118,24 @@ const translations: Record<string, any> = {
       },
       {
         "number": "04",
+        "name": "KADEX Social",
+        "label": "SOCIAL MEDIA MANAGEMENT",
+        "tagline": "We run your Instagram and Facebook",
+        "description": "We plan, design and publish posts for your business and answer comments, so your social pages stay active without taking your time.",
+        "points": [
+          "Monthly content plan you approve",
+          "Posts with designed covers",
+          "Publishing on Instagram and Facebook",
+          "Replies to comments and questions",
+          "Monthly report: what worked"
+        ],
+        "cta": {
+          "label": "Ask about KADEX Social",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
+        }
+      },
+      {
+        "number": "05",
         "name": "KADEX Site",
         "label": "WEBSITE FOR YOUR BUSINESS",
         "tagline": "A simple website that works on phones",
@@ -134,7 +152,7 @@ const translations: Record<string, any> = {
         }
       },
       {
-        "number": "05",
+        "number": "06",
         "name": "KADEX Shifts",
         "soon": true,
         "label": "STAFF SCHEDULES",
@@ -148,7 +166,7 @@ const translations: Record<string, any> = {
         "tagline": "Staff schedules and shift swaps"
       },
       {
-        "number": "06",
+        "number": "07",
         "name": "KADEX Pro",
         "label": "EVERYTHING DONE FOR YOU",
         "tagline": "Menu, Maps and website in one package",
@@ -275,6 +293,24 @@ const translations: Record<string, any> = {
       },
       {
         "number": "04",
+        "name": "KADEX Social",
+        "label": "ВЕДЕННЯ СОЦМЕРЕЖ",
+        "tagline": "Ведемо ваші Instagram і Facebook",
+        "description": "Плануємо, оформлюємо й публікуємо пости для вашого бізнесу та відповідаємо на коментарі, щоб ваші сторінки жили без витрат вашого часу.",
+        "points": [
+          "Контент-план на місяць, який ви погоджуєте",
+          "Пости з оформленими обкладинками",
+          "Публікація в Instagram і Facebook",
+          "Відповіді на коментарі й питання",
+          "Звіт за місяць: що спрацювало"
+        ],
+        "cta": {
+          "label": "Запитати про KADEX Social",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
+        }
+      },
+      {
+        "number": "05",
         "name": "KADEX Site",
         "label": "САЙТ ДЛЯ БІЗНЕСУ",
         "tagline": "Простий сайт, що добре працює на телефоні",
@@ -291,7 +327,7 @@ const translations: Record<string, any> = {
         }
       },
       {
-        "number": "05",
+        "number": "06",
         "name": "KADEX Shifts",
         "soon": true,
         "label": "ГРАФІКИ ПЕРСОНАЛУ",
@@ -305,7 +341,7 @@ const translations: Record<string, any> = {
         "tagline": "Графіки персоналу й обмін змінами"
       },
       {
-        "number": "06",
+        "number": "07",
         "name": "KADEX Pro",
         "label": "УСЕ ПІД КЛЮЧ",
         "tagline": "Меню, Maps і сайт в одному пакеті",
@@ -432,6 +468,24 @@ const translations: Record<string, any> = {
       },
       {
         "number": "04",
+        "name": "KADEX Social",
+        "label": "GESTIONE DEI SOCIAL",
+        "tagline": "Gestiamo il tuo Instagram e Facebook",
+        "description": "Pianifichiamo, progettiamo e pubblichiamo i post per la tua attività e rispondiamo ai commenti, così le tue pagine restano attive senza rubarti tempo.",
+        "points": [
+          "Piano contenuti mensile da approvare",
+          "Post con copertine curate",
+          "Pubblicazione su Instagram e Facebook",
+          "Risposte a commenti e domande",
+          "Report mensile: cosa ha funzionato"
+        ],
+        "cta": {
+          "label": "Chiedi di KADEX Social",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
+        }
+      },
+      {
+        "number": "05",
         "name": "KADEX Site",
         "label": "SITO PER LA TUA ATTIVITÀ",
         "tagline": "Un sito semplice che funziona da telefono",
@@ -448,7 +502,7 @@ const translations: Record<string, any> = {
         }
       },
       {
-        "number": "05",
+        "number": "06",
         "name": "KADEX Shifts",
         "soon": true,
         "label": "TURNI DEL PERSONALE",
@@ -462,7 +516,7 @@ const translations: Record<string, any> = {
         "tagline": "Turni del personale e cambi turno"
       },
       {
-        "number": "06",
+        "number": "07",
         "name": "KADEX Pro",
         "label": "TUTTO CHIAVI IN MANO",
         "tagline": "Menu, Maps e sito in un unico pacchetto",
@@ -589,6 +643,24 @@ const translations: Record<string, any> = {
       },
       {
         "number": "04",
+        "name": "KADEX Social",
+        "label": "PROWADZENIE SOCIAL MEDIÓW",
+        "tagline": "Prowadzimy Twój Instagram i Facebook",
+        "description": "Planujemy, projektujemy i publikujemy posty dla Twojej firmy oraz odpowiadamy na komentarze, aby Twoje strony były aktywne bez zabierania Ci czasu.",
+        "points": [
+          "Miesięczny plan treści do zatwierdzenia",
+          "Posty z zaprojektowanymi okładkami",
+          "Publikacja na Instagramie i Facebooku",
+          "Odpowiedzi na komentarze i pytania",
+          "Miesięczny raport: co zadziałało"
+        ],
+        "cta": {
+          "label": "Zapytaj o KADEX Social",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Social%20-%20request"
+        }
+      },
+      {
+        "number": "05",
         "name": "KADEX Site",
         "label": "STRONA DLA TWOJEJ FIRMY",
         "tagline": "Prosta strona, która działa na telefonie",
@@ -605,7 +677,7 @@ const translations: Record<string, any> = {
         }
       },
       {
-        "number": "05",
+        "number": "06",
         "name": "KADEX Shifts",
         "soon": true,
         "label": "GRAFIKI PRACOWNIKÓW",
@@ -619,7 +691,7 @@ const translations: Record<string, any> = {
         "tagline": "Grafiki pracowników i zamiany zmian"
       },
       {
-        "number": "06",
+        "number": "07",
         "name": "KADEX Pro",
         "label": "WSZYSTKO POD KLUCZ",
         "tagline": "Menu, Maps i strona w jednym pakiecie",
