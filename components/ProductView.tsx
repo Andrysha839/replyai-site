@@ -1,0 +1,58 @@
+"use client";
+
+import Link from "next/link";
+import { useSite } from "./SiteShell";
+import { ProductCard } from "./ProductCta";
+
+export default function ProductView({ slug }: { slug: string }) {
+  const { t, fallback } = useSite();
+  const p = t.solutionsList.find((x: any) => x.slug === slug);
+  if (!p) return null;
+  const others = t.solutionsList.filter((x: any) => x.slug !== slug);
+  return (
+    <main className={`mx-auto max-w-[1100px] px-6 pb-24 lg:px-10 ${fallback ? "pt-56" : "pt-44"}`}>
+      <Link href="/#products" className="text-[13px] tracking-[0.18em] text-white/50 transition hover:text-[#d7c6a5]">{t.back}</Link>
+      <div className="mt-10 flex flex-wrap items-center gap-3">
+        <span className="text-[13px] tracking-[0.2em] text-[#d7c6a5]">{p.label}</span>
+        {p.soon && <span className="border border-white/25 px-2 py-1 text-[12px] tracking-[0.2em] text-white/70">{t.soonLabel}</span>}
+      </div>
+      <h1 className="mt-5 text-5xl font-semibold leading-[0.95] tracking-[-0.05em] md:text-7xl">{p.name}</h1>
+      {p.tagline && <p className="mt-6 max-w-[700px] text-2xl leading-9 text-white/80">{p.tagline}</p>}
+      <p className="mt-10 max-w-[760px] text-lg leading-8 text-white/60">{p.description}</p>
+
+      <div className="mt-12 grid gap-4 sm:grid-cols-2">
+        {p.points.map((pt: string) => (
+          <div key={pt} className="flex items-start gap-3 border border-white/10 bg-white/[0.02] p-5 text-base text-white/75">
+            <span className="mt-2.5 h-1 w-1 shrink-0 bg-[#d7c6a5]" />
+            {pt}
+          </div>
+        ))}
+      </div>
+
+      {p.pricing && <p className="mt-10 text-[13px] tracking-[0.14em] text-[#d7c6a5]">{p.pricing}</p>}
+
+      <div className="mt-10 flex flex-wrap items-center gap-6">
+        {p.cta && (
+          <a href={p.cta.href} className="bg-[#d7c6a5] px-6 py-3 text-[13px] font-medium tracking-[0.14em] text-[#111211] transition hover:bg-white">
+            {p.cta.label}
+          </a>
+        )}
+        {p.soon && (
+          <a
+            href={`mailto:hello@kadex.vip?subject=${encodeURIComponent(p.name + " - launch")}`}
+            className="inline-flex items-center gap-2 border-b border-white/25 pb-1 text-[13px] tracking-[0.18em] text-white/70 transition hover:border-[#d7c6a5] hover:text-[#d7c6a5]"
+          >
+            {t.notifyLabel} <span>↗</span>
+          </a>
+        )}
+      </div>
+
+      <h2 className="mb-8 mt-24 text-[13px] tracking-[0.3em] text-[#d7c6a5]">{t.otherProducts}</h2>
+      <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        {others.slice(0, 3).map((o: any) => (
+          <ProductCard key={o.slug} p={o} />
+        ))}
+      </div>
+    </main>
+  );
+}
