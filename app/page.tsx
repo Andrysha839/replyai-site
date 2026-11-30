@@ -21,7 +21,7 @@ const translations: Record<string, any> = {
     "whatWeBuild": "01 / WHAT WE DO",
     "whatWeBuildTitle": "Fewer phone calls, less manual work, more time for your actual business.",
     "whatWeBuildDesc": "KADEX makes simple, ready-to-use tools: company contact lists for sales, digital menus for restaurants and automation for routine tasks. You see the price upfront and can use the result right away.",
-    "productsSection": "02 / DATA",
+    "productsSection": "02 / KADEX DATA",
     "productsTitle": "B2B DATABASES",
     "productsDesc": "Lists of real companies for sales teams, agencies and anyone entering a new market. Collected from public business listings and cleaned of duplicates.",
     "buyLabel": "BUY DATABASE — €49",
@@ -69,32 +69,6 @@ const translations: Record<string, any> = {
     "solutionsList": [
       {
         "number": "01",
-        "name": "ReplyAI",
-        "soon": true,
-        "label": "INSTAGRAM AUTO-REPLIES",
-        "description": "An assistant for your business Instagram: it will answer common customer questions (prices, opening hours, availability) while you are busy. In development.",
-        "points": [
-          "Replies to Instagram messages",
-          "Answers based on your prices and info",
-          "You stay in control of conversations",
-          "Built for small businesses"
-        ]
-      },
-      {
-        "number": "02",
-        "name": "TurniFlow",
-        "soon": true,
-        "label": "STAFF SCHEDULES",
-        "description": "Shift planning for small teams: the manager builds the monthly schedule, and employees see their shifts and request swaps or days off from their phone. In development.",
-        "points": [
-          "Monthly shift schedule",
-          "Shift swap requests",
-          "Day-off requests",
-          "Worked hours overview"
-        ]
-      },
-      {
-        "number": "03",
         "name": "KADEX Menu",
         "label": "DIGITAL MENUS FOR RESTAURANTS",
         "tagline": "Your menu on the guest's phone, orders straight to your WhatsApp",
@@ -109,6 +83,85 @@ const translations: Record<string, any> = {
         "cta": {
           "label": "Get my menu",
           "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
+        }
+      },
+      {
+        "number": "02",
+        "name": "KADEX Reply",
+        "soon": true,
+        "label": "INSTAGRAM AUTO-REPLIES",
+        "description": "An assistant for your business Instagram: it will answer common customer questions (prices, opening hours, availability) while you are busy. In development.",
+        "points": [
+          "Replies to Instagram messages",
+          "Answers based on your prices and info",
+          "You stay in control of conversations",
+          "Built for small businesses"
+        ],
+        "tagline": "Instagram auto-replies for your business"
+      },
+      {
+        "number": "03",
+        "name": "KADEX Maps",
+        "label": "GOOGLE BUSINESS PROFILE",
+        "tagline": "Be found on Google Maps",
+        "description": "We set up and tidy your Google Business Profile so nearby customers find you, see your hours, photos and reviews.",
+        "points": [
+          "Complete profile: hours, photos, services",
+          "Correct category and contact details",
+          "Easier for local customers to call or visit",
+          "One-off setup, no long contracts"
+        ],
+        "cta": {
+          "label": "Ask about KADEX Maps",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
+        }
+      },
+      {
+        "number": "04",
+        "name": "KADEX Site",
+        "label": "WEBSITE FOR YOUR BUSINESS",
+        "tagline": "A simple website that works on phones",
+        "description": "A clean, fast website for your business: who you are, what you offer, how to reach you, with booking or contact options.",
+        "points": [
+          "Mobile-friendly one-page or small site",
+          "Your services, photos and contacts",
+          "Contact or booking form",
+          "We handle domain and hosting setup"
+        ],
+        "cta": {
+          "label": "Ask about KADEX Site",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
+        }
+      },
+      {
+        "number": "05",
+        "name": "KADEX Shifts",
+        "soon": true,
+        "label": "STAFF SCHEDULES",
+        "description": "Shift planning for small teams: the manager builds the monthly schedule, and employees see their shifts and request swaps or days off from their phone. In development.",
+        "points": [
+          "Monthly shift schedule",
+          "Shift swap requests",
+          "Day-off requests",
+          "Worked hours overview"
+        ],
+        "tagline": "Staff schedules and shift swaps"
+      },
+      {
+        "number": "06",
+        "name": "KADEX Pro",
+        "label": "EVERYTHING DONE FOR YOU",
+        "tagline": "Menu, Maps and website in one package",
+        "description": "For small businesses that do not want to deal with it themselves: we combine the tools you need and set them up together.",
+        "points": [
+          "Digital menu and QR code",
+          "Google Maps profile",
+          "Website for your business",
+          "One contact person for everything"
+        ],
+        "cta": {
+          "label": "Ask about KADEX Pro",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
         }
       }
     ]
@@ -125,7 +178,7 @@ const translations: Record<string, any> = {
     "whatWeBuild": "01 / ЩО МИ РОБИМО",
     "whatWeBuildTitle": "Менше дзвінків і ручної роботи, більше часу на сам бізнес.",
     "whatWeBuildDesc": "KADEX створює прості готові інструменти: бази контактів компаній для продажів, онлайн-меню для ресторанів і автоматизацію рутинних задач. Ціну видно одразу, а результатом можна користуватися відразу.",
-    "productsSection": "02 / ДАНІ",
+    "productsSection": "02 / KADEX DATA",
     "productsTitle": "B2B-БАЗИ",
     "productsDesc": "Списки реальних компаній для відділів продажу, агентств і всіх, хто виходить на новий ринок. Зібрані з відкритих бізнес-каталогів і очищені від дублікатів.",
     "buyLabel": "КУПИТИ БАЗУ — €49",
@@ -173,32 +226,6 @@ const translations: Record<string, any> = {
     "solutionsList": [
       {
         "number": "01",
-        "name": "ReplyAI",
-        "soon": true,
-        "label": "АВТОВІДПОВІДІ В INSTAGRAM",
-        "description": "Помічник для бізнес-акаунта Instagram: відповідатиме на типові питання клієнтів (ціни, графік, наявність), коли ви зайняті. У розробці.",
-        "points": [
-          "Відповіді в Direct",
-          "Відповіді на основі ваших цін та інформації",
-          "Контроль розмов залишається за вами",
-          "Для малого бізнесу"
-        ]
-      },
-      {
-        "number": "02",
-        "name": "TurniFlow",
-        "soon": true,
-        "label": "ГРАФІКИ ПЕРСОНАЛУ",
-        "description": "Планування змін для невеликих команд: менеджер складає графік на місяць, а працівники бачать свої зміни й просять обмін або вихідний з телефона. У розробці.",
-        "points": [
-          "Графік змін на місяць",
-          "Запити на обмін змінами",
-          "Запити на вихідні",
-          "Облік відпрацьованих годин"
-        ]
-      },
-      {
-        "number": "03",
         "name": "KADEX Menu",
         "label": "ОНЛАЙН-МЕНЮ ДЛЯ РЕСТОРАНІВ",
         "tagline": "Ваше меню в телефоні гостя, замовлення одразу у ваш WhatsApp",
@@ -213,6 +240,85 @@ const translations: Record<string, any> = {
         "cta": {
           "label": "Хочу своє меню",
           "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
+        }
+      },
+      {
+        "number": "02",
+        "name": "KADEX Reply",
+        "soon": true,
+        "label": "АВТОВІДПОВІДІ В INSTAGRAM",
+        "description": "Помічник для бізнес-акаунта Instagram: відповідатиме на типові питання клієнтів (ціни, графік, наявність), коли ви зайняті. У розробці.",
+        "points": [
+          "Відповіді в Direct",
+          "Відповіді на основі ваших цін та інформації",
+          "Контроль розмов залишається за вами",
+          "Для малого бізнесу"
+        ],
+        "tagline": "Автовідповіді в Instagram для вашого бізнесу"
+      },
+      {
+        "number": "03",
+        "name": "KADEX Maps",
+        "label": "GOOGLE-ПРОФІЛЬ БІЗНЕСУ",
+        "tagline": "Щоб вас знаходили на Google Maps",
+        "description": "Налаштовуємо й приводимо до ладу ваш профіль у Google, щоб клієнти поруч знаходили вас, бачили графік, фото й відгуки.",
+        "points": [
+          "Повний профіль: графік, фото, послуги",
+          "Правильна категорія й контакти",
+          "Місцевим клієнтам легше зателефонувати чи прийти",
+          "Разове налаштування, без довгих контрактів"
+        ],
+        "cta": {
+          "label": "Запитати про KADEX Maps",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
+        }
+      },
+      {
+        "number": "04",
+        "name": "KADEX Site",
+        "label": "САЙТ ДЛЯ БІЗНЕСУ",
+        "tagline": "Простий сайт, що добре працює на телефоні",
+        "description": "Чистий швидкий сайт: хто ви, що пропонуєте, як звʼязатися, з формою звʼязку або бронювання.",
+        "points": [
+          "Зручний на телефоні сайт-візитка",
+          "Ваші послуги, фото й контакти",
+          "Форма звʼязку або бронювання",
+          "Домен і хостинг налаштовуємо ми"
+        ],
+        "cta": {
+          "label": "Запитати про KADEX Site",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
+        }
+      },
+      {
+        "number": "05",
+        "name": "KADEX Shifts",
+        "soon": true,
+        "label": "ГРАФІКИ ПЕРСОНАЛУ",
+        "description": "Планування змін для невеликих команд: менеджер складає графік на місяць, а працівники бачать свої зміни й просять обмін або вихідний з телефона. У розробці.",
+        "points": [
+          "Графік змін на місяць",
+          "Запити на обмін змінами",
+          "Запити на вихідні",
+          "Облік відпрацьованих годин"
+        ],
+        "tagline": "Графіки персоналу й обмін змінами"
+      },
+      {
+        "number": "06",
+        "name": "KADEX Pro",
+        "label": "УСЕ ПІД КЛЮЧ",
+        "tagline": "Меню, Maps і сайт в одному пакеті",
+        "description": "Для малого бізнесу, який не хоче розбиратися сам: обʼєднуємо потрібні інструменти й налаштовуємо разом.",
+        "points": [
+          "Онлайн-меню та QR-код",
+          "Профіль на Google Maps",
+          "Сайт для бізнесу",
+          "Одна контактна особа на все"
+        ],
+        "cta": {
+          "label": "Запитати про KADEX Pro",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
         }
       }
     ]
@@ -229,7 +335,7 @@ const translations: Record<string, any> = {
     "whatWeBuild": "01 / COSA FACCIAMO",
     "whatWeBuildTitle": "Meno telefonate e lavoro manuale, più tempo per la tua attività.",
     "whatWeBuildDesc": "KADEX realizza strumenti semplici e pronti all'uso: elenchi di aziende per le vendite, menu digitali per ristoranti e automazione dei compiti ripetitivi. Il prezzo è chiaro fin dall'inizio e il risultato si usa subito.",
-    "productsSection": "02 / DATI",
+    "productsSection": "02 / KADEX DATA",
     "productsTitle": "DATABASE B2B",
     "productsDesc": "Elenchi di aziende reali per team di vendita, agenzie e chi entra in un nuovo mercato. Raccolti da elenchi aziendali pubblici e ripuliti dai duplicati.",
     "buyLabel": "ACQUISTA DATABASE — 49 €",
@@ -277,32 +383,6 @@ const translations: Record<string, any> = {
     "solutionsList": [
       {
         "number": "01",
-        "name": "ReplyAI",
-        "soon": true,
-        "label": "RISPOSTE AUTOMATICHE SU INSTAGRAM",
-        "description": "Un assistente per l'Instagram della tua attività: risponderà alle domande più comuni dei clienti (prezzi, orari, disponibilità) quando sei occupato. In sviluppo.",
-        "points": [
-          "Risposte nei messaggi diretti",
-          "Risposte basate sui tuoi prezzi e informazioni",
-          "Le conversazioni restano sotto il tuo controllo",
-          "Pensato per piccole imprese"
-        ]
-      },
-      {
-        "number": "02",
-        "name": "TurniFlow",
-        "soon": true,
-        "label": "TURNI DEL PERSONALE",
-        "description": "Pianificazione dei turni per piccoli team: il responsabile crea il calendario del mese, i dipendenti vedono i propri turni e chiedono cambi o giorni liberi dal telefono. In sviluppo.",
-        "points": [
-          "Turni mensili",
-          "Richieste di cambio turno",
-          "Richieste di giorni liberi",
-          "Riepilogo ore lavorate"
-        ]
-      },
-      {
-        "number": "03",
         "name": "KADEX Menu",
         "label": "MENU DIGITALI PER RISTORANTI",
         "tagline": "Il tuo menu sul telefono del cliente, gli ordini direttamente sul tuo WhatsApp",
@@ -317,6 +397,85 @@ const translations: Record<string, any> = {
         "cta": {
           "label": "Voglio il mio menu",
           "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20richiesta"
+        }
+      },
+      {
+        "number": "02",
+        "name": "KADEX Reply",
+        "soon": true,
+        "label": "RISPOSTE AUTOMATICHE SU INSTAGRAM",
+        "description": "Un assistente per l'Instagram della tua attività: risponderà alle domande più comuni dei clienti (prezzi, orari, disponibilità) quando sei occupato. In sviluppo.",
+        "points": [
+          "Risposte nei messaggi diretti",
+          "Risposte basate sui tuoi prezzi e informazioni",
+          "Le conversazioni restano sotto il tuo controllo",
+          "Pensato per piccole imprese"
+        ],
+        "tagline": "Risposte automatiche su Instagram per la tua attività"
+      },
+      {
+        "number": "03",
+        "name": "KADEX Maps",
+        "label": "PROFILO GOOGLE DELL'ATTIVITÀ",
+        "tagline": "Fatti trovare su Google Maps",
+        "description": "Configuriamo e sistemiamo il tuo profilo Google Business, così i clienti vicini ti trovano e vedono orari, foto e recensioni.",
+        "points": [
+          "Profilo completo: orari, foto, servizi",
+          "Categoria e contatti corretti",
+          "Più facile chiamarti o venirti a trovare",
+          "Configurazione una tantum, senza contratti lunghi"
+        ],
+        "cta": {
+          "label": "Chiedi di KADEX Maps",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
+        }
+      },
+      {
+        "number": "04",
+        "name": "KADEX Site",
+        "label": "SITO PER LA TUA ATTIVITÀ",
+        "tagline": "Un sito semplice che funziona da telefono",
+        "description": "Un sito pulito e veloce: chi sei, cosa offri, come contattarti, con modulo di contatto o prenotazione.",
+        "points": [
+          "Sito vetrina adatto al telefono",
+          "Servizi, foto e contatti",
+          "Modulo di contatto o prenotazione",
+          "Dominio e hosting a nostro carico"
+        ],
+        "cta": {
+          "label": "Chiedi di KADEX Site",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
+        }
+      },
+      {
+        "number": "05",
+        "name": "KADEX Shifts",
+        "soon": true,
+        "label": "TURNI DEL PERSONALE",
+        "description": "Pianificazione dei turni per piccoli team: il responsabile crea il calendario del mese, i dipendenti vedono i propri turni e chiedono cambi o giorni liberi dal telefono. In sviluppo.",
+        "points": [
+          "Turni mensili",
+          "Richieste di cambio turno",
+          "Richieste di giorni liberi",
+          "Riepilogo ore lavorate"
+        ],
+        "tagline": "Turni del personale e cambi turno"
+      },
+      {
+        "number": "06",
+        "name": "KADEX Pro",
+        "label": "TUTTO CHIAVI IN MANO",
+        "tagline": "Menu, Maps e sito in un unico pacchetto",
+        "description": "Per le piccole attività che non vogliono occuparsene: uniamo gli strumenti che servono e li configuriamo insieme.",
+        "points": [
+          "Menu digitale e codice QR",
+          "Profilo Google Maps",
+          "Sito per la tua attività",
+          "Un unico referente per tutto"
+        ],
+        "cta": {
+          "label": "Chiedi di KADEX Pro",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
         }
       }
     ]
@@ -333,7 +492,7 @@ const translations: Record<string, any> = {
     "whatWeBuild": "01 / CO ROBIMY",
     "whatWeBuildTitle": "Mniej telefonów i ręcznej pracy, więcej czasu na biznes.",
     "whatWeBuildDesc": "KADEX tworzy proste, gotowe narzędzia: listy firm do sprzedaży, menu online dla restauracji i automatyzację powtarzalnych zadań. Cenę znasz od początku, a z efektu korzystasz od razu.",
-    "productsSection": "02 / DANE",
+    "productsSection": "02 / KADEX DATA",
     "productsTitle": "BAZY B2B",
     "productsDesc": "Listy prawdziwych firm dla zespołów sprzedaży, agencji i wszystkich, którzy wchodzą na nowy rynek. Zebrane z publicznych katalogów firm i oczyszczone z duplikatów.",
     "buyLabel": "KUP BAZĘ — 49 €",
@@ -381,32 +540,6 @@ const translations: Record<string, any> = {
     "solutionsList": [
       {
         "number": "01",
-        "name": "ReplyAI",
-        "soon": true,
-        "label": "AUTOODPOWIEDZI NA INSTAGRAMIE",
-        "description": "Asystent dla firmowego Instagrama: będzie odpowiadał na typowe pytania klientów (ceny, godziny otwarcia, dostępność), gdy jesteś zajęty. W przygotowaniu.",
-        "points": [
-          "Odpowiedzi w wiadomościach prywatnych",
-          "Odpowiedzi na podstawie Twoich cen i informacji",
-          "Kontrola nad rozmowami zostaje u Ciebie",
-          "Dla małych firm"
-        ]
-      },
-      {
-        "number": "02",
-        "name": "TurniFlow",
-        "soon": true,
-        "label": "GRAFIKI PRACOWNIKÓW",
-        "description": "Planowanie zmian dla małych zespołów: kierownik układa grafik na miesiąc, a pracownicy widzą swoje zmiany i proszą o zamianę lub wolne z telefonu. W przygotowaniu.",
-        "points": [
-          "Miesięczny grafik zmian",
-          "Prośby o zamianę zmian",
-          "Prośby o dni wolne",
-          "Podsumowanie przepracowanych godzin"
-        ]
-      },
-      {
-        "number": "03",
         "name": "KADEX Menu",
         "label": "MENU ONLINE DLA RESTAURACJI",
         "tagline": "Twoje menu w telefonie gościa, zamówienia prosto na Twój WhatsApp",
@@ -421,6 +554,85 @@ const translations: Record<string, any> = {
         "cta": {
           "label": "Chcę swoje menu",
           "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20zapytanie"
+        }
+      },
+      {
+        "number": "02",
+        "name": "KADEX Reply",
+        "soon": true,
+        "label": "AUTOODPOWIEDZI NA INSTAGRAMIE",
+        "description": "Asystent dla firmowego Instagrama: będzie odpowiadał na typowe pytania klientów (ceny, godziny otwarcia, dostępność), gdy jesteś zajęty. W przygotowaniu.",
+        "points": [
+          "Odpowiedzi w wiadomościach prywatnych",
+          "Odpowiedzi na podstawie Twoich cen i informacji",
+          "Kontrola nad rozmowami zostaje u Ciebie",
+          "Dla małych firm"
+        ],
+        "tagline": "Automatyczne odpowiedzi na Instagramie dla Twojej firmy"
+      },
+      {
+        "number": "03",
+        "name": "KADEX Maps",
+        "label": "PROFIL FIRMY W GOOGLE",
+        "tagline": "Bądź widoczny w Google Maps",
+        "description": "Konfigurujemy i porządkujemy Twój profil w Google, aby klienci z okolicy Cię znajdowali i widzieli godziny, zdjęcia i opinie.",
+        "points": [
+          "Pełny profil: godziny, zdjęcia, usługi",
+          "Właściwa kategoria i dane kontaktowe",
+          "Łatwiej zadzwonić lub przyjść",
+          "Jednorazowa konfiguracja, bez długich umów"
+        ],
+        "cta": {
+          "label": "Zapytaj o KADEX Maps",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
+        }
+      },
+      {
+        "number": "04",
+        "name": "KADEX Site",
+        "label": "STRONA DLA TWOJEJ FIRMY",
+        "tagline": "Prosta strona, która działa na telefonie",
+        "description": "Czysta, szybka strona: kim jesteś, co oferujesz, jak się skontaktować, z formularzem kontaktu lub rezerwacji.",
+        "points": [
+          "Strona wizytówka dla telefonów",
+          "Usługi, zdjęcia i kontakt",
+          "Formularz kontaktu lub rezerwacji",
+          "Domenę i hosting konfigurujemy my"
+        ],
+        "cta": {
+          "label": "Zapytaj o KADEX Site",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Site%20-%20request"
+        }
+      },
+      {
+        "number": "05",
+        "name": "KADEX Shifts",
+        "soon": true,
+        "label": "GRAFIKI PRACOWNIKÓW",
+        "description": "Planowanie zmian dla małych zespołów: kierownik układa grafik na miesiąc, a pracownicy widzą swoje zmiany i proszą o zamianę lub wolne z telefonu. W przygotowaniu.",
+        "points": [
+          "Miesięczny grafik zmian",
+          "Prośby o zamianę zmian",
+          "Prośby o dni wolne",
+          "Podsumowanie przepracowanych godzin"
+        ],
+        "tagline": "Grafiki pracowników i zamiany zmian"
+      },
+      {
+        "number": "06",
+        "name": "KADEX Pro",
+        "label": "WSZYSTKO POD KLUCZ",
+        "tagline": "Menu, Maps i strona w jednym pakiecie",
+        "description": "Dla małych firm, które nie chcą zajmować się tym same: łączymy potrzebne narzędzia i konfigurujemy je razem.",
+        "points": [
+          "Cyfrowe menu i kod QR",
+          "Profil w Google Maps",
+          "Strona dla firmy",
+          "Jeden opiekun do wszystkiego"
+        ],
+        "cta": {
+          "label": "Zapytaj o KADEX Pro",
+          "href": "mailto:hello@kadex.vip?subject=KADEX%20Pro%20-%20request"
         }
       }
     ]
