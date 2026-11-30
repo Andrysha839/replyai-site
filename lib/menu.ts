@@ -17,7 +17,29 @@ export type Menu = {
 const mem = (globalThis as unknown as { __menus?: Map<string, Menu> });
 const store = () => (mem.__menus ??= new Map());
 
+/** Вигадане демо для сторінки /menu/info (/m/demo). Без справжніх закладів. */
+export const DEMO_MENU: Menu = {
+  slug: "demo",
+  name: "Pizzeria Esempio",
+  address: "Via Roma 1, Ostiglia (MN)",
+  hours: "Mar–Dom 18:00–23:00",
+  whatsapp: (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "").replace(/\D/g, "") || undefined,
+  createdAt: "2026-11-30T00:00:00.000Z",
+  categories: [
+    { title: "Pizze", items: [
+      { name: "Margherita", desc: "Pomodoro, mozzarella, basilico", price: 7 },
+      { name: "Diavola", desc: "Pomodoro, mozzarella, salame piccante", price: 9 },
+      { name: "Quattro Formaggi", desc: "Mozzarella, gorgonzola, fontina, parmigiano", price: 10 },
+    ] },
+    { title: "Bevande", items: [
+      { name: "Acqua 0,5 l", price: 1.5 },
+      { name: "Birra media", price: 4.5 },
+    ] },
+  ],
+};
+
 export async function getMenu(slug: string): Promise<Menu | null> {
+  if (slug === "demo") return DEMO_MENU;
   if (!/^[a-z0-9-]{3,60}$/.test(slug)) return null;
   return kvEnabled() ? kvGetJson<Menu>(`menu:${slug}`) : (store().get(slug) ?? null);
 }
