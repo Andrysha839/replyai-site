@@ -7,6 +7,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/about",
     "/menu/info",
+    "/privacy",
+    "/terms",
     ...productSlugs.map((s) => `/products/${s}`),
   ].map((p) => ({ url: base + p, lastModified: new Date() }));
 }

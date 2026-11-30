@@ -1,9 +1,11 @@
 import { NextResponse } from "next/server";
+import { allow } from "@/lib/ratelimit";
 import { adminOk, parseMenuImage, parseMenuText } from "@/lib/menu";
 
 const TYPES = ["image/jpeg", "image/png", "image/webp"];
 
 export async function POST(req: Request) {
+  if (!(await allow(req, "gen", 20, 600))) return NextResponse.json({ error: "too_many" }, { status: 429 });
   const form = await req.formData().catch(() => null);
   if (!form || !adminOk(form.get("key"))) return NextResponse.json({ error: "forbidden" }, { status: 403 });
   const file = form.get("file");

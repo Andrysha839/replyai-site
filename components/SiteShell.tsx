@@ -259,6 +259,8 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
             <div className="flex flex-wrap gap-8 text-[13px] tracking-[0.15em] text-white/50">
               <Link href="/#products" className="hover:text-white">{t.navSolutions}</Link>
               <Link href="/about" className="hover:text-white">{t.navAbout}</Link>
+              <Link href="/privacy" className="hover:text-white">{t.navPrivacy}</Link>
+              <Link href="/terms" className="hover:text-white">{t.navTerms}</Link>
               <a href="mailto:hello@kadex.vip" className="hover:text-white">HELLO@KADEX.VIP</a>
             </div>
             <div className="flex flex-col items-start gap-1 md:items-end">

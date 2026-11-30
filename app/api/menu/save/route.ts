@@ -1,8 +1,10 @@
 import { NextResponse } from "next/server";
+import { allow } from "@/lib/ratelimit";
 import QRCode from "qrcode";
 import { adminOk, makeSlug, sanitize, saveMenu, type Menu } from "@/lib/menu";
 
 export async function POST(req: Request) {
+  if (!(await allow(req, "save", 20, 600))) return NextResponse.json({ error: "too_many" }, { status: 429 });
   const b = (await req.json().catch(() => null)) as Record<string, unknown> | null;
   if (!b || !adminOk(b.key)) return NextResponse.json({ error: "forbidden" }, { status: 403 });
   const name = String(b.name ?? "").trim().slice(0, 80);

@@ -238,7 +238,9 @@ export const translations: Record<string, any> = {
   "langWorld": "WORLD",
   "langNotice": "Translation into this language is in progress. Showing English for now.",
   "langOnly": "FULL TRANSLATION",
-  "forWhoTitle": "WHO IT IS FOR"
+  "forWhoTitle": "WHO IT IS FOR",
+  "navPrivacy": "Privacy Policy",
+  "navTerms": "Terms of Service"
  },
  "uk": {
   "heroSub": "KADEX / ІНСТРУМЕНТИ ДЛЯ МАЛОГО БІЗНЕСУ",
@@ -478,7 +480,9 @@ export const translations: Record<string, any> = {
   "langWorld": "СВІТ",
   "langNotice": "Переклад цією мовою ще в роботі. Поки показуємо англійською.",
   "langOnly": "ПОВНИЙ ПЕРЕКЛАД",
-  "forWhoTitle": "КОМУ ЦЕ ПІДХОДИТЬ"
+  "forWhoTitle": "КОМУ ЦЕ ПІДХОДИТЬ",
+  "navPrivacy": "Конфіденційність",
+  "navTerms": "Умови"
  },
  "it": {
   "heroSub": "KADEX / STRUMENTI PER PICCOLE IMPRESE",
@@ -718,7 +722,9 @@ export const translations: Record<string, any> = {
   "langWorld": "MONDO",
   "langNotice": "La traduzione in questa lingua è in corso. Per ora mostriamo l'inglese.",
   "langOnly": "TRADUZIONE COMPLETA",
-  "forWhoTitle": "PER CHI È"
+  "forWhoTitle": "PER CHI È",
+  "navPrivacy": "Privacy",
+  "navTerms": "Termini"
  },
  "pl": {
   "heroSub": "KADEX / NARZĘDZIA DLA MAŁYCH FIRM",
@@ -958,7 +964,9 @@ export const translations: Record<string, any> = {
   "langWorld": "ŚWIAT",
   "langNotice": "Tłumaczenie na ten język jest w przygotowaniu. Na razie pokazujemy angielski.",
   "langOnly": "PEŁNE TŁUMACZENIE",
-  "forWhoTitle": "DLA KOGO"
+  "forWhoTitle": "DLA KOGO",
+  "navPrivacy": "Prywatność",
+  "navTerms": "Regulamin"
  },
  "de": {
   "heroSub": "KADEX / TOOLS FÜR KLEINE UNTERNEHMEN",
@@ -1198,7 +1206,9 @@ export const translations: Record<string, any> = {
   "langWorld": "WELT",
   "langNotice": "Translation into this language is in progress. Showing English for now.",
   "langOnly": "VOLLSTÄNDIGE ÜBERSETZUNG",
-  "forWhoTitle": "FÜR WEN"
+  "forWhoTitle": "FÜR WEN",
+  "navPrivacy": "Datenschutz",
+  "navTerms": "Nutzungsbedingungen"
  },
  "fr": {
   "heroSub": "KADEX / OUTILS POUR PETITES ENTREPRISES",
@@ -1438,7 +1448,9 @@ export const translations: Record<string, any> = {
   "langWorld": "MONDE",
   "langNotice": "Translation into this language is in progress. Showing English for now.",
   "langOnly": "TRADUCTION COMPLÈTE",
-  "forWhoTitle": "POUR QUI"
+  "forWhoTitle": "POUR QUI",
+  "navPrivacy": "Confidentialité",
+  "navTerms": "Conditions"
  },
  "es": {
   "heroSub": "KADEX / HERRAMIENTAS PARA PEQUEÑOS NEGOCIOS",
@@ -1678,7 +1690,9 @@ export const translations: Record<string, any> = {
   "langWorld": "MUNDO",
   "langNotice": "Translation into this language is in progress. Showing English for now.",
   "langOnly": "TRADUCCIÓN COMPLETA",
-  "forWhoTitle": "PARA QUIÉN"
+  "forWhoTitle": "PARA QUIÉN",
+  "navPrivacy": "Privacidad",
+  "navTerms": "Términos"
  },
  "pt": {
   "heroSub": "KADEX / FERRAMENTAS PARA PEQUENOS NEGÓCIOS",
@@ -1918,7 +1932,9 @@ export const translations: Record<string, any> = {
   "langWorld": "MUNDO",
   "langNotice": "Translation into this language is in progress. Showing English for now.",
   "langOnly": "TRADUÇÃO COMPLETA",
-  "forWhoTitle": "PARA QUEM"
+  "forWhoTitle": "PARA QUEM",
+  "navPrivacy": "Privacidade",
+  "navTerms": "Termos"
  },
  "nl": {
   "heroSub": "KADEX / TOOLS VOOR KLEINE BEDRIJVEN",
@@ -2158,7 +2174,9 @@ export const translations: Record<string, any> = {
   "langWorld": "WERELD",
   "langNotice": "Translation into this language is in progress. Showing English for now.",
   "langOnly": "VOLLEDIGE VERTALING",
-  "forWhoTitle": "VOOR WIE"
+  "forWhoTitle": "VOOR WIE",
+  "navPrivacy": "Privacy",
+  "navTerms": "Voorwaarden"
  },
  "zh": {
   "heroSub": "KADEX / 小型企业实用工具",
@@ -2398,7 +2416,9 @@ export const translations: Record<string, any> = {
   "langWorld": "世界",
   "langNotice": "Translation into this language is in progress. Showing English for now.",
   "langOnly": "完整翻译",
-  "forWhoTitle": "适合谁"
+  "forWhoTitle": "适合谁",
+  "navPrivacy": "隐私政策",
+  "navTerms": "服务条款"
  },
  "ar": {
   "heroSub": "KADEX / أدوات عملية للأعمال الصغيرة",
@@ -2638,7 +2658,9 @@ export const translations: Record<string, any> = {
   "langWorld": "العالم",
   "langNotice": "Translation into this language is in progress. Showing English for now.",
   "langOnly": "ترجمة كاملة",
-  "forWhoTitle": "لمن هذا"
+  "forWhoTitle": "لمن هذا",
+  "navPrivacy": "الخصوصية",
+  "navTerms": "الشروط"
  },
  "ja": {
   "heroSub": "KADEX / 小規模ビジネスのための実用ツール",
@@ -2878,9 +2900,12 @@ export const translations: Record<string, any> = {
   "langWorld": "世界",
   "langNotice": "Translation into this language is in progress. Showing English for now.",
   "langOnly": "完全翻訳",
-  "forWhoTitle": "こんな方に"
+  "forWhoTitle": "こんな方に",
+  "navPrivacy": "プライバシー",
+  "navTerms": "利用規約"
  }
 };
+
 
 
 export const productSlugs = ["menu", "reply", "maps", "social", "site", "shifts", "pro"];
