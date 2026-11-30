@@ -218,19 +218,19 @@ export const translations: Record<string, any> = {
     "text": "We want any small business to get a professional digital presence quickly, at a price it sees upfront, with a real person to help. We grow step by step and only announce what truly works."
    }
   ],
-  "storyValuesTitle": "HOW WE WORK",
+  "storyValuesTitle": "OUR PRINCIPLES",
   "storyValues": [
    {
-    "title": "Simple",
-    "text": "One tool, one clear job, no complicated setup."
+    "title": "Clarity",
+    "text": "Every tool has one clearly defined purpose and a transparent price. No complicated setup and no hidden conditions."
    },
    {
-    "title": "Honest",
-    "text": "Every product says whether it is available now or still in development. No hype and no hidden fees."
+    "title": "Integrity",
+    "text": "We state plainly whether a product is available today or still in development, and we promise only what we can deliver."
    },
    {
-    "title": "Practical",
-    "text": "You see what you get before you pay and can use the result right away."
+    "title": "Reliability",
+    "text": "You see exactly what you will receive before you commit, and a real person stays with you through setup and afterwards."
    }
   ],
   "langTitle": "LANGUAGE",
@@ -458,19 +458,19 @@ export const translations: Record<string, any> = {
     "text": "Ми хочемо, щоб будь-який малий бізнес міг швидко отримати професійну присутність в інтернеті за ціною, яку видно наперед, і з живою людиною, яка допоможе. Ми ростемо крок за кроком і анонсуємо лише те, що справді працює."
    }
   ],
-  "storyValuesTitle": "ЯК МИ ПРАЦЮЄМО",
+  "storyValuesTitle": "НАШІ ПРИНЦИПИ",
   "storyValues": [
    {
-    "title": "Просто",
-    "text": "Один інструмент, одна зрозуміла задача, жодних складних налаштувань."
+    "title": "Ясність",
+    "text": "Кожен інструмент має чітко визначене призначення та прозору ціну. Жодних складних налаштувань і прихованих умов."
    },
    {
-    "title": "Чесно",
-    "text": "Кожен продукт чесно показує, чи він уже доступний, чи ще в розробці. Без хайпу й прихованих платежів."
+    "title": "Чесність",
+    "text": "Ми прямо кажемо, чи продукт доступний уже сьогодні, чи ще в розробці, і обіцяємо лише те, що можемо виконати."
    },
    {
-    "title": "Практично",
-    "text": "Ви бачите, що отримаєте, ще до оплати, і можете користуватися результатом одразу."
+    "title": "Надійність",
+    "text": "Ви бачите, що саме отримаєте, ще до рішення, а жива людина супроводжує вас під час налаштування й після нього."
    }
   ],
   "langTitle": "МОВА",
@@ -698,19 +698,19 @@ export const translations: Record<string, any> = {
     "text": "Vogliamo che ogni piccola attività possa avere in fretta una presenza digitale professionale, a un prezzo chiaro fin dall'inizio e con una persona vera che aiuta. Cresciamo passo dopo passo e annunciamo solo ciò che funziona davvero."
    }
   ],
-  "storyValuesTitle": "COME LAVORIAMO",
+  "storyValuesTitle": "I NOSTRI PRINCIPI",
   "storyValues": [
    {
-    "title": "Semplice",
-    "text": "Uno strumento, un compito chiaro, nessuna configurazione complicata."
+    "title": "Chiarezza",
+    "text": "Ogni strumento ha uno scopo ben definito e un prezzo trasparente. Nessuna configurazione complicata, nessuna condizione nascosta."
    },
    {
-    "title": "Onesto",
-    "text": "Ogni prodotto dice chiaramente se è già disponibile o ancora in sviluppo. Niente hype, niente costi nascosti."
+    "title": "Integrità",
+    "text": "Diciamo con franchezza se un prodotto è disponibile oggi o ancora in sviluppo e promettiamo solo ciò che possiamo mantenere."
    },
    {
-    "title": "Pratico",
-    "text": "Vedi cosa ottieni prima di pagare e puoi usare subito il risultato."
+    "title": "Affidabilità",
+    "text": "Vedi con precisione cosa riceverai prima di decidere, e una persona reale ti segue durante la configurazione e dopo."
    }
   ],
   "langTitle": "LINGUA",
@@ -938,19 +938,19 @@ export const translations: Record<string, any> = {
     "text": "Chcemy, aby każda mała firma mogła szybko zdobyć profesjonalną obecność w sieci, po cenie znanej z góry i z prawdziwą osobą do pomocy. Rośniemy krok po kroku i ogłaszamy tylko to, co naprawdę działa."
    }
   ],
-  "storyValuesTitle": "JAK PRACUJEMY",
+  "storyValuesTitle": "NASZE ZASADY",
   "storyValues": [
    {
-    "title": "Prosto",
-    "text": "Jedno narzędzie, jedno jasne zadanie, bez skomplikowanej konfiguracji."
+    "title": "Przejrzystość",
+    "text": "Każde narzędzie ma jasno określony cel i przejrzystą cenę. Bez skomplikowanej konfiguracji i ukrytych warunków."
    },
    {
-    "title": "Uczciwie",
-    "text": "Przy każdym produkcie piszemy, czy jest już dostępny, czy jeszcze w przygotowaniu. Bez szumu i ukrytych opłat."
+    "title": "Rzetelność",
+    "text": "Mówimy wprost, czy produkt jest dostępny już dziś, czy jeszcze w przygotowaniu, i obiecujemy tylko to, co możemy zrealizować."
    },
    {
-    "title": "Praktycznie",
-    "text": "Widzisz, co dostajesz, zanim zapłacisz, i korzystasz z efektu od razu."
+    "title": "Niezawodność",
+    "text": "Wiesz dokładnie, co otrzymasz, zanim podejmiesz decyzję, a prawdziwa osoba towarzyszy Ci podczas konfiguracji i po niej."
    }
   ],
   "langTitle": "JĘZYK",
@@ -1178,19 +1178,19 @@ export const translations: Record<string, any> = {
     "text": "Wir wollen, dass jedes kleine Unternehmen schnell einen professionellen digitalen Auftritt bekommt, zu einem Preis, den es vorher kennt, und mit einem echten Menschen, der hilft. Wir wachsen Schritt für Schritt und kündigen nur an, was wirklich funktioniert."
    }
   ],
-  "storyValuesTitle": "SO ARBEITEN WIR",
+  "storyValuesTitle": "UNSERE GRUNDSÄTZE",
   "storyValues": [
    {
-    "title": "Einfach",
-    "text": "Ein Tool, eine klare Aufgabe, keine komplizierte Einrichtung."
+    "title": "Klarheit",
+    "text": "Jedes Tool hat einen klar definierten Zweck und einen transparenten Preis. Keine komplizierte Einrichtung, keine versteckten Bedingungen."
    },
    {
-    "title": "Ehrlich",
-    "text": "Jedes Produkt sagt, ob es schon verfügbar oder noch in Entwicklung ist. Kein Hype, keine versteckten Kosten."
+    "title": "Integrität",
+    "text": "Wir sagen offen, ob ein Produkt heute verfügbar oder noch in Entwicklung ist, und versprechen nur, was wir halten können."
    },
    {
-    "title": "Praktisch",
-    "text": "Sie sehen vor der Zahlung, was Sie bekommen, und können das Ergebnis sofort nutzen."
+    "title": "Verlässlichkeit",
+    "text": "Sie sehen genau, was Sie erhalten, bevor Sie sich entscheiden, und ein echter Ansprechpartner begleitet Sie bei der Einrichtung und danach."
    }
   ],
   "langTitle": "SPRACHE",
@@ -1418,19 +1418,19 @@ export const translations: Record<string, any> = {
     "text": "Nous voulons que chaque petite entreprise obtienne vite une présence numérique professionnelle, à un prix connu d'avance, avec une vraie personne pour l'aider. Nous avançons pas à pas et n'annonçons que ce qui fonctionne vraiment."
    }
   ],
-  "storyValuesTitle": "NOTRE FAÇON DE TRAVAILLER",
+  "storyValuesTitle": "NOS PRINCIPES",
   "storyValues": [
    {
-    "title": "Simple",
-    "text": "Un outil, une tâche claire, aucune configuration compliquée."
+    "title": "Clarté",
+    "text": "Chaque outil a un but clairement défini et un prix transparent. Pas de configuration compliquée, pas de conditions cachées."
    },
    {
-    "title": "Honnête",
-    "text": "Chaque produit dit s'il est déjà disponible ou encore en développement. Pas de battage, pas de frais cachés."
+    "title": "Intégrité",
+    "text": "Nous disons clairement si un produit est disponible aujourd'hui ou encore en développement, et ne promettons que ce que nous pouvons tenir."
    },
    {
-    "title": "Pratique",
-    "text": "Vous voyez ce que vous obtenez avant de payer et pouvez utiliser le résultat tout de suite."
+    "title": "Fiabilité",
+    "text": "Vous voyez précisément ce que vous recevrez avant de vous engager, et une vraie personne vous accompagne pendant la mise en place et après."
    }
   ],
   "langTitle": "LANGUE",
@@ -1658,19 +1658,19 @@ export const translations: Record<string, any> = {
     "text": "Queremos que cualquier pequeño negocio consiga rápido una presencia digital profesional, a un precio que conoce de antemano y con una persona real que le ayude. Crecemos paso a paso y solo anunciamos lo que de verdad funciona."
    }
   ],
-  "storyValuesTitle": "CÓMO TRABAJAMOS",
+  "storyValuesTitle": "NUESTROS PRINCIPIOS",
   "storyValues": [
    {
-    "title": "Sencillo",
-    "text": "Una herramienta, una tarea clara, sin configuraciones complicadas."
+    "title": "Claridad",
+    "text": "Cada herramienta tiene un propósito bien definido y un precio transparente. Sin configuraciones complicadas ni condiciones ocultas."
    },
    {
-    "title": "Honesto",
-    "text": "Cada producto dice si ya está disponible o aún en desarrollo. Sin humo ni costes ocultos."
+    "title": "Integridad",
+    "text": "Decimos con franqueza si un producto está disponible hoy o aún en desarrollo, y solo prometemos lo que podemos cumplir."
    },
    {
-    "title": "Práctico",
-    "text": "Ves lo que recibes antes de pagar y puedes usar el resultado de inmediato."
+    "title": "Fiabilidad",
+    "text": "Ves exactamente lo que recibirás antes de comprometerte, y una persona real te acompaña durante la puesta en marcha y después."
    }
   ],
   "langTitle": "IDIOMA",
@@ -1898,19 +1898,19 @@ export const translations: Record<string, any> = {
     "text": "Queremos que qualquer pequeno negócio tenha depressa uma presença digital profissional, a um preço que conhece à partida e com uma pessoa real para ajudar. Crescemos passo a passo e só anunciamos o que realmente funciona."
    }
   ],
-  "storyValuesTitle": "COMO TRABALHAMOS",
+  "storyValuesTitle": "OS NOSSOS PRINCÍPIOS",
   "storyValues": [
    {
-    "title": "Simples",
-    "text": "Uma ferramenta, uma tarefa clara, sem configurações complicadas."
+    "title": "Clareza",
+    "text": "Cada ferramenta tem um propósito bem definido e um preço transparente. Sem configurações complicadas nem condições escondidas."
    },
    {
-    "title": "Honesto",
-    "text": "Cada produto diz se já está disponível ou ainda em desenvolvimento. Sem exageros nem custos escondidos."
+    "title": "Integridade",
+    "text": "Dizemos com franqueza se um produto está disponível hoje ou ainda em desenvolvimento, e só prometemos o que conseguimos cumprir."
    },
    {
-    "title": "Prático",
-    "text": "Vê o que recebe antes de pagar e pode usar o resultado logo."
+    "title": "Fiabilidade",
+    "text": "Vê exatamente o que vai receber antes de se comprometer, e uma pessoa real acompanha-o na configuração e depois dela."
    }
   ],
   "langTitle": "IDIOMA",
@@ -2138,19 +2138,19 @@ export const translations: Record<string, any> = {
     "text": "We willen dat elk klein bedrijf snel een professionele digitale aanwezigheid krijgt, voor een prijs die vooraf bekend is en met een echt mens die helpt. We groeien stap voor stap en kondigen alleen aan wat echt werkt."
    }
   ],
-  "storyValuesTitle": "ZO WERKEN WE",
+  "storyValuesTitle": "ONZE PRINCIPES",
   "storyValues": [
    {
-    "title": "Eenvoudig",
-    "text": "Eén tool, één duidelijke taak, geen ingewikkelde installatie."
+    "title": "Duidelijkheid",
+    "text": "Elke tool heeft een helder omschreven doel en een transparante prijs. Geen ingewikkelde installatie, geen verborgen voorwaarden."
    },
    {
-    "title": "Eerlijk",
-    "text": "Elk product zegt of het al beschikbaar is of nog in ontwikkeling. Geen hype en geen verborgen kosten."
+    "title": "Integriteit",
+    "text": "We zeggen openlijk of een product vandaag beschikbaar is of nog in ontwikkeling, en beloven alleen wat we kunnen waarmaken."
    },
    {
-    "title": "Praktisch",
-    "text": "Je ziet wat je krijgt voordat je betaalt en kunt het resultaat meteen gebruiken."
+    "title": "Betrouwbaarheid",
+    "text": "Je ziet precies wat je krijgt voordat je beslist, en een echt persoon begeleidt je tijdens de set-up en daarna."
    }
   ],
   "langTitle": "TAAL",
@@ -2378,19 +2378,19 @@ export const translations: Record<string, any> = {
     "text": "我们希望任何小企业都能快速拥有专业的线上形象，价格事先透明，并有真人协助。我们一步一步成长，只宣布真正可用的东西。"
    }
   ],
-  "storyValuesTitle": "我们的工作方式",
+  "storyValuesTitle": "我们的原则",
   "storyValues": [
    {
-    "title": "简单",
-    "text": "一个工具，一个明确的任务，没有复杂的设置。"
+    "title": "清晰",
+    "text": "每个工具都有明确的用途和透明的价格。没有复杂的设置，没有隐藏条件。"
    },
    {
-    "title": "诚实",
-    "text": "每个产品都会说明是已上线还是仍在开发中。不夸大，无隐藏费用。"
+    "title": "诚信",
+    "text": "我们如实说明产品是现已推出还是仍在开发，只承诺我们能够做到的事。"
    },
    {
-    "title": "实用",
-    "text": "付款前就能看到您将得到什么，成果可立即使用。"
+    "title": "可靠",
+    "text": "在您做决定之前，就能清楚看到将获得什么，并且有真人在设置期间及之后一直陪伴您。"
    }
   ],
   "langTitle": "语言",
@@ -2618,19 +2618,19 @@ export const translations: Record<string, any> = {
     "text": "نريد أن يحصل أي عمل صغير بسرعة على حضور رقمي احترافي، بسعر يعرفه مسبقًا ومع شخص حقيقي يساعده. ننمو خطوة بخطوة ولا نعلن إلا عما يعمل فعلًا."
    }
   ],
-  "storyValuesTitle": "كيف نعمل",
+  "storyValuesTitle": "مبادئنا",
   "storyValues": [
    {
-    "title": "بسيط",
-    "text": "أداة واحدة، ومهمة واضحة، ودون إعدادات معقدة."
+    "title": "الوضوح",
+    "text": "لكل أداة غرض محدد بوضوح وسعر شفاف. دون إعدادات معقدة ودون شروط خفية."
    },
    {
-    "title": "صادق",
-    "text": "يوضح كل منتج ما إذا كان متاحًا الآن أو قيد التطوير. دون مبالغة ودون رسوم خفية."
+    "title": "النزاهة",
+    "text": "نوضح بصراحة ما إذا كان المنتج متاحًا اليوم أو ما زال قيد التطوير، ولا نعد إلا بما نستطيع الوفاء به."
    },
    {
-    "title": "عملي",
-    "text": "ترى ما ستحصل عليه قبل الدفع ويمكنك استخدام النتيجة فورًا."
+    "title": "الموثوقية",
+    "text": "ترى بالضبط ما ستحصل عليه قبل أن تلتزم، ويرافقك شخص حقيقي أثناء الإعداد وبعده."
    }
   ],
   "langTitle": "اللغة",
@@ -2858,19 +2858,19 @@ export const translations: Record<string, any> = {
     "text": "どんな小さなビジネスでも、事前に分かる価格で、助けてくれる本物の人と一緒に、すばやくプロフェッショナルなデジタル上の存在感を持てるように。一歩ずつ成長し、本当に機能するものだけを発表します。"
    }
   ],
-  "storyValuesTitle": "私たちの働き方",
+  "storyValuesTitle": "私たちの原則",
   "storyValues": [
    {
-    "title": "シンプル",
-    "text": "ひとつのツール、明確なひとつの仕事、複雑な設定なし。"
+    "title": "明確さ",
+    "text": "すべてのツールには明確な目的と透明な価格があります。複雑な設定も、隠れた条件もありません。"
    },
    {
-    "title": "誠実",
-    "text": "各製品は、すでに利用可能か開発中かをお伝えします。誇大表現も隠れた費用もありません。"
+    "title": "誠実さ",
+    "text": "製品がすでに利用可能か開発中かを率直にお伝えし、実現できることだけをお約束します。"
    },
    {
-    "title": "実用的",
-    "text": "支払う前に何が得られるかが分かり、成果をすぐに使えます。"
+    "title": "信頼性",
+    "text": "ご契約の前に何が得られるかを正確にご確認いただけ、設定中もその後も、実在の担当者が寄り添います。"
    }
   ],
   "langTitle": "言語",
@@ -2881,5 +2881,6 @@ export const translations: Record<string, any> = {
   "forWhoTitle": "こんな方に"
  }
 };
+
 
 export const productSlugs = ["menu", "reply", "maps", "social", "site", "shifts", "pro"];
