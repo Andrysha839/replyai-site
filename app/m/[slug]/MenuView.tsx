@@ -13,6 +13,7 @@ export default function MenuView({ menu }: { menu: Menu }) {
   const count = entries.reduce((s, [, q]) => s + q, 0);
   const add = (k: string, d: number) => setCart((c) => ({ ...c, [k]: Math.max(0, (c[k] ?? 0) + d) }));
 
+  const live = Boolean(menu.whatsapp) && !menu.demo;
   const order = () => {
     const lines = entries.map(([k, q]) => `${q} x ${k.split("|")[1]}`);
     const text = `Buongiorno, vorrei ordinare:\n${lines.join("\n")}\nTotale: ${eur(total)}`;
@@ -21,6 +22,9 @@ export default function MenuView({ menu }: { menu: Menu }) {
 
   return (
     <main className="mx-auto max-w-xl px-4 pb-28 pt-8 text-neutral-900">
+      {menu.demo && (
+        <div className="mb-4 rounded-lg bg-amber-100 px-3 py-2 text-center text-sm font-bold tracking-wide text-amber-900">DEMO – KADEX · menu di prova, visibile 7 giorni</div>
+      )}
       <h1 className="text-3xl font-bold">{menu.name}</h1>
       {menu.address && <p className="mt-1 text-sm text-neutral-600">{menu.address}</p>}
       {menu.hours && <p className="text-sm text-neutral-600">{menu.hours}</p>}
@@ -38,7 +42,7 @@ export default function MenuView({ menu }: { menu: Menu }) {
                     {i.desc && <div className="text-sm text-neutral-600">{i.desc}</div>}
                     {i.price != null && <div className="text-sm font-semibold">{eur(i.price)}</div>}
                   </div>
-                  {menu.whatsapp && (
+                  {live && (
                     <div className="flex shrink-0 items-center gap-2">
                       {q > 0 && (
                         <>
@@ -55,7 +59,12 @@ export default function MenuView({ menu }: { menu: Menu }) {
           </ul>
         </section>
       ))}
-      {menu.whatsapp && count > 0 && (
+      {menu.demo && (
+        <div className="fixed inset-x-0 bottom-0 border-t bg-white p-3">
+          <a href="/menu/info#ordina" className="mx-auto block w-full max-w-xl rounded-xl bg-green-600 py-3 text-center font-semibold text-white">Lo voglio · da 99 €</a>
+        </div>
+      )}
+      {live && count > 0 && (
         <div className="fixed inset-x-0 bottom-0 border-t bg-white p-3">
           <button onClick={order} className="mx-auto block w-full max-w-xl rounded-xl bg-green-600 py-3 font-semibold text-white">
             Ordina su WhatsApp · {count} · {eur(total)}

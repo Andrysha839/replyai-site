@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 /** Сторінка для друку (A5): QR + підпис італійською. Cmd+P → PDF. */
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
   const m = await getMenu((await params).slug);
-  if (!m) notFound();
+  if (!m || m.demo) notFound();
   const h = await headers();
   const host = h.get("x-forwarded-host") ?? h.get("host");
   const url = `${h.get("x-forwarded-proto") ?? "https"}://${host}/m/${m.slug}`;

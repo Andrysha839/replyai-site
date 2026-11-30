@@ -1,6 +1,6 @@
 // KADEX Menu: генератор онлайн-меню з тексту або фото. Ключ у Redis: menu:{slug} -> JSON Menu.
 import { randomBytes } from "crypto";
-import { kvEnabled, kvGetJson, kvSetJson } from "./kv";
+import { kv, kvEnabled, kvGetJson } from "./kv";
 
 export type MenuItem = { name: string; desc?: string; price?: number };
 export type MenuCategory = { title: string; items: MenuItem[] };
@@ -12,6 +12,7 @@ export type Menu = {
   whatsapp?: string; // тільки цифри, з кодом країни, напр. 393331234567
   categories: MenuCategory[];
   createdAt: string;
+  demo?: boolean; // самообслуговуване: водяний знак, без реальних замовлень, живе 7 днів
 };
 
 const mem = (globalThis as unknown as { __menus?: Map<string, Menu> });
@@ -45,8 +46,23 @@ export async function getMenu(slug: string): Promise<Menu | null> {
 }
 
 export async function saveMenu(m: Menu): Promise<void> {
-  if (kvEnabled()) await kvSetJson(`menu:${m.slug}`, m);
+  if (kvEnabled()) await kv("SET", `menu:${m.slug}`, JSON.stringify(m), ...(m.demo ? ["EX", 7 * 86400] : []));
   else store().set(m.slug, m);
+}
+
+/** Ліміт запитів на IP за добу (Redis; без Redis — у памʼяті процесу). */
+export async function rateLimit(bucket: string, ip: string, max: number): Promise<boolean> {
+  const day = new Date().toISOString().slice(0, 10);
+  const key = `rl:${bucket}:${day}:${ip}`;
+  if (kvEnabled()) {
+    const n = Number(await kv<number>("INCR", key));
+    if (n === 1) await kv("EXPIRE", key, 90000);
+    return n <= max;
+  }
+  const g = globalThis as unknown as { __rl?: Map<string, number> };
+  const m = (g.__rl ??= new Map());
+  m.set(key, (m.get(key) ?? 0) + 1);
+  return m.get(key)! <= max;
 }
 
 export function makeSlug(name: string): string {
