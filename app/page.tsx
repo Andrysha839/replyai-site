@@ -2,70 +2,39 @@
 
 import { useState, useEffect } from "react";
 
-// Stripe Payment Links (live)
-const PAYMENT_LINKS = {
-  plFull: "https://buy.stripe.com/4gM7sKdy31Og7yf4XgbZe00",
-};
-
 // Тексти сайту для кожної мови (EN, UA, IT, PL)
 const translations: Record<string, any> = {
   "en": {
     "heroSub": "KADEX / TOOLS FOR SMALL BUSINESS",
     "heroTitle": [
-      "DATA.",
       "MENUS.",
+      "MAPS.",
       "AUTOMATION."
     ],
-    "heroDesc": "Practical tools for small businesses. Available now: a list of 250 logistics companies in Poland for €49, and digital menus with WhatsApp ordering for restaurants.",
+    "heroDesc": "Practical tools for small businesses: digital menus with WhatsApp ordering for restaurants, a good Google Maps profile, a simple website and help with social media.",
     "exploreBtn": "SEE WHAT'S AVAILABLE",
     "whatWeBuild": "01 / WHAT WE DO",
     "whatWeBuildTitle": "Fewer phone calls, less manual work, more time for your actual business.",
-    "whatWeBuildDesc": "KADEX makes simple, ready-to-use tools: company contact lists for sales, digital menus for restaurants and automation for routine tasks. You see the price upfront and can use the result right away.",
-    "productsSection": "02 / KADEX DATA",
-    "productsTitle": "B2B DATABASES",
-    "productsDesc": "Lists of real companies for sales teams, agencies and anyone entering a new market. Collected from public business listings and cleaned of duplicates.",
-    "buyLabel": "BUY DATABASE — €49",
-    "sampleLabel": "REQUEST A FREE SAMPLE",
-    "viewDatabase": "REQUEST A QUOTE",
-    "solutionsSection": "03 / SOLUTIONS",
+    "whatWeBuildDesc": "KADEX makes simple, ready-to-use tools: digital menus for restaurants, Google Maps profiles, websites, social media and automation of routine tasks. You know what you get and can use the result right away.",
+    "solutionsSection": "02 / SOLUTIONS",
     "solutionsTitle": "TOOLS THAT HANDLE THE ROUTINE.",
     "soonLabel": "COMING SOON",
     "notifyLabel": "Notify me at launch",
-    "aboutSection": "04 / ABOUT KADEX",
+    "aboutSection": "03 / ABOUT KADEX",
     "aboutTitle": "ONE BRAND. PRACTICAL TOOLS.",
     "aboutDesc": "KADEX is a small independent brand. We build tools that can be explained in one sentence and sold at a clear price. Every product says honestly whether it is available now or still in development.",
-    "dataLabel": "DATA",
-    "dataSub": "READY-TO-USE B2B LISTS",
+    "dataLabel": "MENUS",
+    "dataSub": "FOR RESTAURANTS",
     "automationLabel": "MENUS & AUTOMATION",
     "automationSub": "FOR SMALL BUSINESSES",
     "connectTitle": "FOLLOW KADEX",
     "ctaHeader": "KADEX / CONTACT",
     "ctaTitle": "LET'S TALK.",
-    "ctaDesc": "Questions about a database or a menu for your restaurant? Write to us, we usually reply within a day.",
-    "navProducts": "PRODUCTS",
+    "ctaDesc": "Questions about a menu for your restaurant or any of our tools? Write to us, we usually reply within a day.",
     "navSolutions": "SOLUTIONS",
     "navAbout": "ABOUT",
     "navContact": "CONTACT",
     "selectLang": "SELECT LANGUAGE",
-    "productsList": [
-      {
-        "title": "Poland Logistics Database",
-        "description": "250 companies in transport, freight forwarding, warehousing and logistics across Poland. A ready list for cold calls and finding partners.",
-        "details": "Fields: company, phone, website, category, city, address · Spreadsheet delivered within 24 h · One-time payment via Stripe",
-        "meta": "250 COMPANIES · PHONE · WEBSITE · CITY",
-        "category": "READY TO BUY",
-        "image": "https://images.unsplash.com/photo-1586528116493-da8b8f7f4d2d?auto=format&fit=crop&w=1400&q=85",
-        "href": "mailto:hello@kadex.vip?subject=Poland%20Logistics%20Database%20-%20free%20sample"
-      },
-      {
-        "title": "Custom B2B Databases",
-        "description": "Need another industry or region? Tell us what you are looking for. We will check what can be collected and confirm the price and timeline before any work starts.",
-        "meta": "YOUR INDUSTRY · YOUR CRITERIA",
-        "category": "ON REQUEST",
-        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=85",
-        "href": "mailto:hello@kadex.vip?subject=Custom%20B2B%20Database%20-%20request"
-      }
-    ],
     "solutionsList": [
       {
         "number": "01",
@@ -186,60 +155,34 @@ const translations: Record<string, any> = {
   "uk": {
     "heroSub": "KADEX / ІНСТРУМЕНТИ ДЛЯ МАЛОГО БІЗНЕСУ",
     "heroTitle": [
-      "ДАНІ.",
       "МЕНЮ.",
+      "MAPS.",
       "АВТОМАТИЗАЦІЯ."
     ],
-    "heroDesc": "Практичні інструменти для малого бізнесу. Уже доступно: база 250 логістичних компаній Польщі за €49 та онлайн-меню із замовленнями у WhatsApp для ресторанів.",
+    "heroDesc": "Практичні інструменти для малого бізнесу: онлайн-меню із замовленнями у WhatsApp для ресторанів, профіль на Google Maps, простий сайт і допомога з соцмережами.",
     "exploreBtn": "ЩО ДОСТУПНО ЗАРАЗ",
     "whatWeBuild": "01 / ЩО МИ РОБИМО",
     "whatWeBuildTitle": "Менше дзвінків і ручної роботи, більше часу на сам бізнес.",
-    "whatWeBuildDesc": "KADEX створює прості готові інструменти: бази контактів компаній для продажів, онлайн-меню для ресторанів і автоматизацію рутинних задач. Ціну видно одразу, а результатом можна користуватися відразу.",
-    "productsSection": "02 / KADEX DATA",
-    "productsTitle": "B2B-БАЗИ",
-    "productsDesc": "Списки реальних компаній для відділів продажу, агентств і всіх, хто виходить на новий ринок. Зібрані з відкритих бізнес-каталогів і очищені від дублікатів.",
-    "buyLabel": "КУПИТИ БАЗУ — €49",
-    "sampleLabel": "БЕЗКОШТОВНИЙ ЗРАЗОК",
-    "viewDatabase": "ДІЗНАТИСЯ ЦІНУ",
-    "solutionsSection": "03 / РІШЕННЯ",
+    "whatWeBuildDesc": "KADEX створює прості готові інструменти: онлайн-меню для ресторанів, профілі на Google Maps, сайти, соцмережі й автоматизацію рутинних задач. Ви знаєте, що отримаєте, і можете користуватися результатом одразу.",
+    "solutionsSection": "02 / РІШЕННЯ",
     "solutionsTitle": "ІНСТРУМЕНТИ, ЩО БЕРУТЬ РУТИНУ НА СЕБЕ.",
     "soonLabel": "СКОРО",
     "notifyLabel": "Повідомити про запуск",
-    "aboutSection": "04 / ПРО KADEX",
+    "aboutSection": "03 / ПРО KADEX",
     "aboutTitle": "ОДИН БРЕНД. ПРАКТИЧНІ ІНСТРУМЕНТИ.",
     "aboutDesc": "KADEX — невеликий незалежний бренд. Ми робимо інструменти, які можна пояснити одним реченням і продати за зрозумілою ціною. Біля кожного продукту чесно вказано, чи він доступний зараз, чи ще в розробці.",
-    "dataLabel": "ДАНІ",
-    "dataSub": "ГОТОВІ B2B-БАЗИ",
+    "dataLabel": "МЕНЮ",
+    "dataSub": "ДЛЯ РЕСТОРАНІВ",
     "automationLabel": "МЕНЮ Й АВТОМАТИЗАЦІЯ",
     "automationSub": "ДЛЯ МАЛОГО БІЗНЕСУ",
     "connectTitle": "KADEX У СОЦМЕРЕЖАХ",
     "ctaHeader": "KADEX / КОНТАКТ",
     "ctaTitle": "ДАВАЙТЕ ПОГОВОРИМО.",
-    "ctaDesc": "Питання щодо бази або меню для вашого закладу? Напишіть нам, зазвичай відповідаємо протягом дня.",
-    "navProducts": "ПРОДУКТИ",
+    "ctaDesc": "Питання щодо меню для вашого закладу чи інших наших інструментів? Напишіть нам, зазвичай відповідаємо протягом дня.",
     "navSolutions": "РІШЕННЯ",
     "navAbout": "ПРО НАС",
     "navContact": "КОНТАКТИ",
     "selectLang": "ОБРАТИ МОВУ",
-    "productsList": [
-      {
-        "title": "Логістична база Польщі",
-        "description": "250 компаній у сфері транспорту, експедирування, складів і логістики по всій Польщі. Готовий список для холодних дзвінків і пошуку партнерів.",
-        "details": "Поля: компанія, телефон, сайт, категорія, місто, адреса · Таблиця протягом 24 год · Разова оплата через Stripe",
-        "meta": "250 КОМПАНІЙ · ТЕЛЕФОН · САЙТ · МІСТО",
-        "category": "МОЖНА КУПИТИ",
-        "image": "https://images.unsplash.com/photo-1586528116493-da8b8f7f4d2d?auto=format&fit=crop&w=1400&q=85",
-        "href": "mailto:hello@kadex.vip?subject=Poland%20Logistics%20Database%20-%20free%20sample"
-      },
-      {
-        "title": "Бази B2B на замовлення",
-        "description": "Потрібна інша галузь чи регіон? Напишіть, що шукаєте. Ми перевіримо, що можна зібрати, і назвемо ціну й терміни ще до початку роботи.",
-        "meta": "ВАША ГАЛУЗЬ · ВАШІ КРИТЕРІЇ",
-        "category": "НА ЗАМОВЛЕННЯ",
-        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=85",
-        "href": "mailto:hello@kadex.vip?subject=Custom%20B2B%20Database%20-%20request"
-      }
-    ],
     "solutionsList": [
       {
         "number": "01",
@@ -360,60 +303,34 @@ const translations: Record<string, any> = {
   "it": {
     "heroSub": "KADEX / STRUMENTI PER PICCOLE IMPRESE",
     "heroTitle": [
-      "DATI.",
       "MENU.",
+      "MAPS.",
       "AUTOMAZIONE."
     ],
-    "heroDesc": "Strumenti pratici per le piccole imprese. Disponibili oggi: un elenco di 250 aziende di logistica in Polonia a 49 € e menu digitali con ordini su WhatsApp per ristoranti.",
+    "heroDesc": "Strumenti pratici per le piccole imprese: menu digitali con ordini su WhatsApp per ristoranti, un buon profilo su Google Maps, un sito semplice e aiuto con i social.",
     "exploreBtn": "COSA È DISPONIBILE",
     "whatWeBuild": "01 / COSA FACCIAMO",
     "whatWeBuildTitle": "Meno telefonate e lavoro manuale, più tempo per la tua attività.",
-    "whatWeBuildDesc": "KADEX realizza strumenti semplici e pronti all'uso: elenchi di aziende per le vendite, menu digitali per ristoranti e automazione dei compiti ripetitivi. Il prezzo è chiaro fin dall'inizio e il risultato si usa subito.",
-    "productsSection": "02 / KADEX DATA",
-    "productsTitle": "DATABASE B2B",
-    "productsDesc": "Elenchi di aziende reali per team di vendita, agenzie e chi entra in un nuovo mercato. Raccolti da elenchi aziendali pubblici e ripuliti dai duplicati.",
-    "buyLabel": "ACQUISTA DATABASE — 49 €",
-    "sampleLabel": "CAMPIONE GRATUITO",
-    "viewDatabase": "CHIEDI UN PREVENTIVO",
-    "solutionsSection": "03 / SOLUZIONI",
+    "whatWeBuildDesc": "KADEX realizza strumenti semplici e pronti all'uso: menu digitali per ristoranti, profili Google Maps, siti web, social e automazione dei compiti ripetitivi. Sai cosa ottieni e il risultato si usa subito.",
+    "solutionsSection": "02 / SOLUZIONI",
     "solutionsTitle": "STRUMENTI CHE FANNO IL LAVORO RIPETITIVO.",
     "soonLabel": "IN ARRIVO",
     "notifyLabel": "Avvisami al lancio",
-    "aboutSection": "04 / CHI SIAMO",
+    "aboutSection": "03 / CHI SIAMO",
     "aboutTitle": "UN MARCHIO. STRUMENTI CONCRETI.",
     "aboutDesc": "KADEX è un piccolo marchio indipendente. Creiamo strumenti che si spiegano in una frase e si vendono a un prezzo chiaro. Per ogni prodotto indichiamo onestamente se è già disponibile o ancora in sviluppo.",
-    "dataLabel": "DATI",
-    "dataSub": "LISTE B2B PRONTE",
+    "dataLabel": "MENU",
+    "dataSub": "PER RISTORANTI",
     "automationLabel": "MENU E AUTOMAZIONE",
     "automationSub": "PER PICCOLE IMPRESE",
     "connectTitle": "SEGUI KADEX",
     "ctaHeader": "KADEX / CONTATTI",
     "ctaTitle": "PARLIAMONE.",
-    "ctaDesc": "Domande su un database o su un menu per il tuo locale? Scrivici, di solito rispondiamo entro un giorno.",
-    "navProducts": "PRODOTTI",
+    "ctaDesc": "Domande su un menu per il tuo locale o su un altro dei nostri strumenti? Scrivici, di solito rispondiamo entro un giorno.",
     "navSolutions": "SOLUZIONI",
     "navAbout": "CHI SIAMO",
     "navContact": "CONTATTI",
     "selectLang": "SELEZIONA LINGUA",
-    "productsList": [
-      {
-        "title": "Database Logistica Polonia",
-        "description": "250 aziende di trasporto, spedizioni, magazzini e logistica in tutta la Polonia. Un elenco pronto per chiamate commerciali e ricerca di partner.",
-        "details": "Campi: azienda, telefono, sito, categoria, città, indirizzo · Foglio di calcolo entro 24 ore · Pagamento unico con Stripe",
-        "meta": "250 AZIENDE · TELEFONO · SITO · CITTÀ",
-        "category": "DISPONIBILE",
-        "image": "https://images.unsplash.com/photo-1586528116493-da8b8f7f4d2d?auto=format&fit=crop&w=1400&q=85",
-        "href": "mailto:hello@kadex.vip?subject=Poland%20Logistics%20Database%20-%20campione%20gratuito"
-      },
-      {
-        "title": "Database B2B su richiesta",
-        "description": "Ti serve un altro settore o un'altra zona? Scrivici cosa cerchi. Verifichiamo cosa si può raccogliere e ti confermiamo prezzo e tempi prima di iniziare.",
-        "meta": "IL TUO SETTORE · I TUOI CRITERI",
-        "category": "SU RICHIESTA",
-        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=85",
-        "href": "mailto:hello@kadex.vip?subject=Custom%20B2B%20Database%20-%20richiesta"
-      }
-    ],
     "solutionsList": [
       {
         "number": "01",
@@ -534,60 +451,34 @@ const translations: Record<string, any> = {
   "pl": {
     "heroSub": "KADEX / NARZĘDZIA DLA MAŁYCH FIRM",
     "heroTitle": [
-      "DANE.",
       "MENU.",
+      "MAPS.",
       "AUTOMATYZACJA."
     ],
-    "heroDesc": "Praktyczne narzędzia dla małych firm. Dostępne już teraz: baza 250 firm logistycznych w Polsce za 49 € oraz menu online z zamówieniami przez WhatsApp dla restauracji.",
+    "heroDesc": "Praktyczne narzędzia dla małych firm: menu online z zamówieniami przez WhatsApp dla restauracji, dobry profil w Google Maps, prosta strona i pomoc w social mediach.",
     "exploreBtn": "CO JEST DOSTĘPNE",
     "whatWeBuild": "01 / CO ROBIMY",
     "whatWeBuildTitle": "Mniej telefonów i ręcznej pracy, więcej czasu na biznes.",
-    "whatWeBuildDesc": "KADEX tworzy proste, gotowe narzędzia: listy firm do sprzedaży, menu online dla restauracji i automatyzację powtarzalnych zadań. Cenę znasz od początku, a z efektu korzystasz od razu.",
-    "productsSection": "02 / KADEX DATA",
-    "productsTitle": "BAZY B2B",
-    "productsDesc": "Listy prawdziwych firm dla zespołów sprzedaży, agencji i wszystkich, którzy wchodzą na nowy rynek. Zebrane z publicznych katalogów firm i oczyszczone z duplikatów.",
-    "buyLabel": "KUP BAZĘ — 49 €",
-    "sampleLabel": "DARMOWA PRÓBKA",
-    "viewDatabase": "ZAPYTAJ O CENĘ",
-    "solutionsSection": "03 / ROZWIĄZANIA",
+    "whatWeBuildDesc": "KADEX tworzy proste, gotowe narzędzia: menu online dla restauracji, profile w Google Maps, strony internetowe, social media i automatyzację powtarzalnych zadań. Wiesz, co dostajesz, i korzystasz z efektu od razu.",
+    "solutionsSection": "02 / ROZWIĄZANIA",
     "solutionsTitle": "NARZĘDZIA, KTÓRE PRZEJMUJĄ RUTYNĘ.",
     "soonLabel": "WKRÓTCE",
     "notifyLabel": "Powiadom mnie o starcie",
-    "aboutSection": "04 / O KADEX",
+    "aboutSection": "03 / O KADEX",
     "aboutTitle": "JEDNA MARKA. PRAKTYCZNE NARZĘDZIA.",
     "aboutDesc": "KADEX to mała, niezależna marka. Tworzymy narzędzia, które da się wyjaśnić jednym zdaniem i sprzedać po jasnej cenie. Przy każdym produkcie uczciwie piszemy, czy jest już dostępny, czy jeszcze w przygotowaniu.",
-    "dataLabel": "DANE",
-    "dataSub": "GOTOWE BAZY B2B",
+    "dataLabel": "MENU",
+    "dataSub": "DLA RESTAURACJI",
     "automationLabel": "MENU I AUTOMATYZACJA",
     "automationSub": "DLA MAŁYCH FIRM",
     "connectTitle": "KADEX W MEDIACH",
     "ctaHeader": "KADEX / KONTAKT",
     "ctaTitle": "POROZMAWIAJMY.",
-    "ctaDesc": "Pytania o bazę lub menu dla Twojego lokalu? Napisz do nas, zwykle odpowiadamy w ciągu dnia.",
-    "navProducts": "PRODUKTY",
+    "ctaDesc": "Pytania o menu dla Twojego lokalu lub inne nasze narzędzia? Napisz do nas, zwykle odpowiadamy w ciągu dnia.",
     "navSolutions": "ROZWIĄZANIA",
     "navAbout": "O NAS",
     "navContact": "KONTAKT",
     "selectLang": "WYBIERZ JĘZYK",
-    "productsList": [
-      {
-        "title": "Baza Logistyczna Polska",
-        "description": "250 firm z branży transportu, spedycji, magazynowania i logistyki w całej Polsce. Gotowa lista do zimnych telefonów i szukania partnerów.",
-        "details": "Pola: firma, telefon, strona, kategoria, miasto, adres · Arkusz w ciągu 24 h · Jednorazowa płatność przez Stripe",
-        "meta": "250 FIRM · TELEFON · STRONA · MIASTO",
-        "category": "DOSTĘPNE",
-        "image": "https://images.unsplash.com/photo-1586528116493-da8b8f7f4d2d?auto=format&fit=crop&w=1400&q=85",
-        "href": "mailto:hello@kadex.vip?subject=Poland%20Logistics%20Database%20-%20darmowa%20probka"
-      },
-      {
-        "title": "Bazy B2B na zamówienie",
-        "description": "Potrzebujesz innej branży lub regionu? Napisz, czego szukasz. Sprawdzimy, co da się zebrać, i potwierdzimy cenę oraz termin przed rozpoczęciem pracy.",
-        "meta": "TWOJA BRANŻA · TWOJE KRYTERIA",
-        "category": "NA ZAMÓWIENIE",
-        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=85",
-        "href": "mailto:hello@kadex.vip?subject=Custom%20B2B%20Database%20-%20zapytanie"
-      }
-    ],
     "solutionsList": [
       {
         "number": "01",
@@ -800,7 +691,6 @@ export default function Home() {
 
           <div className="flex items-center gap-3 sm:gap-6">
             <nav className="hidden items-center gap-10 md:flex">
-              <a href="#products" className="text-[13px] tracking-[0.12em] text-white/60 transition hover:text-white">{t.navProducts}</a>
               <a href="#solutions" className="text-[13px] tracking-[0.12em] text-white/60 transition hover:text-white">{t.navSolutions}</a>
               <a href="#about" className="text-[13px] tracking-[0.12em] text-white/60 transition hover:text-white">{t.navAbout}</a>
               <a href="#contact" className="border border-white/20 px-5 py-3 text-[13px] tracking-[0.14em] transition hover:border-white/50">{t.navContact}</a>
@@ -833,7 +723,6 @@ export default function Home() {
         {menuOpen && (
           <div className="border-t border-white/10 bg-[#111211] px-6 py-8 md:hidden">
             <div className="flex flex-col gap-6">
-              <a href="#products" onClick={() => setMenuOpen(false)}>{t.navProducts}</a>
               <a href="#solutions" onClick={() => setMenuOpen(false)}>{t.navSolutions}</a>
               <a href="#about" onClick={() => setMenuOpen(false)}>{t.navAbout}</a>
               <a href="#contact" onClick={() => setMenuOpen(false)}>{t.navContact}</a>
@@ -870,7 +759,7 @@ export default function Home() {
 
           <div className="mt-12 flex max-w-[650px] flex-col gap-8 md:flex-row md:items-end">
             <p className="text-[15px] leading-7 text-white/55">{t.heroDesc}</p>
-            <a href="#products" className="group flex shrink-0 items-center gap-5">
+            <a href="#solutions" className="group flex shrink-0 items-center gap-5">
               <span className="flex h-14 w-14 items-center justify-center border border-white/25 transition group-hover:bg-[#d7c6a5] group-hover:text-black">→</span>
               <span className="text-[13px] tracking-[0.18em]">{t.exploreBtn}</span>
             </a>
@@ -891,61 +780,6 @@ export default function Home() {
             <p className="mt-8 max-w-[720px] text-base leading-8 text-white/50">
               {t.whatWeBuildDesc}
             </p>
-          </div>
-        </div>
-      </section>
-
-      {/* ================= PRODUCTS ================= */}
-      <section id="products" className="bg-[#111211]">
-        <div className="mx-auto max-w-[1400px] px-6 py-24 lg:px-10 lg:py-32">
-          <div className="mb-16 flex flex-col justify-between gap-8 md:flex-row md:items-end">
-            <div>
-              <span className="text-[13px] tracking-[0.3em] text-[#d7c6a5]">{t.productsSection}</span>
-              <h2 className="mt-5 text-5xl font-medium tracking-[-0.05em] md:text-7xl">{t.productsTitle}</h2>
-            </div>
-            <p className="max-w-[400px] text-sm leading-7 text-white/45">{t.productsDesc}</p>
-          </div>
-
-          <div className="grid gap-8 lg:grid-cols-2">
-            {t.productsList.map((product: any, i: number) => (
-              <article key={product.title} className="group overflow-hidden border border-white/10 bg-[#181917]">
-                <div className="relative aspect-[16/10] overflow-hidden">
-                  <img
-                    src={product.image}
-                    alt={product.title}
-                    className="h-full w-full object-cover grayscale transition duration-700 group-hover:scale-105 group-hover:grayscale-0"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
-                  <div className="absolute left-6 top-6 border border-white/20 bg-black/40 px-3 py-2 backdrop-blur">
-                    <span className="text-[13px] tracking-[0.2em]">{product.category}</span>
-                  </div>
-                  <div className="absolute bottom-6 left-6 right-6">
-                    <span className="text-[13px] tracking-[0.2em] text-[#d7c6a5]">{product.meta}</span>
-                    <h3 className="mt-3 max-w-[600px] text-3xl font-medium tracking-[-0.04em] md:text-4xl">{product.title}</h3>
-                  </div>
-                </div>
-                <div className="p-6 md:p-8">
-                  <p className="max-w-[600px] text-sm leading-7 text-white/50">{product.description}</p>
-                  {product.details && (
-                    <p className="mt-4 max-w-[600px] text-sm leading-6 text-white/40">{product.details}</p>
-                  )}
-                  {i === 0 ? (
-                    <div className="mt-8 flex flex-wrap items-center gap-5">
-                      <a href={PAYMENT_LINKS.plFull} target="_blank" rel="noopener noreferrer" className="bg-[#d7c6a5] px-5 py-3 text-[13px] font-medium tracking-[0.14em] text-[#111211] transition hover:bg-white">
-                        {t.buyLabel}
-                      </a>
-                      <a href={product.href} className="inline-flex items-center gap-2 border-b border-white/20 pb-1 text-[13px] tracking-[0.18em] text-white/60 transition hover:border-[#d7c6a5] hover:text-[#d7c6a5]">
-                        {t.sampleLabel} <span>↗</span>
-                      </a>
-                    </div>
-                  ) : (
-                    <a href={product.href} className="mt-8 inline-flex items-center gap-4 border-b border-white/20 pb-2 text-[13px] tracking-[0.18em] transition hover:border-[#d7c6a5] hover:text-[#d7c6a5]">
-                      {t.viewDatabase} <span>↗</span>
-                    </a>
-                  )}
-                </div>
-              </article>
-            ))}
           </div>
         </div>
       </section>
@@ -1169,7 +1003,6 @@ export default function Home() {
           </div>
 
           <div className="flex flex-wrap gap-8 text-[13px] tracking-[0.15em] text-white/40">
-            <a href="#products" className="hover:text-white">{t.navProducts}</a>
             <a href="#solutions" className="hover:text-white">{t.navSolutions}</a>
             <a href="#about" className="hover:text-white">{t.navAbout}</a>
             <a href="mailto:hello@kadex.vip" className="hover:text-white">HELLO@KADEX.VIP</a>
