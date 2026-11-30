@@ -1,0 +1,119 @@
+// KADEX Menu: генератор онлайн-меню з тексту або фото. Ключ у Redis: menu:{slug} -> JSON Menu.
+import { randomBytes } from "crypto";
+import { kvEnabled, kvGetJson, kvSetJson } from "./kv";
+
+export type MenuItem = { name: string; desc?: string; price?: number };
+export type MenuCategory = { title: string; items: MenuItem[] };
+export type Menu = {
+  slug: string;
+  name: string;
+  address?: string;
+  hours?: string;
+  whatsapp?: string; // тільки цифри, з кодом країни, напр. 393331234567
+  categories: MenuCategory[];
+  createdAt: string;
+};
+
+const mem = (globalThis as unknown as { __menus?: Map<string, Menu> });
+const store = () => (mem.__menus ??= new Map());
+
+export async function getMenu(slug: string): Promise<Menu | null> {
+  if (!/^[a-z0-9-]{3,60}$/.test(slug)) return null;
+  return kvEnabled() ? kvGetJson<Menu>(`menu:${slug}`) : (store().get(slug) ?? null);
+}
+
+export async function saveMenu(m: Menu): Promise<void> {
+  if (kvEnabled()) await kvSetJson(`menu:${m.slug}`, m);
+  else store().set(m.slug, m);
+}
+
+export function makeSlug(name: string): string {
+  const base = name.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) || "menu";
+  return `${base}-${randomBytes(2).toString("hex")}`;
+}
+
+const PRICE_RE = /^(.*?)[\s.…·_:-]*(?:€\s*)?(\d{1,4}(?:[.,]\d{1,2})?)\s*(?:€|eur|euro)?\s*$/i;
+
+function toPrice(s: string): number {
+  return Math.round(parseFloat(s.replace(",", ".")) * 100) / 100;
+}
+
+/** Розбір меню з тексту: рядок з ціною в кінці — позиція; рядок без ціни — категорія або опис попередньої позиції. */
+export function parseMenuText(text: string): MenuCategory[] {
+  const lines = text.split(/\r?\n/).map((l) => l.replace(/\s+/g, " ").trim()).filter(Boolean);
+  const cats: MenuCategory[] = [];
+  const cur = () => cats[cats.length - 1] ?? (cats.push({ title: "Menu", items: [] }), cats[cats.length - 1]);
+  const hasPrice = (l: string) => PRICE_RE.test(l) && /[a-zà-ÿ]/i.test(l.replace(PRICE_RE, "$1"));
+  for (let i = 0; i < lines.length; i++) {
+    const l = lines[i];
+    const m = l.match(PRICE_RE);
+    if (m && hasPrice(l)) {
+      let name = m[1].replace(/[\s:–-]+$/, "").trim();
+      let desc: string | undefined;
+      const sep = name.match(/^(.{2,40}?)\s+[–-]\s+(.+)$/);
+      if (sep) {
+        name = sep[1];
+        desc = sep[2];
+      }
+      cur().items.push({ name, desc, price: toPrice(m[2]) });
+      continue;
+    }
+    const upper = l === l.toUpperCase() && /[A-ZÀ-Ý]/.test(l);
+    const nextHasPrice = i + 1 < lines.length && hasPrice(lines[i + 1]);
+    const last = cats[cats.length - 1]?.items.at(-1);
+    if (upper || l.endsWith(":") || (nextHasPrice && l.length <= 40) || !last) {
+      cats.push({ title: l.replace(/:$/, "").trim(), items: [] });
+    } else {
+      last.desc = last.desc ? `${last.desc} ${l}` : l;
+    }
+  }
+  return cats.filter((c) => c.items.length);
+}
+
+/** Розбір фото меню через Claude (потрібен ANTHROPIC_API_KEY у Vercel). */
+export async function parseMenuImage(base64: string, mediaType: string): Promise<MenuCategory[]> {
+  const key = process.env.ANTHROPIC_API_KEY;
+  if (!key) throw new Error("no_ai_key");
+  const res = await fetch("https://api.anthropic.com/v1/messages", {
+    method: "POST",
+    headers: { "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json" },
+    body: JSON.stringify({
+      model: process.env.MENU_AI_MODEL || "claude-sonnet-5-5",
+      max_tokens: 4000,
+      messages: [
+        {
+          role: "user",
+          content: [
+            { type: "image", source: { type: "base64", media_type: mediaType, data: base64 } },
+            {
+              type: "text",
+              text: 'Extract the restaurant menu from this photo. Keep the original language and spelling. Reply ONLY with JSON: {"categories":[{"title":string,"items":[{"name":string,"desc":string|null,"price":number|null}]}]}. Prices in euro as numbers. Do not invent items.',
+            },
+          ],
+        },
+      ],
+    }),
+  });
+  if (!res.ok) throw new Error(`ai_failed_${res.status}`);
+  const data = (await res.json()) as { content?: { type: string; text?: string }[] };
+  const txt = data.content?.find((c) => c.type === "text")?.text ?? "";
+  const json = JSON.parse(txt.slice(txt.indexOf("{"), txt.lastIndexOf("}") + 1)) as { categories: MenuCategory[] };
+  return sanitize(json.categories);
+}
+
+export function sanitize(cats: unknown): MenuCategory[] {
+  if (!Array.isArray(cats)) return [];
+  return cats
+    .slice(0, 40)
+    .map((c) => ({
+      title: String(c?.title ?? "").slice(0, 80),
+      items: (Array.isArray(c?.items) ? c.items : []).slice(0, 150).map((i: Record<string, unknown>) => ({
+        name: String(i?.name ?? "").slice(0, 100),
+        desc: i?.desc ? String(i.desc).slice(0, 300) : undefined,
+        price: typeof i?.price === "number" && isFinite(i.price) ? i.price : undefined,
+      })).filter((i: MenuItem) => i.name),
+    }))
+    .filter((c) => c.title && c.items.length);
+}
+
+export const adminOk = (key: unknown) => Boolean(process.env.MENU_ADMIN_KEY) && key === process.env.MENU_ADMIN_KEY;
