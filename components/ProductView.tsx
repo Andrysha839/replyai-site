@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useSite } from "./SiteShell";
 import { ProductCard } from "./ProductCta";
+import ProductIcon from "./ProductIcon";
 
 export default function ProductView({ slug }: { slug: string }) {
   const { t, fallback } = useSite();
@@ -12,7 +13,8 @@ export default function ProductView({ slug }: { slug: string }) {
   return (
     <main className={`mx-auto max-w-[1100px] px-6 pb-24 lg:px-10 ${fallback ? "pt-56" : "pt-44"}`}>
       <Link href="/#products" className="text-[13px] tracking-[0.18em] text-white/50 transition hover:text-[#d7c6a5]">{t.back}</Link>
-      <div className="mt-10 flex flex-wrap items-center gap-3">
+      <div className="mt-10"><ProductIcon slug={p.slug} size={88} /></div>
+      <div className="mt-8 flex flex-wrap items-center gap-3">
         <span className="text-[13px] tracking-[0.2em] text-[#d7c6a5]">{p.label}</span>
         {p.soon && <span className="border border-white/25 px-2 py-1 text-[12px] tracking-[0.2em] text-white/70">{t.soonLabel}</span>}
       </div>
