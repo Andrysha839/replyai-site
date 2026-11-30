@@ -81,6 +81,7 @@ export default function NewMenu() {
       {res && (
         <div className="space-y-2">
           <a className="text-blue-600 underline" href={res.url} target="_blank">{res.url}</a>
+          <div><a className="text-blue-600 underline" href={`${res.url}/qr`} target="_blank">Сторінка QR для друку</a></div>
           <div className="w-64" dangerouslySetInnerHTML={{ __html: res.qrSvg }} />
         </div>
       )}
