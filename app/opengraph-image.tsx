@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "KADEX — Digital Menus & Tools for Small Businesses";
+export const alt = "KADEX — Digital tools for small and local businesses";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -13,7 +13,7 @@ export default function Image() {
           <div style={{ marginLeft: 32, fontSize: 72, fontWeight: 700, letterSpacing: 10 }}>KADEX</div>
         </div>
         <div style={{ marginTop: 56, fontSize: 56, color: "#d7c6a5", display: "flex" }}>Menus. Maps. Automation.</div>
-        <div style={{ marginTop: 24, fontSize: 30, color: "#aaa", display: "flex" }}>Practical tools for small businesses</div>
+        <div style={{ marginTop: 24, fontSize: 30, color: "#aaa", display: "flex" }}>Digital tools for small and local businesses</div>
       </div>
     ),
     size,

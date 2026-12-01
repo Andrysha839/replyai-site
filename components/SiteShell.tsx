@@ -215,7 +215,7 @@ export default function SiteShell({ children, urlLang }: { children: React.React
               </div>
               <div>
                 <div className="text-[18px] font-semibold tracking-[0.16em]">KADEX</div>
-                <div className="text-[10px] tracking-[0.28em] text-white/40">BUSINESS TECHNOLOGY</div>
+                <div className="text-[10px] tracking-[0.14em] text-white/40">{t.brandSub}</div>
               </div>
             </Link>
 
@@ -260,7 +260,7 @@ export default function SiteShell({ children, urlLang }: { children: React.React
             <div className="flex flex-col gap-6">
               <div>
                 <div className="text-xl font-semibold tracking-[0.16em]">KADEX</div>
-                <div className="mt-2 text-[13px] tracking-[0.25em] text-white/30">BUSINESS TECHNOLOGY</div>
+                <div className="mt-2 text-[13px] tracking-[0.2em] text-white/40">{t.brandSub}</div>
               </div>
               <div className="flex items-center gap-3">
                 {[

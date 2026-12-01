@@ -15,13 +15,13 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.kadex.vip"),
-  title: "KADEX — Digital Menus & Tools for Small Businesses",
+  title: "KADEX — Digital tools for small and local businesses",
   description:
-    "KADEX: digital menus with QR code and WhatsApp ordering for restaurants, Google Maps profiles, websites and social media for small businesses.",
+    "KADEX: digital tools for small and local businesses: menus with WhatsApp ordering, Google Maps profiles, websites, social media, staff schedules and stock control.",
   openGraph: {
-    title: "KADEX — Digital Menus & Tools for Small Businesses",
+    title: "KADEX — Digital tools for small and local businesses",
     description:
-      "Digital menus with WhatsApp ordering, Google Maps profiles and websites for small businesses.",
+      "Menus with WhatsApp ordering, Google Maps profiles, websites, social media and more for small and local businesses.",
     url: "https://www.kadex.vip",
     siteName: "KADEX",
     type: "website",

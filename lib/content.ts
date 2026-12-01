@@ -96,7 +96,8 @@ export const translations: Record<string, any> = {
      "Salons and beauty studios",
      "Shops and boutiques",
      "Restaurants and cafés",
-     "Any business with many questions on Instagram"
+     "Any business with many questions on Instagram",
+     "Auto repair shops and car washes"
     ]
    },
    {
@@ -120,7 +121,8 @@ export const translations: Record<string, any> = {
      "Restaurants, cafés and bars",
      "Salons, barbers and clinics",
      "Local shops and workshops",
-     "Any business customers search for nearby"
+     "Any business customers search for nearby",
+     "Auto repair shops and car washes"
     ]
    },
    {
@@ -144,7 +146,8 @@ export const translations: Record<string, any> = {
      "Restaurants and cafés",
      "Beauty and wellness",
      "Local shops",
-     "Businesses with no time to post regularly"
+     "Businesses with no time to post regularly",
+     "Gyms, dental clinics and service businesses"
     ]
    },
    {
@@ -168,7 +171,8 @@ export const translations: Record<string, any> = {
      "Small restaurants and hotels",
      "Craftsmen and service providers",
      "Studios and freelancers",
-     "Businesses that only have social media so far"
+     "Businesses that only have social media so far",
+     "Auto repair shops and local service companies"
     ]
    },
    {
@@ -189,7 +193,8 @@ export const translations: Record<string, any> = {
      "Restaurants and bars",
      "Shops and small retail",
      "Hotels and B&Bs",
-     "Any team with changing shifts"
+     "Any team with changing shifts",
+     "Auto repair shops, gyms and clinics"
     ]
    },
    {
@@ -208,7 +213,8 @@ export const translations: Record<string, any> = {
      "Bars and cocktail bars",
      "Restaurants and pizzerias",
      "Hotels with a bar",
-     "Beach clubs and event venues"
+     "Beach clubs and event venues",
+     "Auto repair shops (parts, oils, consumables)"
     ],
     "slug": "stock",
     "number": "08"
@@ -234,7 +240,8 @@ export const translations: Record<string, any> = {
      "New businesses starting from scratch",
      "Owners with no time for digital tasks",
      "Restaurants that want menu, Maps and site together",
-     "Anyone who prefers one contact person"
+     "Anyone who prefers one contact person",
+     "Auto repair shops, clinics and local service companies"
     ]
    }
   ],
@@ -290,7 +297,8 @@ export const translations: Record<string, any> = {
   "formSend": "SEND REQUEST",
   "formSent": "Thank you! We will reply within a day.",
   "formError": "Something went wrong. Please write to hello@kadex.vip",
-  "formOther": "General question"
+  "formOther": "General question",
+  "brandSub": "DIGITAL TOOLS"
  },
  "uk": {
   "heroSub": "KADEX / ІНСТРУМЕНТИ ДЛЯ МАЛОГО БІЗНЕСУ",
@@ -388,7 +396,8 @@ export const translations: Record<string, any> = {
      "Салони краси й б'юті-студії",
      "Магазини й бутики",
      "Ресторани й кафе",
-     "Будь-який бізнес, якому багато пишуть в Instagram"
+     "Будь-який бізнес, якому багато пишуть в Instagram",
+     "СТО та автомийки"
     ]
    },
    {
@@ -412,7 +421,8 @@ export const translations: Record<string, any> = {
      "Ресторани, кафе й бари",
      "Салони, барбершопи й клініки",
      "Місцеві магазини й майстерні",
-     "Будь-який бізнес, якого клієнти шукають поруч"
+     "Будь-який бізнес, якого клієнти шукають поруч",
+     "СТО та автомийки"
     ]
    },
    {
@@ -436,7 +446,8 @@ export const translations: Record<string, any> = {
      "Ресторани й кафе",
      "Б'юті та велнес",
      "Місцеві магазини",
-     "Бізнес, у якого немає часу постити регулярно"
+     "Бізнес, у якого немає часу постити регулярно",
+     "Спортзали, стоматології та сервісні компанії"
     ]
    },
    {
@@ -460,7 +471,8 @@ export const translations: Record<string, any> = {
      "Малі ресторани й готелі",
      "Майстри та надавачі послуг",
      "Студії й фрилансери",
-     "Бізнес, який поки має лише соцмережі"
+     "Бізнес, який поки має лише соцмережі",
+     "СТО та місцеві сервісні компанії"
     ]
    },
    {
@@ -481,7 +493,8 @@ export const translations: Record<string, any> = {
      "Ресторани й бари",
      "Магазини й невелика роздрібна торгівля",
      "Готелі та B&B",
-     "Будь-яка команда зі змінним графіком"
+     "Будь-яка команда зі змінним графіком",
+     "СТО, спортзали та клініки"
     ]
    },
    {
@@ -500,7 +513,8 @@ export const translations: Record<string, any> = {
      "Бари й коктейль-бари",
      "Ресторани та піцерії",
      "Готелі з баром",
-     "Пляжні клуби й майданчики для заходів"
+     "Пляжні клуби й майданчики для заходів",
+     "СТО (запчастини, оливи, витратні матеріали)"
     ],
     "slug": "stock",
     "number": "08"
@@ -526,7 +540,8 @@ export const translations: Record<string, any> = {
      "Нові бізнеси, що починають з нуля",
      "Власники, яким нема коли займатися цифровими справами",
      "Ресторани, що хочуть меню, Maps і сайт разом",
-     "Усі, хто воліє мати одну контактну особу"
+     "Усі, хто воліє мати одну контактну особу",
+     "СТО, клініки та місцеві сервісні компанії"
     ]
    }
   ],
@@ -582,7 +597,8 @@ export const translations: Record<string, any> = {
   "formSend": "НАДІСЛАТИ ЗАЯВКУ",
   "formSent": "Дякуємо! Відповімо протягом дня.",
   "formError": "Щось пішло не так. Напишіть на hello@kadex.vip",
-  "formOther": "Загальне питання"
+  "formOther": "Загальне питання",
+  "brandSub": "ЦИФРОВІ ІНСТРУМЕНТИ"
  },
  "it": {
   "heroSub": "KADEX / STRUMENTI PER PICCOLE IMPRESE",
@@ -680,7 +696,8 @@ export const translations: Record<string, any> = {
      "Saloni e centri estetici",
      "Negozi e boutique",
      "Ristoranti e bar",
-     "Ogni attività che riceve molte domande su Instagram"
+     "Ogni attività che riceve molte domande su Instagram",
+     "Officine e autolavaggi"
     ]
    },
    {
@@ -704,7 +721,8 @@ export const translations: Record<string, any> = {
      "Ristoranti, bar e caffè",
      "Saloni, barbieri e studi medici",
      "Negozi e botteghe di quartiere",
-     "Ogni attività che i clienti cercano nei dintorni"
+     "Ogni attività che i clienti cercano nei dintorni",
+     "Officine e autolavaggi"
     ]
    },
    {
@@ -728,7 +746,8 @@ export const translations: Record<string, any> = {
      "Ristoranti e bar",
      "Bellezza e benessere",
      "Negozi di quartiere",
-     "Attività senza tempo per pubblicare con regolarità"
+     "Attività senza tempo per pubblicare con regolarità",
+     "Palestre, studi dentistici e attività di servizi"
     ]
    },
    {
@@ -752,7 +771,8 @@ export const translations: Record<string, any> = {
      "Piccoli ristoranti e hotel",
      "Artigiani e fornitori di servizi",
      "Studi e liberi professionisti",
-     "Attività che per ora hanno solo i social"
+     "Attività che per ora hanno solo i social",
+     "Officine e aziende di servizi locali"
     ]
    },
    {
@@ -773,7 +793,8 @@ export const translations: Record<string, any> = {
      "Ristoranti e bar",
      "Negozi e piccolo commercio",
      "Hotel e B&B",
-     "Ogni team con turni variabili"
+     "Ogni team con turni variabili",
+     "Officine, palestre e cliniche"
     ]
    },
    {
@@ -792,7 +813,8 @@ export const translations: Record<string, any> = {
      "Bar e cocktail bar",
      "Ristoranti e pizzerie",
      "Hotel con bar",
-     "Lidi e location per eventi"
+     "Lidi e location per eventi",
+     "Officine (ricambi, oli, materiali di consumo)"
     ],
     "slug": "stock",
     "number": "08"
@@ -818,7 +840,8 @@ export const translations: Record<string, any> = {
      "Nuove attività che partono da zero",
      "Titolari senza tempo per il digitale",
      "Ristoranti che vogliono menu, Maps e sito insieme",
-     "Chi preferisce un unico referente"
+     "Chi preferisce un unico referente",
+     "Officine, cliniche e aziende di servizi locali"
     ]
    }
   ],
@@ -874,7 +897,8 @@ export const translations: Record<string, any> = {
   "formSend": "INVIA RICHIESTA",
   "formSent": "Grazie! Ti risponderemo entro un giorno.",
   "formError": "Qualcosa è andato storto. Scrivi a hello@kadex.vip",
-  "formOther": "Domanda generale"
+  "formOther": "Domanda generale",
+  "brandSub": "STRUMENTI DIGITALI"
  },
  "pl": {
   "heroSub": "KADEX / NARZĘDZIA DLA MAŁYCH FIRM",
@@ -972,7 +996,8 @@ export const translations: Record<string, any> = {
      "Salony i studia kosmetyczne",
      "Sklepy i butiki",
      "Restauracje i kawiarnie",
-     "Każda firma, której pisze wielu klientów na Instagramie"
+     "Każda firma, której pisze wielu klientów na Instagramie",
+     "Warsztaty samochodowe i myjnie"
     ]
    },
    {
@@ -996,7 +1021,8 @@ export const translations: Record<string, any> = {
      "Restauracje, kawiarnie i bary",
      "Salony, barberzy i gabinety",
      "Lokalne sklepy i warsztaty",
-     "Każda firma, której klienci szukają w okolicy"
+     "Każda firma, której klienci szukają w okolicy",
+     "Warsztaty samochodowe i myjnie"
     ]
    },
    {
@@ -1020,7 +1046,8 @@ export const translations: Record<string, any> = {
      "Restauracje i kawiarnie",
      "Uroda i wellness",
      "Lokalne sklepy",
-     "Firmy bez czasu na regularne publikowanie"
+     "Firmy bez czasu na regularne publikowanie",
+     "Siłownie, gabinety dentystyczne i firmy usługowe"
     ]
    },
    {
@@ -1044,7 +1071,8 @@ export const translations: Record<string, any> = {
      "Małe restauracje i hotele",
      "Rzemieślnicy i usługodawcy",
      "Studia i freelancerzy",
-     "Firmy, które na razie mają tylko social media"
+     "Firmy, które na razie mają tylko social media",
+     "Warsztaty samochodowe i lokalne firmy usługowe"
     ]
    },
    {
@@ -1065,7 +1093,8 @@ export const translations: Record<string, any> = {
      "Restauracje i bary",
      "Sklepy i drobny handel",
      "Hotele i pensjonaty",
-     "Każdy zespół ze zmiennym grafikiem"
+     "Każdy zespół ze zmiennym grafikiem",
+     "Warsztaty, siłownie i kliniki"
     ]
    },
    {
@@ -1084,7 +1113,8 @@ export const translations: Record<string, any> = {
      "Bary i koktajlbary",
      "Restauracje i pizzerie",
      "Hotele z barem",
-     "Beach cluby i lokale na imprezy"
+     "Beach cluby i lokale na imprezy",
+     "Warsztaty (części, oleje, materiały eksploatacyjne)"
     ],
     "slug": "stock",
     "number": "08"
@@ -1110,7 +1140,8 @@ export const translations: Record<string, any> = {
      "Nowe firmy zaczynające od zera",
      "Właściciele bez czasu na sprawy cyfrowe",
      "Restauracje, które chcą menu, Maps i stronę razem",
-     "Każdy, kto woli jednego opiekuna"
+     "Każdy, kto woli jednego opiekuna",
+     "Warsztaty, kliniki i lokalne firmy usługowe"
     ]
    }
   ],
@@ -1166,7 +1197,8 @@ export const translations: Record<string, any> = {
   "formSend": "WYŚLIJ ZAPYTANIE",
   "formSent": "Dziękujemy! Odpowiemy w ciągu dnia.",
   "formError": "Coś poszło nie tak. Napisz na hello@kadex.vip",
-  "formOther": "Pytanie ogólne"
+  "formOther": "Pytanie ogólne",
+  "brandSub": "NARZĘDZIA CYFROWE"
  },
  "de": {
   "heroSub": "KADEX / TOOLS FÜR KLEINE UNTERNEHMEN",
@@ -1262,7 +1294,8 @@ export const translations: Record<string, any> = {
      "Salons und Beauty-Studios",
      "Geschäfte und Boutiquen",
      "Restaurants und Cafés",
-     "Jedes Unternehmen mit vielen Fragen auf Instagram"
+     "Jedes Unternehmen mit vielen Fragen auf Instagram",
+     "Autowerkstätten und Autowaschanlagen"
     ],
     "slug": "reply",
     "soon": true
@@ -1283,7 +1316,8 @@ export const translations: Record<string, any> = {
      "Restaurants, Cafés und Bars",
      "Salons, Barbiere und Praxen",
      "Lokale Geschäfte und Werkstätten",
-     "Jedes Unternehmen, das Kunden in der Nähe suchen"
+     "Jedes Unternehmen, das Kunden in der Nähe suchen",
+     "Autowerkstätten und Autowaschanlagen"
     ],
     "slug": "maps",
     "cta": {
@@ -1307,7 +1341,8 @@ export const translations: Record<string, any> = {
      "Restaurants und Cafés",
      "Beauty und Wellness",
      "Lokale Geschäfte",
-     "Unternehmen ohne Zeit für regelmäßige Posts"
+     "Unternehmen ohne Zeit für regelmäßige Posts",
+     "Fitnessstudios, Zahnarztpraxen und Dienstleister"
     ],
     "slug": "social",
     "cta": {
@@ -1331,7 +1366,8 @@ export const translations: Record<string, any> = {
      "Kleine Restaurants und Hotels",
      "Handwerker und Dienstleister",
      "Studios und Freiberufler",
-     "Unternehmen, die bisher nur Social Media haben"
+     "Unternehmen, die bisher nur Social Media haben",
+     "Autowerkstätten und lokale Dienstleister"
     ],
     "slug": "site",
     "cta": {
@@ -1355,7 +1391,8 @@ export const translations: Record<string, any> = {
      "Restaurants und Bars",
      "Geschäfte und kleiner Einzelhandel",
      "Hotels und Pensionen",
-     "Jedes Team mit wechselnden Schichten"
+     "Jedes Team mit wechselnden Schichten",
+     "Autowerkstätten, Fitnessstudios und Praxen"
     ],
     "slug": "shifts",
     "soon": true
@@ -1376,7 +1413,8 @@ export const translations: Record<string, any> = {
      "Bars und Cocktailbars",
      "Restaurants und Pizzerien",
      "Hotels mit Bar",
-     "Beach Clubs und Eventlocations"
+     "Beach Clubs und Eventlocations",
+     "Autowerkstätten (Teile, Öle, Verbrauchsmaterial)"
     ],
     "slug": "stock",
     "number": "08"
@@ -1397,7 +1435,8 @@ export const translations: Record<string, any> = {
      "Neue Unternehmen, die bei null starten",
      "Inhaber ohne Zeit für Digitales",
      "Restaurants, die Karte, Maps und Website zusammen wollen",
-     "Alle, die einen einzigen Ansprechpartner bevorzugen"
+     "Alle, die einen einzigen Ansprechpartner bevorzugen",
+     "Autowerkstätten, Praxen und lokale Dienstleister"
     ],
     "slug": "pro",
     "cta": {
@@ -1458,7 +1497,8 @@ export const translations: Record<string, any> = {
   "formSend": "ANFRAGE SENDEN",
   "formSent": "Danke! Wir antworten innerhalb eines Tages.",
   "formError": "Etwas ist schiefgelaufen. Bitte schreiben Sie an hello@kadex.vip",
-  "formOther": "Allgemeine Frage"
+  "formOther": "Allgemeine Frage",
+  "brandSub": "DIGITALE TOOLS"
  },
  "fr": {
   "heroSub": "KADEX / OUTILS POUR PETITES ENTREPRISES",
@@ -1554,7 +1594,8 @@ export const translations: Record<string, any> = {
      "Salons et instituts de beauté",
      "Boutiques et magasins",
      "Restaurants et cafés",
-     "Toute entreprise qui reçoit beaucoup de questions sur Instagram"
+     "Toute entreprise qui reçoit beaucoup de questions sur Instagram",
+     "Garages et stations de lavage"
     ],
     "slug": "reply",
     "soon": true
@@ -1575,7 +1616,8 @@ export const translations: Record<string, any> = {
      "Restaurants, cafés et bars",
      "Salons, barbiers et cabinets",
      "Commerces locaux et ateliers",
-     "Toute entreprise que les clients cherchent à proximité"
+     "Toute entreprise que les clients cherchent à proximité",
+     "Garages et stations de lavage"
     ],
     "slug": "maps",
     "cta": {
@@ -1599,7 +1641,8 @@ export const translations: Record<string, any> = {
      "Restaurants et cafés",
      "Beauté et bien-être",
      "Commerces locaux",
-     "Entreprises sans temps pour publier régulièrement"
+     "Entreprises sans temps pour publier régulièrement",
+     "Salles de sport, cabinets dentaires et entreprises de services"
     ],
     "slug": "social",
     "cta": {
@@ -1623,7 +1666,8 @@ export const translations: Record<string, any> = {
      "Petits restaurants et hôtels",
      "Artisans et prestataires de services",
      "Studios et indépendants",
-     "Entreprises qui n'ont encore que les réseaux sociaux"
+     "Entreprises qui n'ont encore que les réseaux sociaux",
+     "Garages et entreprises de services locales"
     ],
     "slug": "site",
     "cta": {
@@ -1647,7 +1691,8 @@ export const translations: Record<string, any> = {
      "Restaurants et bars",
      "Magasins et petit commerce",
      "Hôtels et chambres d'hôtes",
-     "Toute équipe aux horaires variables"
+     "Toute équipe aux horaires variables",
+     "Garages, salles de sport et cabinets"
     ],
     "slug": "shifts",
     "soon": true
@@ -1668,7 +1713,8 @@ export const translations: Record<string, any> = {
      "Bars et bars à cocktails",
      "Restaurants et pizzerias",
      "Hôtels avec bar",
-     "Beach clubs et lieux d'événements"
+     "Beach clubs et lieux d'événements",
+     "Garages (pièces, huiles, consommables)"
     ],
     "slug": "stock",
     "number": "08"
@@ -1689,7 +1735,8 @@ export const translations: Record<string, any> = {
      "Nouvelles entreprises qui partent de zéro",
      "Dirigeants sans temps pour le numérique",
      "Restaurants qui veulent menu, Maps et site ensemble",
-     "Tous ceux qui préfèrent un seul interlocuteur"
+     "Tous ceux qui préfèrent un seul interlocuteur",
+     "Garages, cabinets et entreprises de services locales"
     ],
     "slug": "pro",
     "cta": {
@@ -1750,7 +1797,8 @@ export const translations: Record<string, any> = {
   "formSend": "ENVOYER LA DEMANDE",
   "formSent": "Merci ! Nous répondons sous un jour.",
   "formError": "Une erreur est survenue. Écrivez à hello@kadex.vip",
-  "formOther": "Question générale"
+  "formOther": "Question générale",
+  "brandSub": "OUTILS NUMÉRIQUES"
  },
  "es": {
   "heroSub": "KADEX / HERRAMIENTAS PARA PEQUEÑOS NEGOCIOS",
@@ -1846,7 +1894,8 @@ export const translations: Record<string, any> = {
      "Salones y centros de belleza",
      "Tiendas y boutiques",
      "Restaurantes y cafeterías",
-     "Cualquier negocio con muchas preguntas en Instagram"
+     "Cualquier negocio con muchas preguntas en Instagram",
+     "Talleres mecánicos y lavaderos de coches"
     ],
     "slug": "reply",
     "soon": true
@@ -1867,7 +1916,8 @@ export const translations: Record<string, any> = {
      "Restaurantes, cafeterías y bares",
      "Salones, barberías y clínicas",
      "Tiendas y talleres locales",
-     "Cualquier negocio que los clientes buscan cerca"
+     "Cualquier negocio que los clientes buscan cerca",
+     "Talleres mecánicos y lavaderos de coches"
     ],
     "slug": "maps",
     "cta": {
@@ -1891,7 +1941,8 @@ export const translations: Record<string, any> = {
      "Restaurantes y cafeterías",
      "Belleza y bienestar",
      "Tiendas locales",
-     "Negocios sin tiempo para publicar con regularidad"
+     "Negocios sin tiempo para publicar con regularidad",
+     "Gimnasios, clínicas dentales y negocios de servicios"
     ],
     "slug": "social",
     "cta": {
@@ -1915,7 +1966,8 @@ export const translations: Record<string, any> = {
      "Pequeños restaurantes y hoteles",
      "Artesanos y proveedores de servicios",
      "Estudios y autónomos",
-     "Negocios que de momento solo tienen redes sociales"
+     "Negocios que de momento solo tienen redes sociales",
+     "Talleres mecánicos y empresas de servicios locales"
     ],
     "slug": "site",
     "cta": {
@@ -1939,7 +1991,8 @@ export const translations: Record<string, any> = {
      "Restaurantes y bares",
      "Tiendas y pequeño comercio",
      "Hoteles y B&B",
-     "Cualquier equipo con turnos cambiantes"
+     "Cualquier equipo con turnos cambiantes",
+     "Talleres, gimnasios y clínicas"
     ],
     "slug": "shifts",
     "soon": true
@@ -1960,7 +2013,8 @@ export const translations: Record<string, any> = {
      "Bares y coctelerías",
      "Restaurantes y pizzerías",
      "Hoteles con bar",
-     "Beach clubs y locales de eventos"
+     "Beach clubs y locales de eventos",
+     "Talleres (repuestos, aceites, consumibles)"
     ],
     "slug": "stock",
     "number": "08"
@@ -1981,7 +2035,8 @@ export const translations: Record<string, any> = {
      "Negocios nuevos que empiezan de cero",
      "Dueños sin tiempo para lo digital",
      "Restaurantes que quieren menú, Maps y web juntos",
-     "Quien prefiere un único interlocutor"
+     "Quien prefiere un único interlocutor",
+     "Talleres, clínicas y empresas de servicios locales"
     ],
     "slug": "pro",
     "cta": {
@@ -2042,7 +2097,8 @@ export const translations: Record<string, any> = {
   "formSend": "ENVIAR SOLICITUD",
   "formSent": "¡Gracias! Responderemos en un día.",
   "formError": "Algo salió mal. Escribe a hello@kadex.vip",
-  "formOther": "Pregunta general"
+  "formOther": "Pregunta general",
+  "brandSub": "HERRAMIENTAS DIGITALES"
  },
  "pt": {
   "heroSub": "KADEX / FERRAMENTAS PARA PEQUENOS NEGÓCIOS",
@@ -2138,7 +2194,8 @@ export const translations: Record<string, any> = {
      "Salões e centros de estética",
      "Lojas e boutiques",
      "Restaurantes e cafés",
-     "Qualquer negócio com muitas perguntas no Instagram"
+     "Qualquer negócio com muitas perguntas no Instagram",
+     "Oficinas auto e lavagens de carros"
     ],
     "slug": "reply",
     "soon": true
@@ -2159,7 +2216,8 @@ export const translations: Record<string, any> = {
      "Restaurantes, cafés e bares",
      "Salões, barbeiros e clínicas",
      "Lojas e oficinas locais",
-     "Qualquer negócio que os clientes procuram por perto"
+     "Qualquer negócio que os clientes procuram por perto",
+     "Oficinas auto e lavagens de carros"
     ],
     "slug": "maps",
     "cta": {
@@ -2183,7 +2241,8 @@ export const translations: Record<string, any> = {
      "Restaurantes e cafés",
      "Beleza e bem-estar",
      "Lojas locais",
-     "Negócios sem tempo para publicar com regularidade"
+     "Negócios sem tempo para publicar com regularidade",
+     "Ginásios, clínicas dentárias e negócios de serviços"
     ],
     "slug": "social",
     "cta": {
@@ -2207,7 +2266,8 @@ export const translations: Record<string, any> = {
      "Pequenos restaurantes e hotéis",
      "Artesãos e prestadores de serviços",
      "Estúdios e freelancers",
-     "Negócios que por agora só têm redes sociais"
+     "Negócios que por agora só têm redes sociais",
+     "Oficinas auto e empresas de serviços locais"
     ],
     "slug": "site",
     "cta": {
@@ -2231,7 +2291,8 @@ export const translations: Record<string, any> = {
      "Restaurantes e bares",
      "Lojas e pequeno comércio",
      "Hotéis e alojamentos",
-     "Qualquer equipa com turnos variáveis"
+     "Qualquer equipa com turnos variáveis",
+     "Oficinas, ginásios e clínicas"
     ],
     "slug": "shifts",
     "soon": true
@@ -2252,7 +2313,8 @@ export const translations: Record<string, any> = {
      "Bares e cocktail bars",
      "Restaurantes e pizzarias",
      "Hotéis com bar",
-     "Beach clubs e espaços de eventos"
+     "Beach clubs e espaços de eventos",
+     "Oficinas (peças, óleos, consumíveis)"
     ],
     "slug": "stock",
     "number": "08"
@@ -2273,7 +2335,8 @@ export const translations: Record<string, any> = {
      "Negócios novos que começam do zero",
      "Donos sem tempo para o digital",
      "Restaurantes que querem menu, Maps e site juntos",
-     "Quem prefere um único interlocutor"
+     "Quem prefere um único interlocutor",
+     "Oficinas, clínicas e empresas de serviços locais"
     ],
     "slug": "pro",
     "cta": {
@@ -2334,7 +2397,8 @@ export const translations: Record<string, any> = {
   "formSend": "ENVIAR PEDIDO",
   "formSent": "Obrigado! Responderemos em um dia.",
   "formError": "Algo correu mal. Escreva para hello@kadex.vip",
-  "formOther": "Pergunta geral"
+  "formOther": "Pergunta geral",
+  "brandSub": "FERRAMENTAS DIGITAIS"
  },
  "nl": {
   "heroSub": "KADEX / TOOLS VOOR KLEINE BEDRIJVEN",
@@ -2430,7 +2494,8 @@ export const translations: Record<string, any> = {
      "Salons en schoonheidsstudio's",
      "Winkels en boetieks",
      "Restaurants en cafés",
-     "Elk bedrijf met veel vragen op Instagram"
+     "Elk bedrijf met veel vragen op Instagram",
+     "Autogarages en autowasstraten"
     ],
     "slug": "reply",
     "soon": true
@@ -2451,7 +2516,8 @@ export const translations: Record<string, any> = {
      "Restaurants, cafés en bars",
      "Salons, barbiers en praktijken",
      "Lokale winkels en werkplaatsen",
-     "Elk bedrijf dat klanten in de buurt zoeken"
+     "Elk bedrijf dat klanten in de buurt zoeken",
+     "Autogarages en autowasstraten"
     ],
     "slug": "maps",
     "cta": {
@@ -2475,7 +2541,8 @@ export const translations: Record<string, any> = {
      "Restaurants en cafés",
      "Beauty en wellness",
      "Lokale winkels",
-     "Bedrijven zonder tijd om regelmatig te posten"
+     "Bedrijven zonder tijd om regelmatig te posten",
+     "Sportscholen, tandartspraktijken en dienstverleners"
     ],
     "slug": "social",
     "cta": {
@@ -2499,7 +2566,8 @@ export const translations: Record<string, any> = {
      "Kleine restaurants en hotels",
      "Ambachtslieden en dienstverleners",
      "Studio's en zzp'ers",
-     "Bedrijven die voorlopig alleen social media hebben"
+     "Bedrijven die voorlopig alleen social media hebben",
+     "Autogarages en lokale dienstverleners"
     ],
     "slug": "site",
     "cta": {
@@ -2523,7 +2591,8 @@ export const translations: Record<string, any> = {
      "Restaurants en bars",
      "Winkels en kleine detailhandel",
      "Hotels en B&B's",
-     "Elk team met wisselende diensten"
+     "Elk team met wisselende diensten",
+     "Autogarages, sportscholen en praktijken"
     ],
     "slug": "shifts",
     "soon": true
@@ -2544,7 +2613,8 @@ export const translations: Record<string, any> = {
      "Bars en cocktailbars",
      "Restaurants en pizzeria's",
      "Hotels met een bar",
-     "Beachclubs en evenementenlocaties"
+     "Beachclubs en evenementenlocaties",
+     "Autogarages (onderdelen, olie, verbruiksmaterialen)"
     ],
     "slug": "stock",
     "number": "08"
@@ -2565,7 +2635,8 @@ export const translations: Record<string, any> = {
      "Nieuwe bedrijven die bij nul beginnen",
      "Eigenaren zonder tijd voor digitale zaken",
      "Restaurants die menu, Maps en site samen willen",
-     "Iedereen die één aanspreekpunt prefereert"
+     "Iedereen die één aanspreekpunt prefereert",
+     "Autogarages, praktijken en lokale dienstverleners"
     ],
     "slug": "pro",
     "cta": {
@@ -2626,7 +2697,8 @@ export const translations: Record<string, any> = {
   "formSend": "AANVRAAG VERSTUREN",
   "formSent": "Bedankt! We antwoorden binnen een dag.",
   "formError": "Er ging iets mis. Mail naar hello@kadex.vip",
-  "formOther": "Algemene vraag"
+  "formOther": "Algemene vraag",
+  "brandSub": "DIGITALE TOOLS"
  },
  "zh": {
   "heroSub": "KADEX / 小型企业实用工具",
@@ -2722,7 +2794,8 @@ export const translations: Record<string, any> = {
      "美容院和美容工作室",
      "商店和精品店",
      "餐厅和咖啡馆",
-     "在 Instagram 上常被询问的任何生意"
+     "在 Instagram 上常被询问的任何生意",
+     "汽车维修店和洗车店"
     ],
     "slug": "reply",
     "soon": true
@@ -2743,7 +2816,8 @@ export const translations: Record<string, any> = {
      "餐厅、咖啡馆和酒吧",
      "美容院、理发店和诊所",
      "本地商店和作坊",
-     "客户会在附近搜索的任何生意"
+     "客户会在附近搜索的任何生意",
+     "汽车维修店和洗车店"
     ],
     "slug": "maps",
     "cta": {
@@ -2767,7 +2841,8 @@ export const translations: Record<string, any> = {
      "餐厅和咖啡馆",
      "美容与健康",
      "本地商店",
-     "没时间定期发帖的企业"
+     "没时间定期发帖的企业",
+     "健身房、牙科诊所和服务类企业"
     ],
     "slug": "social",
     "cta": {
@@ -2791,7 +2866,8 @@ export const translations: Record<string, any> = {
      "小型餐厅和酒店",
      "手艺人和服务提供者",
      "工作室和自由职业者",
-     "目前只有社交媒体的企业"
+     "目前只有社交媒体的企业",
+     "汽车维修店和本地服务公司"
     ],
     "slug": "site",
     "cta": {
@@ -2815,7 +2891,8 @@ export const translations: Record<string, any> = {
      "餐厅和酒吧",
      "商店和小型零售",
      "酒店和民宿",
-     "任何班次多变的团队"
+     "任何班次多变的团队",
+     "汽车维修店、健身房和诊所"
     ],
     "slug": "shifts",
     "soon": true
@@ -2836,7 +2913,8 @@ export const translations: Record<string, any> = {
      "酒吧和鸡尾酒吧",
      "餐厅和披萨店",
      "带酒吧的酒店",
-     "海滩俱乐部和活动场地"
+     "海滩俱乐部和活动场地",
+     "汽车维修店（零件、机油、耗材）"
     ],
     "slug": "stock",
     "number": "08"
@@ -2857,7 +2935,8 @@ export const translations: Record<string, any> = {
      "从零起步的新企业",
      "没时间处理数字事务的老板",
      "想同时拥有菜单、Maps 和网站的餐厅",
-     "偏好单一联系人的任何人"
+     "偏好单一联系人的任何人",
+     "汽车维修店、诊所和本地服务公司"
     ],
     "slug": "pro",
     "cta": {
@@ -2918,7 +2997,8 @@ export const translations: Record<string, any> = {
   "formSend": "提交咨询",
   "formSent": "谢谢！我们会在一天内回复。",
   "formError": "出错了，请发邮件至 hello@kadex.vip",
-  "formOther": "一般问题"
+  "formOther": "一般问题",
+  "brandSub": "数字工具"
  },
  "ar": {
   "heroSub": "KADEX / أدوات عملية للأعمال الصغيرة",
@@ -3014,7 +3094,8 @@ export const translations: Record<string, any> = {
      "صالونات التجميل ومراكزه",
      "المتاجر والبوتيكات",
      "المطاعم والمقاهي",
-     "أي عمل يتلقى أسئلة كثيرة على إنستغرام"
+     "أي عمل يتلقى أسئلة كثيرة على إنستغرام",
+     "ورش تصليح السيارات ومغاسل السيارات"
     ],
     "slug": "reply",
     "soon": true
@@ -3035,7 +3116,8 @@ export const translations: Record<string, any> = {
      "المطاعم والمقاهي والبارات",
      "الصالونات والحلاقون والعيادات",
      "المتاجر والورش المحلية",
-     "أي عمل يبحث عنه العملاء في محيطهم"
+     "أي عمل يبحث عنه العملاء في محيطهم",
+     "ورش تصليح السيارات ومغاسل السيارات"
     ],
     "slug": "maps",
     "cta": {
@@ -3059,7 +3141,8 @@ export const translations: Record<string, any> = {
      "المطاعم والمقاهي",
      "التجميل والعافية",
      "المتاجر المحلية",
-     "أعمال لا وقت لديها للنشر بانتظام"
+     "أعمال لا وقت لديها للنشر بانتظام",
+     "الصالات الرياضية وعيادات الأسنان وأعمال الخدمات"
     ],
     "slug": "social",
     "cta": {
@@ -3083,7 +3166,8 @@ export const translations: Record<string, any> = {
      "المطاعم والفنادق الصغيرة",
      "الحرفيون ومقدمو الخدمات",
      "الاستوديوهات والعاملون لحسابهم",
-     "أعمال لديها حاليًا وسائل تواصل فقط"
+     "أعمال لديها حاليًا وسائل تواصل فقط",
+     "ورش السيارات وشركات الخدمات المحلية"
     ],
     "slug": "site",
     "cta": {
@@ -3107,7 +3191,8 @@ export const translations: Record<string, any> = {
      "المطاعم والبارات",
      "المتاجر وتجارة التجزئة الصغيرة",
      "الفنادق والنُّزُل",
-     "أي فريق بمناوبات متغيرة"
+     "أي فريق بمناوبات متغيرة",
+     "ورش السيارات والصالات الرياضية والعيادات"
     ],
     "slug": "shifts",
     "soon": true
@@ -3128,7 +3213,8 @@ export const translations: Record<string, any> = {
      "البارات وبارات الكوكتيل",
      "المطاعم والبيتزريات",
      "الفنادق التي فيها بار",
-     "نوادي الشاطئ وأماكن المناسبات"
+     "نوادي الشاطئ وأماكن المناسبات",
+     "ورش السيارات (قطع الغيار والزيوت والمستهلكات)"
     ],
     "slug": "stock",
     "number": "08"
@@ -3149,7 +3235,8 @@ export const translations: Record<string, any> = {
      "أعمال جديدة تبدأ من الصفر",
      "أصحاب أعمال بلا وقت للأمور الرقمية",
      "مطاعم تريد القائمة والخرائط والموقع معًا",
-     "كل من يفضّل جهة اتصال واحدة"
+     "كل من يفضّل جهة اتصال واحدة",
+     "ورش السيارات والعيادات وشركات الخدمات المحلية"
     ],
     "slug": "pro",
     "cta": {
@@ -3210,7 +3297,8 @@ export const translations: Record<string, any> = {
   "formSend": "إرسال الطلب",
   "formSent": "شكرًا! سنرد خلال يوم.",
   "formError": "حدث خطأ. يرجى مراسلة hello@kadex.vip",
-  "formOther": "سؤال عام"
+  "formOther": "سؤال عام",
+  "brandSub": "أدوات رقمية"
  },
  "ja": {
   "heroSub": "KADEX / 小規模ビジネスのための実用ツール",
@@ -3306,7 +3394,8 @@ export const translations: Record<string, any> = {
      "サロン・ビューティースタジオ",
      "ショップ・ブティック",
      "レストラン・カフェ",
-     "Instagram で質問が多い全てのビジネス"
+     "Instagram で質問が多い全てのビジネス",
+     "自動車整備工場・洗車場"
     ],
     "slug": "reply",
     "soon": true
@@ -3327,7 +3416,8 @@ export const translations: Record<string, any> = {
      "レストラン・カフェ・バー",
      "サロン・理容室・クリニック",
      "地元の店・工房",
-     "お客様が近くで探す全てのビジネス"
+     "お客様が近くで探す全てのビジネス",
+     "自動車整備工場・洗車場"
     ],
     "slug": "maps",
     "cta": {
@@ -3351,7 +3441,8 @@ export const translations: Record<string, any> = {
      "レストラン・カフェ",
      "美容・ウェルネス",
      "地元のお店",
-     "定期的に投稿する時間がないビジネス"
+     "定期的に投稿する時間がないビジネス",
+     "ジム・歯科医院・サービス業"
     ],
     "slug": "social",
     "cta": {
@@ -3375,7 +3466,8 @@ export const translations: Record<string, any> = {
      "小さなレストランやホテル",
      "職人・サービス提供者",
      "スタジオ・フリーランス",
-     "今はSNSだけのビジネス"
+     "今はSNSだけのビジネス",
+     "自動車整備工場・地域のサービス会社"
     ],
     "slug": "site",
     "cta": {
@@ -3399,7 +3491,8 @@ export const translations: Record<string, any> = {
      "レストラン・バー",
      "ショップ・小規模小売",
      "ホテル・民宿",
-     "シフトが変わる全てのチーム"
+     "シフトが変わる全てのチーム",
+     "自動車整備工場・ジム・クリニック"
     ],
     "slug": "shifts",
     "soon": true
@@ -3420,7 +3513,8 @@ export const translations: Record<string, any> = {
      "バー・カクテルバー",
      "レストラン・ピザ店",
      "バー併設のホテル",
-     "ビーチクラブ・イベント会場"
+     "ビーチクラブ・イベント会場",
+     "自動車整備工場（部品・オイル・消耗品）"
     ],
     "slug": "stock",
     "number": "08"
@@ -3441,7 +3535,8 @@ export const translations: Record<string, any> = {
      "ゼロから始める新しいビジネス",
      "デジタル作業の時間がないオーナー",
      "メニュー・マップ・サイトをまとめて欲しいレストラン",
-     "窓口をひとつにしたい方"
+     "窓口をひとつにしたい方",
+     "自動車整備工場・クリニック・地域のサービス会社"
     ],
     "slug": "pro",
     "cta": {
@@ -3502,9 +3597,11 @@ export const translations: Record<string, any> = {
   "formSend": "問い合わせを送る",
   "formSent": "ありがとうございます。1日以内にご返信します。",
   "formError": "エラーが発生しました。hello@kadex.vip までご連絡ください",
-  "formOther": "一般的なご質問"
+  "formOther": "一般的なご質問",
+  "brandSub": "デジタルツール"
  }
 };
+
 
 
 
