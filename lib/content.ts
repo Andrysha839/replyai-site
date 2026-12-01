@@ -116,6 +116,7 @@ export const translations: Record<string, any> = {
      "label": "Ask about KADEX Maps",
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
     },
+    "pricing": "€50–90, one-time (€90 if the profile is created from scratch) · With KADEX Menu: always €50",
     "slug": "maps",
     "forWho": [
      "Restaurants, cafés and bars",
@@ -441,6 +442,7 @@ export const translations: Record<string, any> = {
      "label": "Запитати про KADEX Maps",
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
     },
+    "pricing": "50–90 €, разово (90 €, якщо профіль створюємо з нуля) · З KADEX Menu: завжди 50 €",
     "slug": "maps",
     "forWho": [
      "Ресторани, кафе й бари",
@@ -766,6 +768,7 @@ export const translations: Record<string, any> = {
      "label": "Chiedi di KADEX Maps",
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
     },
+    "pricing": "50–90 €, una tantum (90 € se il profilo va creato da zero) · Con KADEX Menu: sempre 50 €",
     "slug": "maps",
     "forWho": [
      "Ristoranti, bar e caffè",
@@ -1091,6 +1094,7 @@ export const translations: Record<string, any> = {
      "label": "Zapytaj o KADEX Maps",
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Maps%20-%20request"
     },
+    "pricing": "50–90 €, jednorazowo (90 €, jeśli profil tworzymy od zera) · Z KADEX Menu: zawsze 50 €",
     "slug": "maps",
     "forWho": [
      "Restauracje, kawiarnie i bary",
@@ -1419,6 +1423,7 @@ export const translations: Record<string, any> = {
      "Jedes Unternehmen, das Kunden in der Nähe suchen",
      "Autowerkstätten und Autowaschanlagen"
     ],
+    "pricing": "50–90 €, einmalig (90 €, wenn das Profil neu erstellt wird) · Mit KADEX Menu: immer 50 €",
     "slug": "maps",
     "cta": {
      "label": "Nach KADEX Maps fragen",
@@ -1744,6 +1749,7 @@ export const translations: Record<string, any> = {
      "Toute entreprise que les clients cherchent à proximité",
      "Garages et stations de lavage"
     ],
+    "pricing": "50–90 €, paiement unique (90 € si le profil est créé de zéro) · Avec KADEX Menu : toujours 50 €",
     "slug": "maps",
     "cta": {
      "label": "Demander KADEX Maps",
@@ -2069,6 +2075,7 @@ export const translations: Record<string, any> = {
      "Cualquier negocio que los clientes buscan cerca",
      "Talleres mecánicos y lavaderos de coches"
     ],
+    "pricing": "50–90 €, pago único (90 € si el perfil se crea desde cero) · Con KADEX Menu: siempre 50 €",
     "slug": "maps",
     "cta": {
      "label": "Preguntar por KADEX Maps",
@@ -2394,6 +2401,7 @@ export const translations: Record<string, any> = {
      "Qualquer negócio que os clientes procuram por perto",
      "Oficinas auto e lavagens de carros"
     ],
+    "pricing": "50–90 €, pagamento único (90 € se o perfil for criado de raiz) · Com KADEX Menu: sempre 50 €",
     "slug": "maps",
     "cta": {
      "label": "Perguntar sobre KADEX Maps",
@@ -2719,6 +2727,7 @@ export const translations: Record<string, any> = {
      "Elk bedrijf dat klanten in de buurt zoeken",
      "Autogarages en autowasstraten"
     ],
+    "pricing": "50–90 €, eenmalig (90 € als het profiel helemaal nieuw wordt aangemaakt) · Met KADEX Menu: altijd 50 €",
     "slug": "maps",
     "cta": {
      "label": "Vraag naar KADEX Maps",
@@ -3044,6 +3053,7 @@ export const translations: Record<string, any> = {
      "客户会在附近搜索的任何生意",
      "汽车维修店和洗车店"
     ],
+    "pricing": "50–90 欧元，一次性（从零创建资料为 90 欧元）· 搭配 KADEX Menu 始终为 50 欧元",
     "slug": "maps",
     "cta": {
      "label": "咨询 KADEX Maps",
@@ -3369,6 +3379,7 @@ export const translations: Record<string, any> = {
      "أي عمل يبحث عنه العملاء في محيطهم",
      "ورش تصليح السيارات ومغاسل السيارات"
     ],
+    "pricing": "50–90 يورو، دفعة واحدة (90 يورو إذا أُنشئ الملف من الصفر) · مع KADEX Menu: دائمًا 50 يورو",
     "slug": "maps",
     "cta": {
      "label": "اسأل عن KADEX Maps",
@@ -3694,6 +3705,7 @@ export const translations: Record<string, any> = {
      "お客様が近くで探す全てのビジネス",
      "自動車整備工場・洗車場"
     ],
+    "pricing": "50〜90ユーロ・一回払い（プロフィールを新規作成する場合は90ユーロ）・KADEX Menuとセットなら常に50ユーロ",
     "slug": "maps",
     "cta": {
      "label": "KADEX Maps について聞く",
