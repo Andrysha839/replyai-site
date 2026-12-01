@@ -317,7 +317,7 @@ export default function Portal({
           <p>{t.contactQ}</p>
           <p className="mt-2">
             KADEX ·{" "}
-            <a href={`/privacy?lang=${lang}`} className="underline">
+            <a href={`/${lang}/privacy`} className="underline">
               {t.privacy}
             </a>
           </p>
