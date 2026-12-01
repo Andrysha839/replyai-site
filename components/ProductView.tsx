@@ -4,12 +4,24 @@ import Link from "next/link";
 import { useSite } from "./SiteShell";
 import { ProductCard } from "./ProductCta";
 import ProductIcon from "./ProductIcon";
+import { useEffect, useState } from "react";
+import { useBusiness } from "./BusinessPicker";
+import { markViewed, pickOthers, readViewed } from "@/lib/businesses";
 
 export default function ProductView({ slug }: { slug: string }) {
   const { t, fallback, h } = useSite();
+  const business = useBusiness();
+  const [viewed, setViewed] = useState<string[]>([]);
+  useEffect(() => {
+    setViewed(readViewed().filter((s) => s !== slug));
+    markViewed(slug);
+  }, [slug]);
   const p = t.solutionsList.find((x: any) => x.slug === slug);
   if (!p) return null;
-  const others = t.solutionsList.filter((x: any) => x.slug !== slug);
+  const allSlugs: string[] = t.solutionsList.map((x: any) => x.slug);
+  const others = pickOthers(slug, allSlugs, business, viewed, 3)
+    .map((s) => t.solutionsList.find((x: any) => x.slug === s))
+    .filter(Boolean);
   return (
     <main className={`mx-auto max-w-[1100px] px-6 pb-24 lg:px-10 ${fallback ? "pt-56" : "pt-44"}`}>
       <Link href={h("/#products")} className="text-[13px] tracking-[0.18em] text-white/50 transition hover:text-[#d7c6a5]">{t.back}</Link>
@@ -62,7 +74,7 @@ export default function ProductView({ slug }: { slug: string }) {
 
       <h2 className="mb-8 mt-24 text-[13px] tracking-[0.3em] text-[#d7c6a5]">{t.otherProducts}</h2>
       <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-        {others.slice(0, 3).map((o: any) => (
+        {others.map((o: any) => (
           <ProductCard key={o.slug} p={o} />
         ))}
       </div>

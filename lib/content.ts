@@ -144,7 +144,7 @@ export const translations: Record<string, any> = {
     "slug": "social",
     "forWho": [
      "Restaurants and cafés",
-     "Beauty and wellness",
+     "Beauty salons and barbershops",
      "Local shops",
      "Businesses with no time to post regularly",
      "Gyms, dental clinics and service businesses"
@@ -1044,7 +1044,7 @@ export const translations: Record<string, any> = {
     "slug": "social",
     "forWho": [
      "Restauracje i kawiarnie",
-     "Uroda i wellness",
+     "Salony kosmetyczne i fryzjerskie",
      "Lokalne sklepy",
      "Firmy bez czasu na regularne publikowanie",
      "Siłownie, gabinety dentystyczne i firmy usługowe"
@@ -1339,7 +1339,7 @@ export const translations: Record<string, any> = {
     ],
     "forWho": [
      "Restaurants und Cafés",
-     "Beauty und Wellness",
+     "Beauty-Salons und Friseure",
      "Lokale Geschäfte",
      "Unternehmen ohne Zeit für regelmäßige Posts",
      "Fitnessstudios, Zahnarztpraxen und Dienstleister"
@@ -2539,7 +2539,7 @@ export const translations: Record<string, any> = {
     ],
     "forWho": [
      "Restaurants en cafés",
-     "Beauty en wellness",
+     "Schoonheidssalons en kappers",
      "Lokale winkels",
      "Bedrijven zonder tijd om regelmatig te posten",
      "Sportscholen, tandartspraktijken en dienstverleners"

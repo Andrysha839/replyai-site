@@ -15,10 +15,11 @@ export async function POST(req: Request) {
   const message = c(b.message, 1000);
   const product = PRODUCTS.includes(String(b.product)) ? String(b.product) : "other";
   const lang = c(b.lang, 5);
+  const business = ["restaurant", "bar", "hotel", "beauty", "auto", "fitness", "other"].includes(String(b.business)) ? String(b.business) : "";
   const looksOk = /@/.test(contact) || contact.replace(/\D/g, "").length >= 6;
   if (!name || !looksOk) return NextResponse.json({ error: "bad_request" }, { status: 400 });
 
-  const lead = { name, contact, product, message, lang, at: new Date().toISOString() };
+  const lead = { name, contact, product, business, message, lang, at: new Date().toISOString() };
   try {
     if (kvEnabled()) {
       const id = `${Date.now()}`;
@@ -34,7 +35,7 @@ export async function POST(req: Request) {
   const token = process.env.TELEGRAM_BOT_TOKEN;
   const chat = process.env.TELEGRAM_CHAT_ID;
   if (token && chat) {
-    const text = `Нова заявка з kadex.vip\nПродукт: ${product}\nІмʼя: ${name}\nКонтакт: ${contact}\nМова: ${lang}\n${message}`;
+    const text = `Нова заявка з kadex.vip\nПродукт: ${product}\nБізнес: ${business || "не обрано"}\nІмʼя: ${name}\nКонтакт: ${contact}\nМова: ${lang}\n${message}`;
     await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
       method: "POST",
       headers: { "content-type": "application/json" },

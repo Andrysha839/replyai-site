@@ -4,9 +4,17 @@ import Link from "next/link";
 import { useSite } from "@/components/SiteShell";
 import { ProductCard } from "@/components/ProductCta";
 import ContactForm from "@/components/ContactForm";
+import BusinessPicker, { useBusiness } from "@/components/BusinessPicker";
+import { BUSINESSES, getPack } from "@/lib/businesses";
 
 export default function HomeView() {
-  const { t, fallback, h } = useSite();
+  const { t, lang, fallback, h } = useSite();
+  const business = useBusiness();
+  const biz = BUSINESSES.find((b) => b.id === business);
+  const ui = getPack(lang).ui;
+  const all: any[] = t.solutionsList;
+  const recommended = biz ? biz.rec.map((slug) => all.find((p) => p.slug === slug)).filter(Boolean) : all;
+  const rest = biz ? all.filter((p) => !biz.rec.includes(p.slug)) : [];
   return (
     <main id="top">
       <section className="relative flex min-h-screen items-end overflow-hidden">
@@ -57,11 +65,23 @@ export default function HomeView() {
             <span className="text-[13px] tracking-[0.3em] text-[#d7c6a5]">{t.solutionsSection}</span>
             <h2 className="mt-5 max-w-[900px] text-5xl font-medium tracking-[-0.05em] md:text-7xl">{t.solutionsTitle}</h2>
           </div>
+          <BusinessPicker />
+          {biz && <h3 className="mb-6 text-[13px] tracking-[0.3em] text-[#d7c6a5]">{ui.recommended}</h3>}
           <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-            {t.solutionsList.map((p: any) => (
+            {recommended.map((p: any) => (
               <ProductCard key={p.slug} p={p} />
             ))}
           </div>
+          {rest.length > 0 && (
+            <>
+              <h3 className="mb-6 mt-16 text-[13px] tracking-[0.3em] text-white/50">{ui.more}</h3>
+              <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                {rest.map((p: any) => (
+                  <ProductCard key={p.slug} p={p} />
+                ))}
+              </div>
+            </>
+          )}
         </div>
       </section>
 

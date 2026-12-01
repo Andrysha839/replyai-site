@@ -1,15 +1,18 @@
 "use client";
 import { useEffect, useState } from "react";
 import { useSite } from "./SiteShell";
+import { readBusiness } from "@/lib/businesses";
 
 export default function ContactForm() {
   const { t, lang } = useSite();
   const [product, setProduct] = useState("other");
+  const [business, setBusiness] = useState("");
   const [state, setState] = useState<"idle" | "sending" | "ok" | "error">("idle");
 
   useEffect(() => {
     const p = new URLSearchParams(window.location.search).get("p");
     if (p) setProduct(p);
+    setBusiness(readBusiness() ?? "");
   }, []);
 
   async function submit(e: React.FormEvent<HTMLFormElement>) {
@@ -26,6 +29,7 @@ export default function ContactForm() {
           message: f.get("message"),
           website: f.get("website"),
           product,
+          business,
           lang,
         }),
       });
