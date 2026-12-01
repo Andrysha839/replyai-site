@@ -62,9 +62,9 @@ export const translations: Record<string, any> = {
     "soon": true,
     "label": "GROUP MENUS FOR EVENTS",
     "tagline": "Ready-made group menus for birthdays, weddings and corporate events",
-    "description": "You list the dishes you offer to groups, and KADEX builds four ready group menus. The host of the event picks the one that suits them and sees the price for their number of guests right away. In development.",
+    "description": "You list the dishes you offer to groups and choose how many group menus you want, for example two, three or five. KADEX builds them for you. The host of the event picks the one that suits them and sees the price for their number of guests right away. In development.",
     "points": [
-     "Four menus generated from your dishes: Economy, Classic, Premium and Vegetarian",
+     "Menus built from your dishes: you choose how many (for example Economy, Classic, Premium, Vegetarian)",
      "Price calculator by number of guests, with child rates and optional drinks",
      "Request sent to your WhatsApp with date, guests and chosen menu",
      "Printable version to hand to the customer"
@@ -354,9 +354,9 @@ export const translations: Record<string, any> = {
     "soon": true,
     "label": "ГРУПОВІ МЕНЮ ДЛЯ ЗАХОДІВ",
     "tagline": "Готові групові меню для днів народження, весіль і корпоративів",
-    "description": "Ви вписуєте страви, які пропонуєте групам, а KADEX складає чотири готові групові меню. Той, хто замовляє захід, обирає підходящий варіант і одразу бачить ціну на свою кількість гостей. У розробці.",
+    "description": "Ви вписуєте страви, які пропонуєте групам, і самі обираєте, скільки групових меню хочете, наприклад два, три чи пʼять. KADEX складає їх за вас. Той, хто замовляє захід, обирає підходящий варіант і одразу бачить ціну на свою кількість гостей. У розробці.",
     "points": [
-     "Чотири меню зі ваших страв: Економ, Класичне, Преміум і Вегетаріанське",
+     "Меню зі ваших страв: кількість обираєте ви (наприклад Економ, Класичне, Преміум, Вегетаріанське)",
      "Калькулятор ціни за кількістю гостей, з дитячим тарифом і напоями за бажанням",
      "Запит приходить у ваш WhatsApp із датою, гостями й обраним меню",
      "Версія для друку, яку можна віддати клієнту"
@@ -646,9 +646,9 @@ export const translations: Record<string, any> = {
     "soon": true,
     "label": "MENU DI GRUPPO PER EVENTI",
     "tagline": "Menu di gruppo pronti per compleanni, matrimoni e cene aziendali",
-    "description": "Tu indichi i piatti che proponi ai gruppi e KADEX prepara quattro menu di gruppo pronti. Chi organizza l'evento sceglie quello più adatto e vede subito il prezzo per il suo numero di ospiti. In sviluppo.",
+    "description": "Indichi i piatti che proponi ai gruppi e scegli quanti menu di gruppo vuoi, per esempio due, tre o cinque. KADEX li prepara per te. Chi organizza l'evento sceglie quello più adatto e vede subito il prezzo per il suo numero di ospiti. In sviluppo.",
     "points": [
-     "Quattro menu creati dai tuoi piatti: Economico, Classico, Premium e Vegetariano",
+     "Menu creati dai tuoi piatti: scegli tu quanti (per esempio Economico, Classico, Premium, Vegetariano)",
      "Calcolatore del prezzo in base al numero di ospiti, con tariffa bambini e bevande facoltative",
      "Richiesta inviata sul tuo WhatsApp con data, ospiti e menu scelto",
      "Versione stampabile da consegnare al cliente"
@@ -938,9 +938,9 @@ export const translations: Record<string, any> = {
     "soon": true,
     "label": "MENU GRUPOWE NA IMPREZY",
     "tagline": "Gotowe menu grupowe na urodziny, wesela i imprezy firmowe",
-    "description": "Wpisujesz dania, które oferujesz grupom, a KADEX układa cztery gotowe menu grupowe. Organizator imprezy wybiera pasujące i od razu widzi cenę dla swojej liczby gości. W przygotowaniu.",
+    "description": "Wpisujesz dania, które oferujesz grupom, i sam wybierasz, ile menu grupowych chcesz, na przykład dwa, trzy lub pięć. KADEX układa je za Ciebie. Organizator imprezy wybiera pasujące i od razu widzi cenę dla swojej liczby gości. W przygotowaniu.",
     "points": [
-     "Cztery menu z Twoich dań: Ekonomiczne, Klasyczne, Premium i Wegetariańskie",
+     "Menu z Twoich dań: liczbę wybierasz sam (np. Ekonomiczne, Klasyczne, Premium, Wegetariańskie)",
      "Kalkulator ceny według liczby gości, z taryfą dla dzieci i napojami opcjonalnie",
      "Zapytanie trafia na Twój WhatsApp z datą, liczbą gości i wybranym menu",
      "Wersja do druku dla klienta"
@@ -1230,9 +1230,9 @@ export const translations: Record<string, any> = {
     "soon": true,
     "label": "GRUPPENMENÜS FÜR VERANSTALTUNGEN",
     "tagline": "Fertige Gruppenmenüs für Geburtstage, Hochzeiten und Firmenfeiern",
-    "description": "Sie tragen die Gerichte ein, die Sie Gruppen anbieten, und KADEX erstellt vier fertige Gruppenmenüs. Die Veranstalter wählen das passende aus und sehen sofort den Preis für ihre Gästezahl. In Entwicklung.",
+    "description": "Sie tragen die Gerichte ein, die Sie Gruppen anbieten, und wählen selbst, wie viele Gruppenmenüs Sie möchten, zum Beispiel zwei, drei oder fünf. KADEX erstellt sie für Sie. Die Veranstalter wählen das passende aus und sehen sofort den Preis für ihre Gästezahl. In Entwicklung.",
     "points": [
-     "Vier Menüs aus Ihren Gerichten: Economy, Klassisch, Premium und Vegetarisch",
+     "Menüs aus Ihren Gerichten: Sie wählen die Anzahl (z. B. Economy, Klassisch, Premium, Vegetarisch)",
      "Preisrechner nach Gästezahl, mit Kinderpreis und optionalen Getränken",
      "Anfrage kommt mit Datum, Gästezahl und gewähltem Menü auf Ihr WhatsApp",
      "Druckversion für den Kunden"
@@ -1522,9 +1522,9 @@ export const translations: Record<string, any> = {
     "soon": true,
     "label": "MENUS DE GROUPE POUR ÉVÉNEMENTS",
     "tagline": "Menus de groupe prêts pour anniversaires, mariages et repas d'entreprise",
-    "description": "Vous saisissez les plats que vous proposez aux groupes, et KADEX compose quatre menus de groupe prêts à l'emploi. L'organisateur choisit celui qui lui convient et voit tout de suite le prix pour son nombre d'invités. En développement.",
+    "description": "Vous saisissez les plats que vous proposez aux groupes et choisissez combien de menus de groupe vous voulez, par exemple deux, trois ou cinq. KADEX les compose pour vous. L'organisateur choisit celui qui lui convient et voit tout de suite le prix pour son nombre d'invités. En développement.",
     "points": [
-     "Quatre menus créés à partir de vos plats : Économique, Classique, Premium et Végétarien",
+     "Menus créés à partir de vos plats : vous choisissez le nombre (par ex. Économique, Classique, Premium, Végétarien)",
      "Calculateur de prix selon le nombre d'invités, avec tarif enfant et boissons en option",
      "Demande envoyée sur votre WhatsApp avec date, invités et menu choisi",
      "Version imprimable à remettre au client"
@@ -1814,9 +1814,9 @@ export const translations: Record<string, any> = {
     "soon": true,
     "label": "MENÚS DE GRUPO PARA EVENTOS",
     "tagline": "Menús de grupo listos para cumpleaños, bodas y eventos de empresa",
-    "description": "Tú indicas los platos que ofreces a grupos y KADEX crea cuatro menús de grupo listos. Quien organiza el evento elige el que le conviene y ve al instante el precio para su número de invitados. En desarrollo.",
+    "description": "Tú indicas los platos que ofreces a grupos y eliges cuántos menús de grupo quieres, por ejemplo dos, tres o cinco. KADEX los crea por ti. Quien organiza el evento elige el que le conviene y ve al instante el precio para su número de invitados. En desarrollo.",
     "points": [
-     "Cuatro menús creados con tus platos: Económico, Clásico, Premium y Vegetariano",
+     "Menús creados con tus platos: tú eliges cuántos (por ejemplo Económico, Clásico, Premium, Vegetariano)",
      "Calculadora de precio según el número de invitados, con tarifa infantil y bebidas opcionales",
      "La solicitud llega a tu WhatsApp con fecha, invitados y menú elegido",
      "Versión imprimible para entregar al cliente"
@@ -2106,9 +2106,9 @@ export const translations: Record<string, any> = {
     "soon": true,
     "label": "MENUS DE GRUPO PARA EVENTOS",
     "tagline": "Menus de grupo prontos para aniversários, casamentos e jantares de empresa",
-    "description": "Indica os pratos que oferece a grupos e a KADEX cria quatro menus de grupo prontos. Quem organiza o evento escolhe o que lhe convém e vê logo o preço para o seu número de convidados. Em desenvolvimento.",
+    "description": "Indica os pratos que oferece a grupos e escolhe quantos menus de grupo quer, por exemplo dois, três ou cinco. A KADEX cria-os por si. Quem organiza o evento escolhe o que lhe convém e vê logo o preço para o seu número de convidados. Em desenvolvimento.",
     "points": [
-     "Quatro menus criados com os seus pratos: Económico, Clássico, Premium e Vegetariano",
+     "Menus criados com os seus pratos: escolhe quantos (por exemplo Económico, Clássico, Premium, Vegetariano)",
      "Calculadora de preço por número de convidados, com tarifa infantil e bebidas opcionais",
      "O pedido chega ao seu WhatsApp com data, convidados e menu escolhido",
      "Versão para imprimir e entregar ao cliente"
@@ -2398,9 +2398,9 @@ export const translations: Record<string, any> = {
     "soon": true,
     "label": "GROEPSMENU'S VOOR EVENEMENTEN",
     "tagline": "Kant-en-klare groepsmenu's voor verjaardagen, bruiloften en bedrijfsfeesten",
-    "description": "Jij geeft de gerechten op die je aan groepen aanbiedt en KADEX maakt vier kant-en-klare groepsmenu's. De organisator van het evenement kiest het passende menu en ziet meteen de prijs voor zijn aantal gasten. In ontwikkeling.",
+    "description": "Jij geeft de gerechten op die je aan groepen aanbiedt en kiest zelf hoeveel groepsmenu's je wilt, bijvoorbeeld twee, drie of vijf. KADEX maakt ze voor je. De organisator van het evenement kiest het passende menu en ziet meteen de prijs voor zijn aantal gasten. In ontwikkeling.",
     "points": [
-     "Vier menu's uit jouw gerechten: Economy, Klassiek, Premium en Vegetarisch",
+     "Menu's uit jouw gerechten: jij kiest hoeveel (bijvoorbeeld Economy, Klassiek, Premium, Vegetarisch)",
      "Prijscalculator op aantal gasten, met kindertarief en optionele drankjes",
      "Aanvraag komt op je WhatsApp met datum, gasten en gekozen menu",
      "Printbare versie om aan de klant te geven"
@@ -2690,9 +2690,9 @@ export const translations: Record<string, any> = {
     "soon": true,
     "label": "活动团体菜单",
     "tagline": "适用于生日、婚礼和企业聚会的现成团体菜单",
-    "description": "您填写可提供给团体的菜品，KADEX 为您生成四套现成的团体菜单。活动主办者选择合适的一套，并立即看到按宾客人数计算的价格。开发中。",
+    "description": "您填写可提供给团体的菜品，并自行选择需要几套团体菜单，例如两套、三套或五套。KADEX 为您生成。活动主办者选择合适的一套，并立即看到按宾客人数计算的价格。开发中。",
     "points": [
-     "根据您的菜品生成四套菜单：经济、经典、高级和素食",
+     "根据您的菜品生成菜单：套数由您决定（例如经济、经典、高级、素食）",
      "按宾客人数计价，含儿童价和可选饮品",
      "询价直接发到您的 WhatsApp，含日期、人数和所选菜单",
      "可打印版本，方便交给客户"
@@ -2982,9 +2982,9 @@ export const translations: Record<string, any> = {
     "soon": true,
     "label": "قوائم جماعية للمناسبات",
     "tagline": "قوائم جماعية جاهزة لأعياد الميلاد والأعراس وفعاليات الشركات",
-    "description": "تكتب الأطباق التي تقدمها للمجموعات، وتُعدّ KADEX أربع قوائم جماعية جاهزة. يختار منظّم المناسبة الأنسب له ويرى فورًا السعر حسب عدد ضيوفه. قيد التطوير.",
+    "description": "تكتب الأطباق التي تقدمها للمجموعات وتختار بنفسك عدد القوائم الجماعية التي تريدها، مثلًا اثنتين أو ثلاثًا أو خمسًا. وتُعدّها KADEX لك. يختار منظّم المناسبة الأنسب له ويرى فورًا السعر حسب عدد ضيوفه. قيد التطوير.",
     "points": [
-     "أربع قوائم من أطباقك: اقتصادية وكلاسيكية ومميزة ونباتية",
+     "قوائم من أطباقك: أنت تختار العدد (مثل اقتصادية وكلاسيكية ومميزة ونباتية)",
      "حاسبة سعر حسب عدد الضيوف مع سعر الأطفال والمشروبات الاختيارية",
      "يصل الطلب إلى واتساب الخاص بك مع التاريخ والضيوف والقائمة المختارة",
      "نسخة قابلة للطباعة لتسليمها للعميل"
@@ -3274,9 +3274,9 @@ export const translations: Record<string, any> = {
     "soon": true,
     "label": "イベント向けグループメニュー",
     "tagline": "誕生日・結婚式・会社の集まりにすぐ使えるグループメニュー",
-    "description": "団体向けに提供できる料理を入力すると、KADEX が4種類のグループメニューを作成します。主催者は合うものを選び、人数に応じた金額をすぐに確認できます。開発中。",
+    "description": "団体向けに提供できる料理を入力し、グループメニューを何種類にするか（2つ、3つ、5つなど）をご自身で選びます。KADEX が作成します。主催者は合うものを選び、人数に応じた金額をすぐに確認できます。開発中。",
     "points": [
-     "あなたの料理から4つのメニューを作成：エコノミー、クラシック、プレミアム、ベジタリアン",
+     "あなたの料理からメニューを作成：種類数はあなたが決められます（例：エコノミー、クラシック、プレミアム、ベジタリアン）",
      "人数に応じた料金計算（子ども料金・ドリンクの追加にも対応）",
      "日付・人数・選んだメニューが WhatsApp に届く",
      "お客様に渡せる印刷用バージョン"
@@ -3505,6 +3505,7 @@ export const translations: Record<string, any> = {
   "formOther": "一般的なご質問"
  }
 };
+
 
 
 
