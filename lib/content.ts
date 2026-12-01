@@ -42,7 +42,8 @@ export const translations: Record<string, any> = {
      "Menu with photos, prices and allergens",
      "QR code for tables, takeaway and flyers",
      "Orders arrive as a ready WhatsApp message",
-     "Italian and English, prices easy to update"
+     "Italian and English, prices easy to update",
+     "Group menus for events: ready packages and a guest calculator (in development)"
     ],
     "pricing": "From €150 one-off setup · Hosting & updates from €15/month",
     "cta": {
@@ -172,7 +173,28 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "07",
+    "name": "KADEX Stock",
+    "soon": true,
+    "label": "STOCK & INVENTORY",
+    "tagline": "Know exactly what is left in your bar and storeroom",
+    "description": "Inventory tracking for bars and restaurants: bottles, water, mixers and everything else in your storeroom. See what is left, what is running out and what to order. In development.",
+    "points": [
+     "Stock list by category: spirits, wine, beer, soft drinks, water, mixers",
+     "Quick count from your phone",
+     "Low-stock alerts and a ready order list for suppliers",
+     "Monthly report: consumption, losses and stock value"
+    ],
+    "forWho": [
+     "Bars and cocktail bars",
+     "Restaurants and pizzerias",
+     "Hotels with a bar",
+     "Beach clubs and event venues"
+    ],
+    "slug": "stock",
+    "number": "07"
+   },
+   {
+    "number": "08",
     "name": "KADEX Pro",
     "label": "EVERYTHING DONE FOR YOU",
     "tagline": "Menu, Maps and website in one package",
@@ -292,7 +314,8 @@ export const translations: Record<string, any> = {
      "Меню з фото, цінами й алергенами",
      "QR-код для столиків, винесення й флаєрів",
      "Замовлення приходить готовим повідомленням у WhatsApp",
-     "Італійською та англійською, ціни легко оновити"
+     "Італійською та англійською, ціни легко оновити",
+     "Групові меню для заходів: готові пакети й калькулятор гостей (у розробці)"
     ],
     "pricing": "Від €150 разово за запуск · Хостинг і оновлення від €15/міс",
     "cta": {
@@ -422,7 +445,28 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "07",
+    "name": "KADEX Stock",
+    "soon": true,
+    "label": "ОБЛІК СКЛАДУ",
+    "tagline": "Знайте точно, що залишилось у барі й коморі",
+    "description": "Облік складу для барів і ресторанів: пляшки, вода, розвідники й усе інше, що є у вашій коморі. Видно, що залишилось, що закінчується й що замовити. У розробці.",
+    "points": [
+     "Список за категоріями: міцне, вино, пиво, безалкогольне, вода, розвідники",
+     "Швидкий підрахунок із телефона",
+     "Сповіщення про низький запас і готовий список замовлення постачальникам",
+     "Місячний звіт: витрата, втрати й вартість залишків"
+    ],
+    "forWho": [
+     "Бари й коктейль-бари",
+     "Ресторани та піцерії",
+     "Готелі з баром",
+     "Пляжні клуби й майданчики для заходів"
+    ],
+    "slug": "stock",
+    "number": "07"
+   },
+   {
+    "number": "08",
     "name": "KADEX Pro",
     "label": "УСЕ ПІД КЛЮЧ",
     "tagline": "Меню, Maps і сайт в одному пакеті",
@@ -542,7 +586,8 @@ export const translations: Record<string, any> = {
      "Menu con foto, prezzi e allergeni",
      "QR code per tavoli, asporto e volantini",
      "Gli ordini arrivano come messaggio WhatsApp già pronto",
-     "In italiano e inglese, prezzi facili da aggiornare"
+     "In italiano e inglese, prezzi facili da aggiornare",
+     "Menu di gruppo per eventi: pacchetti pronti e calcolatore ospiti (in sviluppo)"
     ],
     "pricing": "Da 150 € una tantum per l'attivazione · Hosting e aggiornamenti da 15 €/mese",
     "cta": {
@@ -672,7 +717,28 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "07",
+    "name": "KADEX Stock",
+    "soon": true,
+    "label": "MAGAZZINO E INVENTARIO",
+    "tagline": "Sai sempre cosa resta nel tuo bar e in dispensa",
+    "description": "Gestione del magazzino per bar e ristoranti: bottiglie, acqua, bevande da miscelazione e tutto ciò che hai in dispensa. Vedi cosa resta, cosa sta finendo e cosa ordinare. In sviluppo.",
+    "points": [
+     "Elenco per categorie: distillati, vino, birra, bibite, acqua, mixer",
+     "Conteggio rapido dal telefono",
+     "Avvisi di scorta bassa ed elenco d'ordine pronto per i fornitori",
+     "Report mensile: consumi, perdite e valore delle scorte"
+    ],
+    "forWho": [
+     "Bar e cocktail bar",
+     "Ristoranti e pizzerie",
+     "Hotel con bar",
+     "Lidi e location per eventi"
+    ],
+    "slug": "stock",
+    "number": "07"
+   },
+   {
+    "number": "08",
     "name": "KADEX Pro",
     "label": "TUTTO CHIAVI IN MANO",
     "tagline": "Menu, Maps e sito in un unico pacchetto",
@@ -792,7 +858,8 @@ export const translations: Record<string, any> = {
      "Menu ze zdjęciami, cenami i alergenami",
      "Kod QR na stoliki, na wynos i na ulotki",
      "Zamówienia przychodzą jako gotowa wiadomość WhatsApp",
-     "Po włosku i angielsku, łatwa zmiana cen"
+     "Po włosku i angielsku, łatwa zmiana cen",
+     "Menu grupowe na imprezy: gotowe pakiety i kalkulator gości (w przygotowaniu)"
     ],
     "pricing": "Od 150 € jednorazowo za uruchomienie · Hosting i aktualizacje od 15 €/miesiąc",
     "cta": {
@@ -922,7 +989,28 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "07",
+    "name": "KADEX Stock",
+    "soon": true,
+    "label": "MAGAZYN I INWENTARYZACJA",
+    "tagline": "Wiesz dokładnie, co zostało w barze i magazynie",
+    "description": "Ewidencja magazynu dla barów i restauracji: butelki, woda, dodatki do drinków i wszystko, co masz w magazynie. Widzisz, co zostało, co się kończy i co zamówić. W przygotowaniu.",
+    "points": [
+     "Lista według kategorii: mocne alkohole, wino, piwo, napoje, woda, dodatki",
+     "Szybkie liczenie z telefonu",
+     "Alerty o niskim stanie i gotowa lista zamówienia dla dostawców",
+     "Raport miesięczny: zużycie, straty i wartość zapasów"
+    ],
+    "forWho": [
+     "Bary i koktajlbary",
+     "Restauracje i pizzerie",
+     "Hotele z barem",
+     "Beach cluby i lokale na imprezy"
+    ],
+    "slug": "stock",
+    "number": "07"
+   },
+   {
+    "number": "08",
     "name": "KADEX Pro",
     "label": "WSZYSTKO POD KLUCZ",
     "tagline": "Menu, Maps i strona w jednym pakiecie",
@@ -1042,7 +1130,8 @@ export const translations: Record<string, any> = {
      "Karte mit Fotos, Preisen und Allergenen",
      "QR-Code für Tische, Takeaway und Flyer",
      "Bestellung als fertige WhatsApp-Nachricht",
-     "Italienisch und Englisch, Preise leicht änderbar"
+     "Italienisch und Englisch, Preise leicht änderbar",
+     "Gruppenmenüs für Veranstaltungen: fertige Pakete und Gästerechner (in Entwicklung)"
     ],
     "forWho": [
      "Pizzerien und Takeaway-Lokale",
@@ -1172,7 +1261,28 @@ export const translations: Record<string, any> = {
     "soon": true
    },
    {
-    "number": "07",
+    "name": "KADEX Stock",
+    "soon": true,
+    "label": "LAGER & INVENTUR",
+    "tagline": "Wissen Sie genau, was in Bar und Lager noch da ist",
+    "description": "Lagerverwaltung für Bars und Restaurants: Flaschen, Wasser, Mixer und alles andere im Lager. Sie sehen, was übrig ist, was zur Neige geht und was bestellt werden muss. In Entwicklung.",
+    "points": [
+     "Bestandsliste nach Kategorien: Spirituosen, Wein, Bier, alkoholfreie Getränke, Wasser, Mixer",
+     "Schnelle Zählung per Handy",
+     "Warnung bei niedrigem Bestand und fertige Bestellliste für Lieferanten",
+     "Monatsbericht: Verbrauch, Schwund und Lagerwert"
+    ],
+    "forWho": [
+     "Bars und Cocktailbars",
+     "Restaurants und Pizzerien",
+     "Hotels mit Bar",
+     "Beach Clubs und Eventlocations"
+    ],
+    "slug": "stock",
+    "number": "07"
+   },
+   {
+    "number": "08",
     "name": "KADEX Pro",
     "label": "ALLES AUS EINER HAND",
     "tagline": "Menü, Maps und Website in einem Paket",
@@ -1292,7 +1402,8 @@ export const translations: Record<string, any> = {
      "Menu avec photos, prix et allergènes",
      "QR code pour les tables, la vente à emporter et les flyers",
      "Commande reçue en message WhatsApp prêt à l'emploi",
-     "Italien et anglais, prix faciles à modifier"
+     "Italien et anglais, prix faciles à modifier",
+     "Menus de groupe pour événements : forfaits prêts et calculateur d'invités (en développement)"
     ],
     "forWho": [
      "Pizzerias et établissements à emporter",
@@ -1422,7 +1533,28 @@ export const translations: Record<string, any> = {
     "soon": true
    },
    {
-    "number": "07",
+    "name": "KADEX Stock",
+    "soon": true,
+    "label": "STOCK ET INVENTAIRE",
+    "tagline": "Sachez exactement ce qu'il reste au bar et en réserve",
+    "description": "Gestion de stock pour bars et restaurants : bouteilles, eau, softs et tout ce qui se trouve en réserve. Vous voyez ce qu'il reste, ce qui s'épuise et ce qu'il faut commander. En développement.",
+    "points": [
+     "Liste par catégories : spiritueux, vin, bière, softs, eau, mixers",
+     "Comptage rapide depuis le téléphone",
+     "Alertes de stock bas et liste de commande prête pour les fournisseurs",
+     "Rapport mensuel : consommation, pertes et valeur du stock"
+    ],
+    "forWho": [
+     "Bars et bars à cocktails",
+     "Restaurants et pizzerias",
+     "Hôtels avec bar",
+     "Beach clubs et lieux d'événements"
+    ],
+    "slug": "stock",
+    "number": "07"
+   },
+   {
+    "number": "08",
     "name": "KADEX Pro",
     "label": "TOUT CLÉ EN MAIN",
     "tagline": "Menu, Maps et site web en un seul pack",
@@ -1542,7 +1674,8 @@ export const translations: Record<string, any> = {
      "Carta con fotos, precios y alérgenos",
      "Código QR para mesas, comida para llevar y folletos",
      "El pedido llega como mensaje de WhatsApp listo",
-     "Italiano e inglés, precios fáciles de actualizar"
+     "Italiano e inglés, precios fáciles de actualizar",
+     "Menús de grupo para eventos: paquetes listos y calculadora de invitados (en desarrollo)"
     ],
     "forWho": [
      "Pizzerías y locales de comida para llevar",
@@ -1672,7 +1805,28 @@ export const translations: Record<string, any> = {
     "soon": true
    },
    {
-    "number": "07",
+    "name": "KADEX Stock",
+    "soon": true,
+    "label": "STOCK E INVENTARIO",
+    "tagline": "Sabe exactamente qué queda en tu bar y en el almacén",
+    "description": "Control de stock para bares y restaurantes: botellas, agua, refrescos y todo lo que hay en tu almacén. Ves qué queda, qué se acaba y qué pedir. En desarrollo.",
+    "points": [
+     "Lista por categorías: licores, vino, cerveza, refrescos, agua, mezcladores",
+     "Recuento rápido desde el móvil",
+     "Avisos de stock bajo y lista de pedido lista para proveedores",
+     "Informe mensual: consumo, pérdidas y valor del stock"
+    ],
+    "forWho": [
+     "Bares y coctelerías",
+     "Restaurantes y pizzerías",
+     "Hoteles con bar",
+     "Beach clubs y locales de eventos"
+    ],
+    "slug": "stock",
+    "number": "07"
+   },
+   {
+    "number": "08",
     "name": "KADEX Pro",
     "label": "TODO LLAVE EN MANO",
     "tagline": "Menú, Maps y web en un solo paquete",
@@ -1792,7 +1946,8 @@ export const translations: Record<string, any> = {
      "Menu com fotos, preços e alergénios",
      "Código QR para mesas, takeaway e folhetos",
      "O pedido chega como mensagem de WhatsApp pronta",
-     "Italiano e inglês, preços fáceis de atualizar"
+     "Italiano e inglês, preços fáceis de atualizar",
+     "Menus de grupo para eventos: pacotes prontos e calculadora de convidados (em desenvolvimento)"
     ],
     "forWho": [
      "Pizzarias e locais de takeaway",
@@ -1922,7 +2077,28 @@ export const translations: Record<string, any> = {
     "soon": true
    },
    {
-    "number": "07",
+    "name": "KADEX Stock",
+    "soon": true,
+    "label": "STOCK E INVENTÁRIO",
+    "tagline": "Saiba exatamente o que resta no bar e na despensa",
+    "description": "Gestão de stock para bares e restaurantes: garrafas, água, refrigerantes e tudo o que há na despensa. Vê o que resta, o que está a acabar e o que encomendar. Em desenvolvimento.",
+    "points": [
+     "Lista por categorias: destilados, vinho, cerveja, refrigerantes, água, mixers",
+     "Contagem rápida pelo telemóvel",
+     "Alertas de stock baixo e lista de encomenda pronta para fornecedores",
+     "Relatório mensal: consumo, perdas e valor do stock"
+    ],
+    "forWho": [
+     "Bares e cocktail bars",
+     "Restaurantes e pizzarias",
+     "Hotéis com bar",
+     "Beach clubs e espaços de eventos"
+    ],
+    "slug": "stock",
+    "number": "07"
+   },
+   {
+    "number": "08",
     "name": "KADEX Pro",
     "label": "TUDO CHAVE NA MÃO",
     "tagline": "Menu, Maps e site num só pacote",
@@ -2042,7 +2218,8 @@ export const translations: Record<string, any> = {
      "Menu met foto's, prijzen en allergenen",
      "QR-code voor tafels, afhaal en flyers",
      "Bestelling komt als kant-en-klaar WhatsApp-bericht binnen",
-     "Italiaans en Engels, prijzen eenvoudig aan te passen"
+     "Italiaans en Engels, prijzen eenvoudig aan te passen",
+     "Groepsmenu's voor evenementen: kant-en-klare pakketten en gastenrekenmachine (in ontwikkeling)"
     ],
     "forWho": [
      "Pizzeria's en afhaalzaken",
@@ -2172,7 +2349,28 @@ export const translations: Record<string, any> = {
     "soon": true
    },
    {
-    "number": "07",
+    "name": "KADEX Stock",
+    "soon": true,
+    "label": "VOORRAAD & INVENTARIS",
+    "tagline": "Weet precies wat er nog in je bar en magazijn ligt",
+    "description": "Voorraadbeheer voor bars en restaurants: flessen, water, mixers en alles wat je in je magazijn hebt. Je ziet wat er over is, wat opraakt en wat je moet bestellen. In ontwikkeling.",
+    "points": [
+     "Lijst per categorie: sterke drank, wijn, bier, frisdrank, water, mixers",
+     "Snel tellen met je telefoon",
+     "Waarschuwing bij lage voorraad en een kant-en-klare bestellijst voor leveranciers",
+     "Maandrapport: verbruik, verlies en voorraadwaarde"
+    ],
+    "forWho": [
+     "Bars en cocktailbars",
+     "Restaurants en pizzeria's",
+     "Hotels met een bar",
+     "Beachclubs en evenementenlocaties"
+    ],
+    "slug": "stock",
+    "number": "07"
+   },
+   {
+    "number": "08",
     "name": "KADEX Pro",
     "label": "ALLES VOOR JE GEREGELD",
     "tagline": "Menu, Maps en website in één pakket",
@@ -2292,7 +2490,8 @@ export const translations: Record<string, any> = {
      "带照片、价格和过敏原的菜单",
      "适用于桌台、外卖和传单的二维码",
      "订单以现成的 WhatsApp 消息送达",
-     "意大利语和英语，价格易于更新"
+     "意大利语和英语，价格易于更新",
+     "活动团体菜单：现成套餐和宾客人数计算器（开发中）"
     ],
     "forWho": [
      "披萨店和外卖店",
@@ -2422,7 +2621,28 @@ export const translations: Record<string, any> = {
     "soon": true
    },
    {
-    "number": "07",
+    "name": "KADEX Stock",
+    "soon": true,
+    "label": "库存与盘点",
+    "tagline": "随时清楚吧台和库房还剩什么",
+    "description": "面向酒吧和餐厅的库存管理：瓶装酒、水、调酒配料以及库房里的一切。一眼看到剩余、即将用完的和需要订购的。开发中。",
+    "points": [
+     "按类别列表：烈酒、葡萄酒、啤酒、软饮、水、调酒配料",
+     "用手机快速盘点",
+     "低库存提醒及面向供应商的现成订货清单",
+     "月度报告：消耗、损耗和库存价值"
+    ],
+    "forWho": [
+     "酒吧和鸡尾酒吧",
+     "餐厅和披萨店",
+     "带酒吧的酒店",
+     "海滩俱乐部和活动场地"
+    ],
+    "slug": "stock",
+    "number": "07"
+   },
+   {
+    "number": "08",
     "name": "KADEX Pro",
     "label": "全程代办",
     "tagline": "菜单、Maps 和网站，一个套餐搞定",
@@ -2542,7 +2762,8 @@ export const translations: Record<string, any> = {
      "قائمة بالصور والأسعار ومسببات الحساسية",
      "رمز QR للطاولات والطلبات الخارجية والمنشورات",
      "يصل الطلب كرسالة واتساب جاهزة",
-     "الإيطالية والإنجليزية، وتحديث الأسعار سهل"
+     "الإيطالية والإنجليزية، وتحديث الأسعار سهل",
+     "قوائم جماعية للمناسبات: باقات جاهزة وحاسبة للضيوف (قيد التطوير)"
     ],
     "forWho": [
      "البيتزريات ومحلات الطلبات الخارجية",
@@ -2672,7 +2893,28 @@ export const translations: Record<string, any> = {
     "soon": true
    },
    {
-    "number": "07",
+    "name": "KADEX Stock",
+    "soon": true,
+    "label": "المخزون والجرد",
+    "tagline": "اعرف بالضبط ما تبقى في البار والمخزن",
+    "description": "إدارة المخزون للبارات والمطاعم: الزجاجات والمياه والمشروبات المخففة وكل ما في مخزنك. ترى ما تبقى وما يوشك على النفاد وما يجب طلبه. قيد التطوير.",
+    "points": [
+     "قائمة حسب الفئات: المشروبات الروحية والنبيذ والبيرة والمشروبات الغازية والمياه والمخففات",
+     "جرد سريع من الهاتف",
+     "تنبيهات انخفاض المخزون وقائمة طلب جاهزة للموردين",
+     "تقرير شهري: الاستهلاك والفاقد وقيمة المخزون"
+    ],
+    "forWho": [
+     "البارات وبارات الكوكتيل",
+     "المطاعم والبيتزريات",
+     "الفنادق التي فيها بار",
+     "نوادي الشاطئ وأماكن المناسبات"
+    ],
+    "slug": "stock",
+    "number": "07"
+   },
+   {
+    "number": "08",
     "name": "KADEX Pro",
     "label": "كل شيء جاهز لك",
     "tagline": "القائمة والخرائط والموقع في باقة واحدة",
@@ -2792,7 +3034,8 @@ export const translations: Record<string, any> = {
      "写真・価格・アレルゲン付きメニュー",
      "テーブル、テイクアウト、チラシ用の QR コード",
      "注文は完成した WhatsApp メッセージで届く",
-     "イタリア語と英語、価格の更新も簡単"
+     "イタリア語と英語、価格の更新も簡単",
+     "イベント向けグループメニュー：すぐ使えるパッケージとゲスト人数計算（開発中）"
     ],
     "forWho": [
      "ピザ店・テイクアウト店",
@@ -2922,7 +3165,28 @@ export const translations: Record<string, any> = {
     "soon": true
    },
    {
-    "number": "07",
+    "name": "KADEX Stock",
+    "soon": true,
+    "label": "在庫・棚卸し",
+    "tagline": "バーと倉庫に何が残っているかを正確に把握",
+    "description": "バーやレストランのための在庫管理。ボトル、水、割り材など倉庫にあるすべてを管理します。残量、不足しそうなもの、発注すべきものが分かります。開発中。",
+    "points": [
+     "カテゴリ別リスト：スピリッツ、ワイン、ビール、ソフトドリンク、水、割り材",
+     "スマホでのかんたん棚卸し",
+     "在庫僅少アラートと仕入先向けの発注リスト",
+     "月次レポート：消費量、ロス、在庫金額"
+    ],
+    "forWho": [
+     "バー・カクテルバー",
+     "レストラン・ピザ店",
+     "バー併設のホテル",
+     "ビーチクラブ・イベント会場"
+    ],
+    "slug": "stock",
+    "number": "07"
+   },
+   {
+    "number": "08",
     "name": "KADEX Pro",
     "label": "まるごとお任せ",
     "tagline": "メニュー、マップ、サイトをひとつのパッケージで",
@@ -3005,4 +3269,5 @@ export const translations: Record<string, any> = {
 
 
 
-export const productSlugs = ["menu", "reply", "maps", "social", "site", "shifts", "pro"];
+
+export const productSlugs = ["menu", "reply", "maps", "social", "site", "shifts", "stock", "pro"];
