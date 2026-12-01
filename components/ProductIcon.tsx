@@ -50,6 +50,15 @@ const marks: Record<string, React.ReactNode> = {
       <path d="M15 27h18l-3-3M33 33H15l3 3" />
     </>
   ),
+  // стіл із гостями та ціною
+  group: (
+    <>
+      <circle cx="24" cy="20" r="6" />
+      <circle cx="11" cy="26" r="3.5" />
+      <circle cx="37" cy="26" r="3.5" />
+      <path d="M8 40h32M14 34h20" />
+    </>
+  ),
   // ящики на складі
   stock: (
     <>

@@ -42,8 +42,7 @@ export const translations: Record<string, any> = {
      "Menu with photos, prices and allergens",
      "QR code for tables, takeaway and flyers",
      "Orders arrive as a ready WhatsApp message",
-     "Italian and English, prices easy to update",
-     "Group menus for events: ready packages and a guest calculator (in development)"
+     "Italian and English, prices easy to update"
     ],
     "pricing": "From €150 one-off setup · Hosting & updates from €15/month",
     "cta": {
@@ -59,7 +58,28 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "02",
+    "name": "KADEX Group Menu",
+    "soon": true,
+    "label": "GROUP MENUS FOR EVENTS",
+    "tagline": "Ready-made group menus for birthdays, weddings and corporate events",
+    "description": "You list the dishes you offer to groups, and KADEX builds four ready group menus. The host of the event picks the one that suits them and sees the price for their number of guests right away. In development.",
+    "points": [
+     "Four menus generated from your dishes: Economy, Classic, Premium and Vegetarian",
+     "Price calculator by number of guests, with child rates and optional drinks",
+     "Request sent to your WhatsApp with date, guests and chosen menu",
+     "Printable version to hand to the customer"
+    ],
+    "forWho": [
+     "Restaurants and agritourism venues",
+     "Pizzerias with a party room",
+     "Banquet halls and event venues",
+     "Hotels hosting weddings and corporate dinners"
+    ],
+    "slug": "group",
+    "number": "02"
+   },
+   {
+    "number": "03",
     "name": "KADEX Reply",
     "soon": true,
     "label": "INSTAGRAM AUTO-REPLIES",
@@ -80,7 +100,7 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "03",
+    "number": "04",
     "name": "KADEX Maps",
     "label": "GOOGLE BUSINESS PROFILE",
     "tagline": "Be found on Google Maps",
@@ -104,7 +124,7 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "04",
+    "number": "05",
     "name": "KADEX Social",
     "label": "SOCIAL MEDIA MANAGEMENT",
     "tagline": "We run your Instagram and Facebook",
@@ -128,7 +148,7 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "05",
+    "number": "06",
     "name": "KADEX Site",
     "label": "WEBSITE FOR YOUR BUSINESS",
     "tagline": "A simple website that works on phones",
@@ -152,7 +172,7 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "06",
+    "number": "07",
     "name": "KADEX Shifts",
     "soon": true,
     "label": "STAFF SCHEDULES",
@@ -191,10 +211,10 @@ export const translations: Record<string, any> = {
      "Beach clubs and event venues"
     ],
     "slug": "stock",
-    "number": "07"
+    "number": "08"
    },
    {
-    "number": "08",
+    "number": "09",
     "name": "KADEX Pro",
     "label": "EVERYTHING DONE FOR YOU",
     "tagline": "Menu, Maps and website in one package",
@@ -314,8 +334,7 @@ export const translations: Record<string, any> = {
      "Меню з фото, цінами й алергенами",
      "QR-код для столиків, винесення й флаєрів",
      "Замовлення приходить готовим повідомленням у WhatsApp",
-     "Італійською та англійською, ціни легко оновити",
-     "Групові меню для заходів: готові пакети й калькулятор гостей (у розробці)"
+     "Італійською та англійською, ціни легко оновити"
     ],
     "pricing": "Від €150 разово за запуск · Хостинг і оновлення від €15/міс",
     "cta": {
@@ -331,7 +350,28 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "02",
+    "name": "KADEX Group Menu",
+    "soon": true,
+    "label": "ГРУПОВІ МЕНЮ ДЛЯ ЗАХОДІВ",
+    "tagline": "Готові групові меню для днів народження, весіль і корпоративів",
+    "description": "Ви вписуєте страви, які пропонуєте групам, а KADEX складає чотири готові групові меню. Той, хто замовляє захід, обирає підходящий варіант і одразу бачить ціну на свою кількість гостей. У розробці.",
+    "points": [
+     "Чотири меню зі ваших страв: Економ, Класичне, Преміум і Вегетаріанське",
+     "Калькулятор ціни за кількістю гостей, з дитячим тарифом і напоями за бажанням",
+     "Запит приходить у ваш WhatsApp із датою, гостями й обраним меню",
+     "Версія для друку, яку можна віддати клієнту"
+    ],
+    "forWho": [
+     "Ресторани й агротуризми",
+     "Піцерії із залом для святкувань",
+     "Банкетні зали та майданчики для заходів",
+     "Готелі, що приймають весілля й корпоративи"
+    ],
+    "slug": "group",
+    "number": "02"
+   },
+   {
+    "number": "03",
     "name": "KADEX Reply",
     "soon": true,
     "label": "АВТОВІДПОВІДІ В INSTAGRAM",
@@ -352,7 +392,7 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "03",
+    "number": "04",
     "name": "KADEX Maps",
     "label": "GOOGLE-ПРОФІЛЬ БІЗНЕСУ",
     "tagline": "Щоб вас знаходили на Google Maps",
@@ -376,7 +416,7 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "04",
+    "number": "05",
     "name": "KADEX Social",
     "label": "ВЕДЕННЯ СОЦМЕРЕЖ",
     "tagline": "Ведемо ваші Instagram і Facebook",
@@ -400,7 +440,7 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "05",
+    "number": "06",
     "name": "KADEX Site",
     "label": "САЙТ ДЛЯ БІЗНЕСУ",
     "tagline": "Простий сайт, що добре працює на телефоні",
@@ -424,7 +464,7 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "06",
+    "number": "07",
     "name": "KADEX Shifts",
     "soon": true,
     "label": "ГРАФІКИ ПЕРСОНАЛУ",
@@ -463,10 +503,10 @@ export const translations: Record<string, any> = {
      "Пляжні клуби й майданчики для заходів"
     ],
     "slug": "stock",
-    "number": "07"
+    "number": "08"
    },
    {
-    "number": "08",
+    "number": "09",
     "name": "KADEX Pro",
     "label": "УСЕ ПІД КЛЮЧ",
     "tagline": "Меню, Maps і сайт в одному пакеті",
@@ -586,8 +626,7 @@ export const translations: Record<string, any> = {
      "Menu con foto, prezzi e allergeni",
      "QR code per tavoli, asporto e volantini",
      "Gli ordini arrivano come messaggio WhatsApp già pronto",
-     "In italiano e inglese, prezzi facili da aggiornare",
-     "Menu di gruppo per eventi: pacchetti pronti e calcolatore ospiti (in sviluppo)"
+     "In italiano e inglese, prezzi facili da aggiornare"
     ],
     "pricing": "Da 150 € una tantum per l'attivazione · Hosting e aggiornamenti da 15 €/mese",
     "cta": {
@@ -603,7 +642,28 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "02",
+    "name": "KADEX Group Menu",
+    "soon": true,
+    "label": "MENU DI GRUPPO PER EVENTI",
+    "tagline": "Menu di gruppo pronti per compleanni, matrimoni e cene aziendali",
+    "description": "Tu indichi i piatti che proponi ai gruppi e KADEX prepara quattro menu di gruppo pronti. Chi organizza l'evento sceglie quello più adatto e vede subito il prezzo per il suo numero di ospiti. In sviluppo.",
+    "points": [
+     "Quattro menu creati dai tuoi piatti: Economico, Classico, Premium e Vegetariano",
+     "Calcolatore del prezzo in base al numero di ospiti, con tariffa bambini e bevande facoltative",
+     "Richiesta inviata sul tuo WhatsApp con data, ospiti e menu scelto",
+     "Versione stampabile da consegnare al cliente"
+    ],
+    "forWho": [
+     "Ristoranti e agriturismi",
+     "Pizzerie con sala per feste",
+     "Sale banchetti e location per eventi",
+     "Hotel che ospitano matrimoni e cene aziendali"
+    ],
+    "slug": "group",
+    "number": "02"
+   },
+   {
+    "number": "03",
     "name": "KADEX Reply",
     "soon": true,
     "label": "RISPOSTE AUTOMATICHE SU INSTAGRAM",
@@ -624,7 +684,7 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "03",
+    "number": "04",
     "name": "KADEX Maps",
     "label": "PROFILO GOOGLE DELL'ATTIVITÀ",
     "tagline": "Fatti trovare su Google Maps",
@@ -648,7 +708,7 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "04",
+    "number": "05",
     "name": "KADEX Social",
     "label": "GESTIONE DEI SOCIAL",
     "tagline": "Gestiamo il tuo Instagram e Facebook",
@@ -672,7 +732,7 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "05",
+    "number": "06",
     "name": "KADEX Site",
     "label": "SITO PER LA TUA ATTIVITÀ",
     "tagline": "Un sito semplice che funziona da telefono",
@@ -696,7 +756,7 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "06",
+    "number": "07",
     "name": "KADEX Shifts",
     "soon": true,
     "label": "TURNI DEL PERSONALE",
@@ -735,10 +795,10 @@ export const translations: Record<string, any> = {
      "Lidi e location per eventi"
     ],
     "slug": "stock",
-    "number": "07"
+    "number": "08"
    },
    {
-    "number": "08",
+    "number": "09",
     "name": "KADEX Pro",
     "label": "TUTTO CHIAVI IN MANO",
     "tagline": "Menu, Maps e sito in un unico pacchetto",
@@ -858,8 +918,7 @@ export const translations: Record<string, any> = {
      "Menu ze zdjęciami, cenami i alergenami",
      "Kod QR na stoliki, na wynos i na ulotki",
      "Zamówienia przychodzą jako gotowa wiadomość WhatsApp",
-     "Po włosku i angielsku, łatwa zmiana cen",
-     "Menu grupowe na imprezy: gotowe pakiety i kalkulator gości (w przygotowaniu)"
+     "Po włosku i angielsku, łatwa zmiana cen"
     ],
     "pricing": "Od 150 € jednorazowo za uruchomienie · Hosting i aktualizacje od 15 €/miesiąc",
     "cta": {
@@ -875,7 +934,28 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "02",
+    "name": "KADEX Group Menu",
+    "soon": true,
+    "label": "MENU GRUPOWE NA IMPREZY",
+    "tagline": "Gotowe menu grupowe na urodziny, wesela i imprezy firmowe",
+    "description": "Wpisujesz dania, które oferujesz grupom, a KADEX układa cztery gotowe menu grupowe. Organizator imprezy wybiera pasujące i od razu widzi cenę dla swojej liczby gości. W przygotowaniu.",
+    "points": [
+     "Cztery menu z Twoich dań: Ekonomiczne, Klasyczne, Premium i Wegetariańskie",
+     "Kalkulator ceny według liczby gości, z taryfą dla dzieci i napojami opcjonalnie",
+     "Zapytanie trafia na Twój WhatsApp z datą, liczbą gości i wybranym menu",
+     "Wersja do druku dla klienta"
+    ],
+    "forWho": [
+     "Restauracje i agroturystyki",
+     "Pizzerie z salą na przyjęcia",
+     "Sale bankietowe i lokale na imprezy",
+     "Hotele organizujące wesela i kolacje firmowe"
+    ],
+    "slug": "group",
+    "number": "02"
+   },
+   {
+    "number": "03",
     "name": "KADEX Reply",
     "soon": true,
     "label": "AUTOODPOWIEDZI NA INSTAGRAMIE",
@@ -896,7 +976,7 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "03",
+    "number": "04",
     "name": "KADEX Maps",
     "label": "PROFIL FIRMY W GOOGLE",
     "tagline": "Bądź widoczny w Google Maps",
@@ -920,7 +1000,7 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "04",
+    "number": "05",
     "name": "KADEX Social",
     "label": "PROWADZENIE SOCIAL MEDIÓW",
     "tagline": "Prowadzimy Twój Instagram i Facebook",
@@ -944,7 +1024,7 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "05",
+    "number": "06",
     "name": "KADEX Site",
     "label": "STRONA DLA TWOJEJ FIRMY",
     "tagline": "Prosta strona, która działa na telefonie",
@@ -968,7 +1048,7 @@ export const translations: Record<string, any> = {
     ]
    },
    {
-    "number": "06",
+    "number": "07",
     "name": "KADEX Shifts",
     "soon": true,
     "label": "GRAFIKI PRACOWNIKÓW",
@@ -1007,10 +1087,10 @@ export const translations: Record<string, any> = {
      "Beach cluby i lokale na imprezy"
     ],
     "slug": "stock",
-    "number": "07"
+    "number": "08"
    },
    {
-    "number": "08",
+    "number": "09",
     "name": "KADEX Pro",
     "label": "WSZYSTKO POD KLUCZ",
     "tagline": "Menu, Maps i strona w jednym pakiecie",
@@ -1130,8 +1210,7 @@ export const translations: Record<string, any> = {
      "Karte mit Fotos, Preisen und Allergenen",
      "QR-Code für Tische, Takeaway und Flyer",
      "Bestellung als fertige WhatsApp-Nachricht",
-     "Italienisch und Englisch, Preise leicht änderbar",
-     "Gruppenmenüs für Veranstaltungen: fertige Pakete und Gästerechner (in Entwicklung)"
+     "Italienisch und Englisch, Preise leicht änderbar"
     ],
     "forWho": [
      "Pizzerien und Takeaway-Lokale",
@@ -1147,7 +1226,28 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "02",
+    "name": "KADEX Group Menu",
+    "soon": true,
+    "label": "GRUPPENMENÜS FÜR VERANSTALTUNGEN",
+    "tagline": "Fertige Gruppenmenüs für Geburtstage, Hochzeiten und Firmenfeiern",
+    "description": "Sie tragen die Gerichte ein, die Sie Gruppen anbieten, und KADEX erstellt vier fertige Gruppenmenüs. Die Veranstalter wählen das passende aus und sehen sofort den Preis für ihre Gästezahl. In Entwicklung.",
+    "points": [
+     "Vier Menüs aus Ihren Gerichten: Economy, Klassisch, Premium und Vegetarisch",
+     "Preisrechner nach Gästezahl, mit Kinderpreis und optionalen Getränken",
+     "Anfrage kommt mit Datum, Gästezahl und gewähltem Menü auf Ihr WhatsApp",
+     "Druckversion für den Kunden"
+    ],
+    "forWho": [
+     "Restaurants und Agriturismo-Betriebe",
+     "Pizzerien mit Gesellschaftsraum",
+     "Festsäle und Eventlocations",
+     "Hotels mit Hochzeiten und Firmenessen"
+    ],
+    "slug": "group",
+    "number": "02"
+   },
+   {
+    "number": "03",
     "name": "KADEX Reply",
     "label": "INSTAGRAM-AUTOANTWORTEN",
     "tagline": "Instagram-Autoantworten für Ihr Unternehmen",
@@ -1168,7 +1268,7 @@ export const translations: Record<string, any> = {
     "soon": true
    },
    {
-    "number": "03",
+    "number": "04",
     "name": "KADEX Maps",
     "label": "GOOGLE-UNTERNEHMENSPROFIL",
     "tagline": "Auf Google Maps gefunden werden",
@@ -1192,7 +1292,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "04",
+    "number": "05",
     "name": "KADEX Social",
     "label": "SOCIAL-MEDIA-BETREUUNG",
     "tagline": "Wir betreuen Ihr Instagram und Facebook",
@@ -1216,7 +1316,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "05",
+    "number": "06",
     "name": "KADEX Site",
     "label": "WEBSITE FÜR IHR UNTERNEHMEN",
     "tagline": "Eine einfache Website, die auf dem Handy funktioniert",
@@ -1240,7 +1340,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "06",
+    "number": "07",
     "name": "KADEX Shifts",
     "label": "DIENSTPLÄNE",
     "tagline": "Dienstpläne und Schichttausch",
@@ -1279,10 +1379,10 @@ export const translations: Record<string, any> = {
      "Beach Clubs und Eventlocations"
     ],
     "slug": "stock",
-    "number": "07"
+    "number": "08"
    },
    {
-    "number": "08",
+    "number": "09",
     "name": "KADEX Pro",
     "label": "ALLES AUS EINER HAND",
     "tagline": "Menü, Maps und Website in einem Paket",
@@ -1402,8 +1502,7 @@ export const translations: Record<string, any> = {
      "Menu avec photos, prix et allergènes",
      "QR code pour les tables, la vente à emporter et les flyers",
      "Commande reçue en message WhatsApp prêt à l'emploi",
-     "Italien et anglais, prix faciles à modifier",
-     "Menus de groupe pour événements : forfaits prêts et calculateur d'invités (en développement)"
+     "Italien et anglais, prix faciles à modifier"
     ],
     "forWho": [
      "Pizzerias et établissements à emporter",
@@ -1419,7 +1518,28 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "02",
+    "name": "KADEX Group Menu",
+    "soon": true,
+    "label": "MENUS DE GROUPE POUR ÉVÉNEMENTS",
+    "tagline": "Menus de groupe prêts pour anniversaires, mariages et repas d'entreprise",
+    "description": "Vous saisissez les plats que vous proposez aux groupes, et KADEX compose quatre menus de groupe prêts à l'emploi. L'organisateur choisit celui qui lui convient et voit tout de suite le prix pour son nombre d'invités. En développement.",
+    "points": [
+     "Quatre menus créés à partir de vos plats : Économique, Classique, Premium et Végétarien",
+     "Calculateur de prix selon le nombre d'invités, avec tarif enfant et boissons en option",
+     "Demande envoyée sur votre WhatsApp avec date, invités et menu choisi",
+     "Version imprimable à remettre au client"
+    ],
+    "forWho": [
+     "Restaurants et agritourismes",
+     "Pizzerias avec salle de fête",
+     "Salles de banquet et lieux d'événements",
+     "Hôtels qui accueillent mariages et repas d'entreprise"
+    ],
+    "slug": "group",
+    "number": "02"
+   },
+   {
+    "number": "03",
     "name": "KADEX Reply",
     "label": "RÉPONSES AUTOMATIQUES INSTAGRAM",
     "tagline": "Réponses automatiques Instagram pour votre entreprise",
@@ -1440,7 +1560,7 @@ export const translations: Record<string, any> = {
     "soon": true
    },
    {
-    "number": "03",
+    "number": "04",
     "name": "KADEX Maps",
     "label": "PROFIL GOOGLE DE L'ENTREPRISE",
     "tagline": "Soyez trouvé sur Google Maps",
@@ -1464,7 +1584,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "04",
+    "number": "05",
     "name": "KADEX Social",
     "label": "GESTION DES RÉSEAUX SOCIAUX",
     "tagline": "Nous gérons votre Instagram et Facebook",
@@ -1488,7 +1608,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "05",
+    "number": "06",
     "name": "KADEX Site",
     "label": "SITE WEB POUR VOTRE ENTREPRISE",
     "tagline": "Un site simple qui fonctionne sur mobile",
@@ -1512,7 +1632,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "06",
+    "number": "07",
     "name": "KADEX Shifts",
     "label": "PLANNINGS DU PERSONNEL",
     "tagline": "Plannings du personnel et échanges de postes",
@@ -1551,10 +1671,10 @@ export const translations: Record<string, any> = {
      "Beach clubs et lieux d'événements"
     ],
     "slug": "stock",
-    "number": "07"
+    "number": "08"
    },
    {
-    "number": "08",
+    "number": "09",
     "name": "KADEX Pro",
     "label": "TOUT CLÉ EN MAIN",
     "tagline": "Menu, Maps et site web en un seul pack",
@@ -1674,8 +1794,7 @@ export const translations: Record<string, any> = {
      "Carta con fotos, precios y alérgenos",
      "Código QR para mesas, comida para llevar y folletos",
      "El pedido llega como mensaje de WhatsApp listo",
-     "Italiano e inglés, precios fáciles de actualizar",
-     "Menús de grupo para eventos: paquetes listos y calculadora de invitados (en desarrollo)"
+     "Italiano e inglés, precios fáciles de actualizar"
     ],
     "forWho": [
      "Pizzerías y locales de comida para llevar",
@@ -1691,7 +1810,28 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "02",
+    "name": "KADEX Group Menu",
+    "soon": true,
+    "label": "MENÚS DE GRUPO PARA EVENTOS",
+    "tagline": "Menús de grupo listos para cumpleaños, bodas y eventos de empresa",
+    "description": "Tú indicas los platos que ofreces a grupos y KADEX crea cuatro menús de grupo listos. Quien organiza el evento elige el que le conviene y ve al instante el precio para su número de invitados. En desarrollo.",
+    "points": [
+     "Cuatro menús creados con tus platos: Económico, Clásico, Premium y Vegetariano",
+     "Calculadora de precio según el número de invitados, con tarifa infantil y bebidas opcionales",
+     "La solicitud llega a tu WhatsApp con fecha, invitados y menú elegido",
+     "Versión imprimible para entregar al cliente"
+    ],
+    "forWho": [
+     "Restaurantes y agroturismos",
+     "Pizzerías con salón para fiestas",
+     "Salones de banquetes y locales de eventos",
+     "Hoteles que organizan bodas y cenas de empresa"
+    ],
+    "slug": "group",
+    "number": "02"
+   },
+   {
+    "number": "03",
     "name": "KADEX Reply",
     "label": "RESPUESTAS AUTOMÁTICAS EN INSTAGRAM",
     "tagline": "Respuestas automáticas en Instagram para tu negocio",
@@ -1712,7 +1852,7 @@ export const translations: Record<string, any> = {
     "soon": true
    },
    {
-    "number": "03",
+    "number": "04",
     "name": "KADEX Maps",
     "label": "PERFIL DE GOOGLE DEL NEGOCIO",
     "tagline": "Que te encuentren en Google Maps",
@@ -1736,7 +1876,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "04",
+    "number": "05",
     "name": "KADEX Social",
     "label": "GESTIÓN DE REDES SOCIALES",
     "tagline": "Gestionamos tu Instagram y Facebook",
@@ -1760,7 +1900,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "05",
+    "number": "06",
     "name": "KADEX Site",
     "label": "WEB PARA TU NEGOCIO",
     "tagline": "Una web sencilla que funciona en el móvil",
@@ -1784,7 +1924,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "06",
+    "number": "07",
     "name": "KADEX Shifts",
     "label": "TURNOS DEL PERSONAL",
     "tagline": "Turnos del personal y cambios de turno",
@@ -1823,10 +1963,10 @@ export const translations: Record<string, any> = {
      "Beach clubs y locales de eventos"
     ],
     "slug": "stock",
-    "number": "07"
+    "number": "08"
    },
    {
-    "number": "08",
+    "number": "09",
     "name": "KADEX Pro",
     "label": "TODO LLAVE EN MANO",
     "tagline": "Menú, Maps y web en un solo paquete",
@@ -1946,8 +2086,7 @@ export const translations: Record<string, any> = {
      "Menu com fotos, preços e alergénios",
      "Código QR para mesas, takeaway e folhetos",
      "O pedido chega como mensagem de WhatsApp pronta",
-     "Italiano e inglês, preços fáceis de atualizar",
-     "Menus de grupo para eventos: pacotes prontos e calculadora de convidados (em desenvolvimento)"
+     "Italiano e inglês, preços fáceis de atualizar"
     ],
     "forWho": [
      "Pizzarias e locais de takeaway",
@@ -1963,7 +2102,28 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "02",
+    "name": "KADEX Group Menu",
+    "soon": true,
+    "label": "MENUS DE GRUPO PARA EVENTOS",
+    "tagline": "Menus de grupo prontos para aniversários, casamentos e jantares de empresa",
+    "description": "Indica os pratos que oferece a grupos e a KADEX cria quatro menus de grupo prontos. Quem organiza o evento escolhe o que lhe convém e vê logo o preço para o seu número de convidados. Em desenvolvimento.",
+    "points": [
+     "Quatro menus criados com os seus pratos: Económico, Clássico, Premium e Vegetariano",
+     "Calculadora de preço por número de convidados, com tarifa infantil e bebidas opcionais",
+     "O pedido chega ao seu WhatsApp com data, convidados e menu escolhido",
+     "Versão para imprimir e entregar ao cliente"
+    ],
+    "forWho": [
+     "Restaurantes e turismo rural",
+     "Pizzarias com sala para festas",
+     "Salões de banquetes e espaços de eventos",
+     "Hotéis que recebem casamentos e jantares de empresa"
+    ],
+    "slug": "group",
+    "number": "02"
+   },
+   {
+    "number": "03",
     "name": "KADEX Reply",
     "label": "RESPOSTAS AUTOMÁTICAS NO INSTAGRAM",
     "tagline": "Respostas automáticas no Instagram para o seu negócio",
@@ -1984,7 +2144,7 @@ export const translations: Record<string, any> = {
     "soon": true
    },
    {
-    "number": "03",
+    "number": "04",
     "name": "KADEX Maps",
     "label": "PERFIL GOOGLE DO NEGÓCIO",
     "tagline": "Seja encontrado no Google Maps",
@@ -2008,7 +2168,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "04",
+    "number": "05",
     "name": "KADEX Social",
     "label": "GESTÃO DE REDES SOCIAIS",
     "tagline": "Gerimos o seu Instagram e Facebook",
@@ -2032,7 +2192,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "05",
+    "number": "06",
     "name": "KADEX Site",
     "label": "SITE PARA O SEU NEGÓCIO",
     "tagline": "Um site simples que funciona no telemóvel",
@@ -2056,7 +2216,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "06",
+    "number": "07",
     "name": "KADEX Shifts",
     "label": "ESCALAS DE PESSOAL",
     "tagline": "Escalas de pessoal e trocas de turno",
@@ -2095,10 +2255,10 @@ export const translations: Record<string, any> = {
      "Beach clubs e espaços de eventos"
     ],
     "slug": "stock",
-    "number": "07"
+    "number": "08"
    },
    {
-    "number": "08",
+    "number": "09",
     "name": "KADEX Pro",
     "label": "TUDO CHAVE NA MÃO",
     "tagline": "Menu, Maps e site num só pacote",
@@ -2218,8 +2378,7 @@ export const translations: Record<string, any> = {
      "Menu met foto's, prijzen en allergenen",
      "QR-code voor tafels, afhaal en flyers",
      "Bestelling komt als kant-en-klaar WhatsApp-bericht binnen",
-     "Italiaans en Engels, prijzen eenvoudig aan te passen",
-     "Groepsmenu's voor evenementen: kant-en-klare pakketten en gastenrekenmachine (in ontwikkeling)"
+     "Italiaans en Engels, prijzen eenvoudig aan te passen"
     ],
     "forWho": [
      "Pizzeria's en afhaalzaken",
@@ -2235,7 +2394,28 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "02",
+    "name": "KADEX Group Menu",
+    "soon": true,
+    "label": "GROEPSMENU'S VOOR EVENEMENTEN",
+    "tagline": "Kant-en-klare groepsmenu's voor verjaardagen, bruiloften en bedrijfsfeesten",
+    "description": "Jij geeft de gerechten op die je aan groepen aanbiedt en KADEX maakt vier kant-en-klare groepsmenu's. De organisator van het evenement kiest het passende menu en ziet meteen de prijs voor zijn aantal gasten. In ontwikkeling.",
+    "points": [
+     "Vier menu's uit jouw gerechten: Economy, Klassiek, Premium en Vegetarisch",
+     "Prijscalculator op aantal gasten, met kindertarief en optionele drankjes",
+     "Aanvraag komt op je WhatsApp met datum, gasten en gekozen menu",
+     "Printbare versie om aan de klant te geven"
+    ],
+    "forWho": [
+     "Restaurants en agriturismo's",
+     "Pizzeria's met feestzaal",
+     "Banketzalen en evenementenlocaties",
+     "Hotels met bruiloften en bedrijfsdiners"
+    ],
+    "slug": "group",
+    "number": "02"
+   },
+   {
+    "number": "03",
     "name": "KADEX Reply",
     "label": "INSTAGRAM-AUTOMATISCHE ANTWOORDEN",
     "tagline": "Automatische Instagram-antwoorden voor je bedrijf",
@@ -2256,7 +2436,7 @@ export const translations: Record<string, any> = {
     "soon": true
    },
    {
-    "number": "03",
+    "number": "04",
     "name": "KADEX Maps",
     "label": "GOOGLE BEDRIJFSPROFIEL",
     "tagline": "Word gevonden op Google Maps",
@@ -2280,7 +2460,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "04",
+    "number": "05",
     "name": "KADEX Social",
     "label": "SOCIAL MEDIA-BEHEER",
     "tagline": "Wij beheren je Instagram en Facebook",
@@ -2304,7 +2484,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "05",
+    "number": "06",
     "name": "KADEX Site",
     "label": "WEBSITE VOOR JE BEDRIJF",
     "tagline": "Een eenvoudige website die op de telefoon werkt",
@@ -2328,7 +2508,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "06",
+    "number": "07",
     "name": "KADEX Shifts",
     "label": "PERSONEELSROOSTERS",
     "tagline": "Personeelsroosters en dienstruil",
@@ -2367,10 +2547,10 @@ export const translations: Record<string, any> = {
      "Beachclubs en evenementenlocaties"
     ],
     "slug": "stock",
-    "number": "07"
+    "number": "08"
    },
    {
-    "number": "08",
+    "number": "09",
     "name": "KADEX Pro",
     "label": "ALLES VOOR JE GEREGELD",
     "tagline": "Menu, Maps en website in één pakket",
@@ -2490,8 +2670,7 @@ export const translations: Record<string, any> = {
      "带照片、价格和过敏原的菜单",
      "适用于桌台、外卖和传单的二维码",
      "订单以现成的 WhatsApp 消息送达",
-     "意大利语和英语，价格易于更新",
-     "活动团体菜单：现成套餐和宾客人数计算器（开发中）"
+     "意大利语和英语，价格易于更新"
     ],
     "forWho": [
      "披萨店和外卖店",
@@ -2507,7 +2686,28 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "02",
+    "name": "KADEX Group Menu",
+    "soon": true,
+    "label": "活动团体菜单",
+    "tagline": "适用于生日、婚礼和企业聚会的现成团体菜单",
+    "description": "您填写可提供给团体的菜品，KADEX 为您生成四套现成的团体菜单。活动主办者选择合适的一套，并立即看到按宾客人数计算的价格。开发中。",
+    "points": [
+     "根据您的菜品生成四套菜单：经济、经典、高级和素食",
+     "按宾客人数计价，含儿童价和可选饮品",
+     "询价直接发到您的 WhatsApp，含日期、人数和所选菜单",
+     "可打印版本，方便交给客户"
+    ],
+    "forWho": [
+     "餐厅和农家乐",
+     "带宴会厅的披萨店",
+     "宴会厅和活动场地",
+     "承办婚礼和企业聚餐的酒店"
+    ],
+    "slug": "group",
+    "number": "02"
+   },
+   {
+    "number": "03",
     "name": "KADEX Reply",
     "label": "INSTAGRAM 自动回复",
     "tagline": "为您的生意提供 Instagram 自动回复",
@@ -2528,7 +2728,7 @@ export const translations: Record<string, any> = {
     "soon": true
    },
    {
-    "number": "03",
+    "number": "04",
     "name": "KADEX Maps",
     "label": "GOOGLE 商家资料",
     "tagline": "让客户在 Google Maps 上找到您",
@@ -2552,7 +2752,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "04",
+    "number": "05",
     "name": "KADEX Social",
     "label": "社交媒体运营",
     "tagline": "我们为您运营 Instagram 和 Facebook",
@@ -2576,7 +2776,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "05",
+    "number": "06",
     "name": "KADEX Site",
     "label": "企业网站",
     "tagline": "一个手机上好用的简洁网站",
@@ -2600,7 +2800,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "06",
+    "number": "07",
     "name": "KADEX Shifts",
     "label": "员工排班",
     "tagline": "员工排班与换班",
@@ -2639,10 +2839,10 @@ export const translations: Record<string, any> = {
      "海滩俱乐部和活动场地"
     ],
     "slug": "stock",
-    "number": "07"
+    "number": "08"
    },
    {
-    "number": "08",
+    "number": "09",
     "name": "KADEX Pro",
     "label": "全程代办",
     "tagline": "菜单、Maps 和网站，一个套餐搞定",
@@ -2762,8 +2962,7 @@ export const translations: Record<string, any> = {
      "قائمة بالصور والأسعار ومسببات الحساسية",
      "رمز QR للطاولات والطلبات الخارجية والمنشورات",
      "يصل الطلب كرسالة واتساب جاهزة",
-     "الإيطالية والإنجليزية، وتحديث الأسعار سهل",
-     "قوائم جماعية للمناسبات: باقات جاهزة وحاسبة للضيوف (قيد التطوير)"
+     "الإيطالية والإنجليزية، وتحديث الأسعار سهل"
     ],
     "forWho": [
      "البيتزريات ومحلات الطلبات الخارجية",
@@ -2779,7 +2978,28 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "02",
+    "name": "KADEX Group Menu",
+    "soon": true,
+    "label": "قوائم جماعية للمناسبات",
+    "tagline": "قوائم جماعية جاهزة لأعياد الميلاد والأعراس وفعاليات الشركات",
+    "description": "تكتب الأطباق التي تقدمها للمجموعات، وتُعدّ KADEX أربع قوائم جماعية جاهزة. يختار منظّم المناسبة الأنسب له ويرى فورًا السعر حسب عدد ضيوفه. قيد التطوير.",
+    "points": [
+     "أربع قوائم من أطباقك: اقتصادية وكلاسيكية ومميزة ونباتية",
+     "حاسبة سعر حسب عدد الضيوف مع سعر الأطفال والمشروبات الاختيارية",
+     "يصل الطلب إلى واتساب الخاص بك مع التاريخ والضيوف والقائمة المختارة",
+     "نسخة قابلة للطباعة لتسليمها للعميل"
+    ],
+    "forWho": [
+     "المطاعم والمزارع السياحية",
+     "البيتزريات التي لديها قاعة حفلات",
+     "قاعات الولائم وأماكن المناسبات",
+     "الفنادق التي تستضيف الأعراس وعشاءات الشركات"
+    ],
+    "slug": "group",
+    "number": "02"
+   },
+   {
+    "number": "03",
     "name": "KADEX Reply",
     "label": "ردود تلقائية على إنستغرام",
     "tagline": "ردود تلقائية على إنستغرام لعملك",
@@ -2800,7 +3020,7 @@ export const translations: Record<string, any> = {
     "soon": true
    },
    {
-    "number": "03",
+    "number": "04",
     "name": "KADEX Maps",
     "label": "ملف النشاط على جوجل",
     "tagline": "لِيَجدك العملاء على خرائط جوجل",
@@ -2824,7 +3044,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "04",
+    "number": "05",
     "name": "KADEX Social",
     "label": "إدارة وسائل التواصل",
     "tagline": "ندير حساباتك على إنستغرام وفيسبوك",
@@ -2848,7 +3068,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "05",
+    "number": "06",
     "name": "KADEX Site",
     "label": "موقع لعملك",
     "tagline": "موقع بسيط يعمل جيدًا على الهاتف",
@@ -2872,7 +3092,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "06",
+    "number": "07",
     "name": "KADEX Shifts",
     "label": "جداول الموظفين",
     "tagline": "جداول الموظفين وتبديل المناوبات",
@@ -2911,10 +3131,10 @@ export const translations: Record<string, any> = {
      "نوادي الشاطئ وأماكن المناسبات"
     ],
     "slug": "stock",
-    "number": "07"
+    "number": "08"
    },
    {
-    "number": "08",
+    "number": "09",
     "name": "KADEX Pro",
     "label": "كل شيء جاهز لك",
     "tagline": "القائمة والخرائط والموقع في باقة واحدة",
@@ -3034,8 +3254,7 @@ export const translations: Record<string, any> = {
      "写真・価格・アレルゲン付きメニュー",
      "テーブル、テイクアウト、チラシ用の QR コード",
      "注文は完成した WhatsApp メッセージで届く",
-     "イタリア語と英語、価格の更新も簡単",
-     "イベント向けグループメニュー：すぐ使えるパッケージとゲスト人数計算（開発中）"
+     "イタリア語と英語、価格の更新も簡単"
     ],
     "forWho": [
      "ピザ店・テイクアウト店",
@@ -3051,7 +3270,28 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "02",
+    "name": "KADEX Group Menu",
+    "soon": true,
+    "label": "イベント向けグループメニュー",
+    "tagline": "誕生日・結婚式・会社の集まりにすぐ使えるグループメニュー",
+    "description": "団体向けに提供できる料理を入力すると、KADEX が4種類のグループメニューを作成します。主催者は合うものを選び、人数に応じた金額をすぐに確認できます。開発中。",
+    "points": [
+     "あなたの料理から4つのメニューを作成：エコノミー、クラシック、プレミアム、ベジタリアン",
+     "人数に応じた料金計算（子ども料金・ドリンクの追加にも対応）",
+     "日付・人数・選んだメニューが WhatsApp に届く",
+     "お客様に渡せる印刷用バージョン"
+    ],
+    "forWho": [
+     "レストラン・農家民宿",
+     "パーティールームのあるピザ店",
+     "宴会場・イベント会場",
+     "結婚式や会社の食事会を行うホテル"
+    ],
+    "slug": "group",
+    "number": "02"
+   },
+   {
+    "number": "03",
     "name": "KADEX Reply",
     "label": "INSTAGRAM 自動返信",
     "tagline": "お店のための Instagram 自動返信",
@@ -3072,7 +3312,7 @@ export const translations: Record<string, any> = {
     "soon": true
    },
    {
-    "number": "03",
+    "number": "04",
     "name": "KADEX Maps",
     "label": "GOOGLE ビジネスプロフィール",
     "tagline": "Google マップで見つけてもらう",
@@ -3096,7 +3336,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "04",
+    "number": "05",
     "name": "KADEX Social",
     "label": "SNS 運用代行",
     "tagline": "Instagram と Facebook を運用します",
@@ -3120,7 +3360,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "05",
+    "number": "06",
     "name": "KADEX Site",
     "label": "ビジネス用ウェブサイト",
     "tagline": "スマホで見やすいシンプルなサイト",
@@ -3144,7 +3384,7 @@ export const translations: Record<string, any> = {
     }
    },
    {
-    "number": "06",
+    "number": "07",
     "name": "KADEX Shifts",
     "label": "スタッフのシフト表",
     "tagline": "スタッフのシフト表とシフト交代",
@@ -3183,10 +3423,10 @@ export const translations: Record<string, any> = {
      "ビーチクラブ・イベント会場"
     ],
     "slug": "stock",
-    "number": "07"
+    "number": "08"
    },
    {
-    "number": "08",
+    "number": "09",
     "name": "KADEX Pro",
     "label": "まるごとお任せ",
     "tagline": "メニュー、マップ、サイトをひとつのパッケージで",
@@ -3270,4 +3510,5 @@ export const translations: Record<string, any> = {
 
 
 
-export const productSlugs = ["menu", "reply", "maps", "social", "site", "shifts", "stock", "pro"];
+
+export const productSlugs = ["menu", "group", "reply", "maps", "social", "site", "shifts", "stock", "pro"];
