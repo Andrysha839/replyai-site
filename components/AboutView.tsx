@@ -3,8 +3,8 @@
 import Link from "next/link";
 import { useSite } from "@/components/SiteShell";
 
-export default function About() {
-  const { t, fallback } = useSite();
+export default function AboutView() {
+  const { t, fallback, h } = useSite();
   return (
     <main className={`mx-auto max-w-[1100px] px-6 pb-24 lg:px-10 ${fallback ? "pt-56" : "pt-44"}`}>
       <span className="text-[13px] tracking-[0.3em] text-[#d7c6a5]">{t.storyKicker}</span>
@@ -32,7 +32,7 @@ export default function About() {
       </div>
 
       <div className="mt-16 flex flex-wrap gap-6">
-        <Link href="/#products" className="bg-[#d7c6a5] px-6 py-3 text-[13px] font-medium tracking-[0.14em] text-[#111211] transition hover:bg-white">{t.exploreBtn}</Link>
+        <Link href={h("/#products")} className="bg-[#d7c6a5] px-6 py-3 text-[13px] font-medium tracking-[0.14em] text-[#111211] transition hover:bg-white">{t.exploreBtn}</Link>
         <a href="mailto:hello@kadex.vip" className="border border-white/25 px-6 py-3 text-[13px] tracking-[0.14em] transition hover:border-white/60">{t.navContact}</a>
       </div>
     </main>

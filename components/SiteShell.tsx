@@ -1,12 +1,13 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname, useRouter } from "next/navigation";
 import { createContext, useContext, useEffect, useRef, useState } from "react";
 import { translations } from "@/lib/content";
 import { LANGS, RTL, TRANSLATED, abbrOf, detectBrowserLang } from "@/lib/langs";
 
-type Ctx = { lang: string; t: any; fallback: boolean };
-const SiteCtx = createContext<Ctx>({ lang: "en", t: translations.en, fallback: false });
+type Ctx = { lang: string; t: any; fallback: boolean; h: (path: string) => string };
+const SiteCtx = createContext<Ctx>({ lang: "en", t: translations.en, fallback: false, h: (p) => p });
 export const useSite = () => useContext(SiteCtx);
 
 const SOCIAL = {
@@ -15,8 +16,12 @@ const SOCIAL = {
   fb: "https://www.facebook.com/Kadex.vip/",
 };
 
-export default function SiteShell({ children }: { children: React.ReactNode }) {
-  const [lang, setLang] = useState("en");
+export default function SiteShell({ children, urlLang }: { children: React.ReactNode; urlLang: string }) {
+  const router = useRouter();
+  const pathname = usePathname();
+  // lang = мова вибору користувача (для кнопок); content = мова сторінки з URL
+  const [chosen, setChosen] = useState(urlLang);
+  const lang = chosen;
   const [native, setNative] = useState("en");
   const [menuOpen, setMenuOpen] = useState(false);
   const [globeOpen, setGlobeOpen] = useState(false);
@@ -29,19 +34,20 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
       setBlocked(true);
       return;
     }
-    const det = detectBrowserLang();
-    setNative(det);
+    setNative(detectBrowserLang());
+    // Якщо користувач обрав мову без повного перекладу, лишаємось на англійській сторінці з його вибором
     const saved = localStorage.getItem("selected_lang");
-    if (saved && saved !== "ru" && LANGS.some((l) => l.code === saved)) setLang(saved);
-    else {
-      setLang(det);
-      localStorage.setItem("selected_lang", det);
+    if (saved && saved !== "ru" && !TRANSLATED.includes(saved) && LANGS.some((l) => l.code === saved) && urlLang === "en") {
+      setChosen(saved);
+    } else {
+      setChosen(urlLang);
+      localStorage.setItem("selected_lang", urlLang);
     }
-  }, []);
+  }, [urlLang]);
 
   useEffect(() => {
-    document.documentElement.lang = lang;
-  }, [lang]);
+    document.documentElement.lang = urlLang;
+  }, [urlLang]);
 
   useEffect(() => {
     const close = (e: MouseEvent) => {
@@ -51,15 +57,27 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
     return () => document.removeEventListener("mousedown", close);
   }, []);
 
+  const goLang = (code: string) => {
+    const next = pathname.replace(/^\/[^/]+/, `/${code}`);
+    if (next !== pathname) router.push(next);
+  };
+
   const choose = (code: string) => {
     setGlobeOpen(false);
     setMenuOpen(false);
-    setLang(code);
+    setChosen(code);
     localStorage.setItem("selected_lang", code);
+    if (TRANSLATED.includes(code)) {
+      document.cookie = `selected_lang=${code}; path=/; max-age=31536000; samesite=lax`;
+      goLang(code);
+    } else {
+      goLang("en");
+    }
   };
 
-  const t = translations[lang] ?? translations.en;
+  const t = translations[urlLang] ?? translations.en;
   const fallback = !TRANSLATED.includes(lang);
+  const h = (path: string) => (path === "/" ? `/${urlLang}` : `/${urlLang}${path}`);
 
   if (blocked) {
     return (
@@ -187,11 +205,11 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
   const link = "text-[13px] tracking-[0.12em] text-white/60 transition hover:text-white";
 
   return (
-    <SiteCtx.Provider value={{ lang, t, fallback }}>
-      <div dir={RTL.includes(lang) && !fallback ? "rtl" : "ltr"} className="min-h-screen bg-[#111211] text-[#f1eee7] selection:bg-[#d7c6a5] selection:text-black">
+    <SiteCtx.Provider value={{ lang: urlLang, t, fallback, h }}>
+      <div dir={RTL.includes(urlLang) ? "rtl" : "ltr"} className="min-h-screen bg-[#111211] text-[#f1eee7] selection:bg-[#d7c6a5] selection:text-black">
         <header className="fixed left-0 right-0 top-0 z-50 border-b border-white/10 bg-[#111211]/90 backdrop-blur-xl">
           <div className="mx-auto flex h-[78px] max-w-[1400px] items-center justify-between px-6 lg:px-10">
-            <Link href="/" className="flex items-center gap-3">
+            <Link href={h("/")} className="flex items-center gap-3">
               <div className="flex h-10 w-10 items-center justify-center border border-white/20 bg-white/[0.03]">
                 <span className="text-lg font-bold tracking-[-0.08em]">K</span>
               </div>
@@ -203,9 +221,9 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
 
             <div className="flex items-center gap-3 sm:gap-6">
               <nav className="hidden items-center gap-10 md:flex">
-                <Link href="/#products" className={link}>{t.navSolutions}</Link>
-                <Link href="/about" className={link}>{t.navAbout}</Link>
-                <Link href="/#contact" className="border border-white/20 px-5 py-3 text-[13px] tracking-[0.14em] transition hover:border-white/50">{t.navContact}</Link>
+                <Link href={h("/#products")} className={link}>{t.navSolutions}</Link>
+                <Link href={h("/about")} className={link}>{t.navAbout}</Link>
+                <Link href={h("/#contact")} className="border border-white/20 px-5 py-3 text-[13px] tracking-[0.14em] transition hover:border-white/50">{t.navContact}</Link>
               </nav>
               {langControls}
               <button onClick={() => setMenuOpen(!menuOpen)} className="md:hidden" aria-label="Menu">
@@ -220,10 +238,10 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
           {menuOpen && (
             <div className="border-t border-white/10 bg-[#111211] px-6 py-8 text-base md:hidden">
               <div className="flex flex-col gap-6">
-                <Link href="/" onClick={() => setMenuOpen(false)}>{t.navHome}</Link>
-                <Link href="/#products" onClick={() => setMenuOpen(false)}>{t.navSolutions}</Link>
-                <Link href="/about" onClick={() => setMenuOpen(false)}>{t.navAbout}</Link>
-                <Link href="/#contact" onClick={() => setMenuOpen(false)}>{t.navContact}</Link>
+                <Link href={h("/")} onClick={() => setMenuOpen(false)}>{t.navHome}</Link>
+                <Link href={h("/#products")} onClick={() => setMenuOpen(false)}>{t.navSolutions}</Link>
+                <Link href={h("/about")} onClick={() => setMenuOpen(false)}>{t.navAbout}</Link>
+                <Link href={h("/#contact")} onClick={() => setMenuOpen(false)}>{t.navContact}</Link>
               </div>
             </div>
           )}
@@ -257,10 +275,10 @@ export default function SiteShell({ children }: { children: React.ReactNode }) {
               </div>
             </div>
             <div className="flex flex-wrap gap-8 text-[13px] tracking-[0.15em] text-white/50">
-              <Link href="/#products" className="hover:text-white">{t.navSolutions}</Link>
-              <Link href="/about" className="hover:text-white">{t.navAbout}</Link>
-              <Link href="/privacy" className="hover:text-white">{t.navPrivacy}</Link>
-              <Link href="/terms" className="hover:text-white">{t.navTerms}</Link>
+              <Link href={h("/#products")} className="hover:text-white">{t.navSolutions}</Link>
+              <Link href={h("/about")} className="hover:text-white">{t.navAbout}</Link>
+              <Link href={h("/privacy")} className="hover:text-white">{t.navPrivacy}</Link>
+              <Link href={h("/terms")} className="hover:text-white">{t.navTerms}</Link>
               <a href="mailto:hello@kadex.vip" className="hover:text-white">HELLO@KADEX.VIP</a>
             </div>
             <div className="flex flex-col items-start gap-1 md:items-end">

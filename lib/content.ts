@@ -240,7 +240,15 @@ export const translations: Record<string, any> = {
   "langOnly": "FULL TRANSLATION",
   "forWhoTitle": "WHO IT IS FOR",
   "navPrivacy": "Privacy Policy",
-  "navTerms": "Terms of Service"
+  "navTerms": "Terms of Service",
+  "formName": "Your name",
+  "formContact": "Email or phone",
+  "formProduct": "Product",
+  "formMessage": "Message (optional)",
+  "formSend": "SEND REQUEST",
+  "formSent": "Thank you! We will reply within a day.",
+  "formError": "Something went wrong. Please write to hello@kadex.vip",
+  "formOther": "General question"
  },
  "uk": {
   "heroSub": "KADEX / ІНСТРУМЕНТИ ДЛЯ МАЛОГО БІЗНЕСУ",
@@ -482,7 +490,15 @@ export const translations: Record<string, any> = {
   "langOnly": "ПОВНИЙ ПЕРЕКЛАД",
   "forWhoTitle": "КОМУ ЦЕ ПІДХОДИТЬ",
   "navPrivacy": "Конфіденційність",
-  "navTerms": "Умови"
+  "navTerms": "Умови",
+  "formName": "Ваше імʼя",
+  "formContact": "Email або телефон",
+  "formProduct": "Продукт",
+  "formMessage": "Повідомлення (за бажанням)",
+  "formSend": "НАДІСЛАТИ ЗАЯВКУ",
+  "formSent": "Дякуємо! Відповімо протягом дня.",
+  "formError": "Щось пішло не так. Напишіть на hello@kadex.vip",
+  "formOther": "Загальне питання"
  },
  "it": {
   "heroSub": "KADEX / STRUMENTI PER PICCOLE IMPRESE",
@@ -724,7 +740,15 @@ export const translations: Record<string, any> = {
   "langOnly": "TRADUZIONE COMPLETA",
   "forWhoTitle": "PER CHI È",
   "navPrivacy": "Privacy",
-  "navTerms": "Termini"
+  "navTerms": "Termini",
+  "formName": "Il tuo nome",
+  "formContact": "Email o telefono",
+  "formProduct": "Prodotto",
+  "formMessage": "Messaggio (facoltativo)",
+  "formSend": "INVIA RICHIESTA",
+  "formSent": "Grazie! Ti risponderemo entro un giorno.",
+  "formError": "Qualcosa è andato storto. Scrivi a hello@kadex.vip",
+  "formOther": "Domanda generale"
  },
  "pl": {
   "heroSub": "KADEX / NARZĘDZIA DLA MAŁYCH FIRM",
@@ -966,7 +990,15 @@ export const translations: Record<string, any> = {
   "langOnly": "PEŁNE TŁUMACZENIE",
   "forWhoTitle": "DLA KOGO",
   "navPrivacy": "Prywatność",
-  "navTerms": "Regulamin"
+  "navTerms": "Regulamin",
+  "formName": "Twoje imię",
+  "formContact": "E-mail lub telefon",
+  "formProduct": "Produkt",
+  "formMessage": "Wiadomość (opcjonalnie)",
+  "formSend": "WYŚLIJ ZAPYTANIE",
+  "formSent": "Dziękujemy! Odpowiemy w ciągu dnia.",
+  "formError": "Coś poszło nie tak. Napisz na hello@kadex.vip",
+  "formOther": "Pytanie ogólne"
  },
  "de": {
   "heroSub": "KADEX / TOOLS FÜR KLEINE UNTERNEHMEN",
@@ -1208,7 +1240,15 @@ export const translations: Record<string, any> = {
   "langOnly": "VOLLSTÄNDIGE ÜBERSETZUNG",
   "forWhoTitle": "FÜR WEN",
   "navPrivacy": "Datenschutz",
-  "navTerms": "Nutzungsbedingungen"
+  "navTerms": "Nutzungsbedingungen",
+  "formName": "Ihr Name",
+  "formContact": "E-Mail oder Telefon",
+  "formProduct": "Produkt",
+  "formMessage": "Nachricht (optional)",
+  "formSend": "ANFRAGE SENDEN",
+  "formSent": "Danke! Wir antworten innerhalb eines Tages.",
+  "formError": "Etwas ist schiefgelaufen. Bitte schreiben Sie an hello@kadex.vip",
+  "formOther": "Allgemeine Frage"
  },
  "fr": {
   "heroSub": "KADEX / OUTILS POUR PETITES ENTREPRISES",
@@ -1450,7 +1490,15 @@ export const translations: Record<string, any> = {
   "langOnly": "TRADUCTION COMPLÈTE",
   "forWhoTitle": "POUR QUI",
   "navPrivacy": "Confidentialité",
-  "navTerms": "Conditions"
+  "navTerms": "Conditions",
+  "formName": "Votre nom",
+  "formContact": "E-mail ou téléphone",
+  "formProduct": "Produit",
+  "formMessage": "Message (facultatif)",
+  "formSend": "ENVOYER LA DEMANDE",
+  "formSent": "Merci ! Nous répondons sous un jour.",
+  "formError": "Une erreur est survenue. Écrivez à hello@kadex.vip",
+  "formOther": "Question générale"
  },
  "es": {
   "heroSub": "KADEX / HERRAMIENTAS PARA PEQUEÑOS NEGOCIOS",
@@ -1692,7 +1740,15 @@ export const translations: Record<string, any> = {
   "langOnly": "TRADUCCIÓN COMPLETA",
   "forWhoTitle": "PARA QUIÉN",
   "navPrivacy": "Privacidad",
-  "navTerms": "Términos"
+  "navTerms": "Términos",
+  "formName": "Tu nombre",
+  "formContact": "Email o teléfono",
+  "formProduct": "Producto",
+  "formMessage": "Mensaje (opcional)",
+  "formSend": "ENVIAR SOLICITUD",
+  "formSent": "¡Gracias! Responderemos en un día.",
+  "formError": "Algo salió mal. Escribe a hello@kadex.vip",
+  "formOther": "Pregunta general"
  },
  "pt": {
   "heroSub": "KADEX / FERRAMENTAS PARA PEQUENOS NEGÓCIOS",
@@ -1934,7 +1990,15 @@ export const translations: Record<string, any> = {
   "langOnly": "TRADUÇÃO COMPLETA",
   "forWhoTitle": "PARA QUEM",
   "navPrivacy": "Privacidade",
-  "navTerms": "Termos"
+  "navTerms": "Termos",
+  "formName": "O seu nome",
+  "formContact": "Email ou telefone",
+  "formProduct": "Produto",
+  "formMessage": "Mensagem (opcional)",
+  "formSend": "ENVIAR PEDIDO",
+  "formSent": "Obrigado! Responderemos em um dia.",
+  "formError": "Algo correu mal. Escreva para hello@kadex.vip",
+  "formOther": "Pergunta geral"
  },
  "nl": {
   "heroSub": "KADEX / TOOLS VOOR KLEINE BEDRIJVEN",
@@ -2176,7 +2240,15 @@ export const translations: Record<string, any> = {
   "langOnly": "VOLLEDIGE VERTALING",
   "forWhoTitle": "VOOR WIE",
   "navPrivacy": "Privacy",
-  "navTerms": "Voorwaarden"
+  "navTerms": "Voorwaarden",
+  "formName": "Je naam",
+  "formContact": "E-mail of telefoon",
+  "formProduct": "Product",
+  "formMessage": "Bericht (optioneel)",
+  "formSend": "AANVRAAG VERSTUREN",
+  "formSent": "Bedankt! We antwoorden binnen een dag.",
+  "formError": "Er ging iets mis. Mail naar hello@kadex.vip",
+  "formOther": "Algemene vraag"
  },
  "zh": {
   "heroSub": "KADEX / 小型企业实用工具",
@@ -2418,7 +2490,15 @@ export const translations: Record<string, any> = {
   "langOnly": "完整翻译",
   "forWhoTitle": "适合谁",
   "navPrivacy": "隐私政策",
-  "navTerms": "服务条款"
+  "navTerms": "服务条款",
+  "formName": "您的姓名",
+  "formContact": "邮箱或电话",
+  "formProduct": "产品",
+  "formMessage": "留言（选填）",
+  "formSend": "提交咨询",
+  "formSent": "谢谢！我们会在一天内回复。",
+  "formError": "出错了，请发邮件至 hello@kadex.vip",
+  "formOther": "一般问题"
  },
  "ar": {
   "heroSub": "KADEX / أدوات عملية للأعمال الصغيرة",
@@ -2660,7 +2740,15 @@ export const translations: Record<string, any> = {
   "langOnly": "ترجمة كاملة",
   "forWhoTitle": "لمن هذا",
   "navPrivacy": "الخصوصية",
-  "navTerms": "الشروط"
+  "navTerms": "الشروط",
+  "formName": "اسمك",
+  "formContact": "البريد الإلكتروني أو الهاتف",
+  "formProduct": "المنتج",
+  "formMessage": "رسالة (اختياري)",
+  "formSend": "إرسال الطلب",
+  "formSent": "شكرًا! سنرد خلال يوم.",
+  "formError": "حدث خطأ. يرجى مراسلة hello@kadex.vip",
+  "formOther": "سؤال عام"
  },
  "ja": {
   "heroSub": "KADEX / 小規模ビジネスのための実用ツール",
@@ -2902,9 +2990,18 @@ export const translations: Record<string, any> = {
   "langOnly": "完全翻訳",
   "forWhoTitle": "こんな方に",
   "navPrivacy": "プライバシー",
-  "navTerms": "利用規約"
+  "navTerms": "利用規約",
+  "formName": "お名前",
+  "formContact": "メールまたは電話",
+  "formProduct": "製品",
+  "formMessage": "メッセージ（任意）",
+  "formSend": "問い合わせを送る",
+  "formSent": "ありがとうございます。1日以内にご返信します。",
+  "formError": "エラーが発生しました。hello@kadex.vip までご連絡ください",
+  "formOther": "一般的なご質問"
  }
 };
+
 
 
 

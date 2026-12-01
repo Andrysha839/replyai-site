@@ -4,10 +4,10 @@ import { useSite } from "./SiteShell";
 import ProductIcon from "./ProductIcon";
 
 export function ProductCard({ p }: { p: any }) {
-  const { t } = useSite();
+  const { t, h } = useSite();
   return (
     <Link
-      href={`/products/${p.slug}`}
+      href={h(`/products/${p.slug}`)}
       className="group flex flex-col border border-white/10 bg-white/[0.02] p-7 transition hover:border-[#d7c6a5] hover:bg-white/[0.04]"
     >
       <div className="mb-6 flex items-start justify-between gap-3">

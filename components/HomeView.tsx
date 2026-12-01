@@ -3,9 +3,10 @@
 import Link from "next/link";
 import { useSite } from "@/components/SiteShell";
 import { ProductCard } from "@/components/ProductCta";
+import ContactForm from "@/components/ContactForm";
 
-export default function Home() {
-  const { t, fallback } = useSite();
+export default function HomeView() {
+  const { t, fallback, h } = useSite();
   return (
     <main id="top">
       <section className="relative flex min-h-screen items-end overflow-hidden">
@@ -32,7 +33,7 @@ export default function Home() {
           </h1>
           <div className="mt-12 flex max-w-[650px] flex-col gap-8 md:flex-row md:items-end">
             <p className="text-base leading-7 text-white/60">{t.heroDesc}</p>
-            <Link href="/#products" className="group flex shrink-0 items-center gap-5">
+            <Link href={h("/#products")} className="group flex shrink-0 items-center gap-5">
               <span className="flex h-14 w-14 items-center justify-center border border-white/25 transition group-hover:bg-[#d7c6a5] group-hover:text-black">→</span>
               <span className="text-[13px] tracking-[0.18em]">{t.exploreBtn}</span>
             </Link>
@@ -72,7 +73,7 @@ export default function Home() {
           </div>
           <div className="flex flex-col justify-between gap-10">
             <p className="text-lg leading-8 text-white/60">{t.aboutDesc}</p>
-            <Link href="/about" className="inline-flex w-fit items-center gap-2 border-b border-white/30 pb-1 text-[13px] tracking-[0.18em] transition hover:border-[#d7c6a5] hover:text-[#d7c6a5]">
+            <Link href={h("/about")} className="inline-flex w-fit items-center gap-2 border-b border-white/30 pb-1 text-[13px] tracking-[0.18em] transition hover:border-[#d7c6a5] hover:text-[#d7c6a5]">
               {t.aboutLink} <span>→</span>
             </Link>
           </div>
@@ -81,10 +82,15 @@ export default function Home() {
 
       <section id="contact" className="scroll-mt-20 border-t border-white/10 bg-[#d7c6a5] text-[#111211]">
         <div className="mx-auto max-w-[1400px] px-6 py-24 lg:px-10 lg:py-32">
-          <span className="text-[13px] tracking-[0.3em] opacity-70">{t.ctaHeader}</span>
-          <h2 className="mt-6 max-w-[900px] break-words text-4xl font-medium tracking-[-0.06em] sm:text-5xl md:text-8xl">{t.ctaTitle}</h2>
-          <p className="mt-6 max-w-[560px] text-base leading-7 opacity-75">{t.ctaDesc}</p>
-          <a href="mailto:hello@kadex.vip" className="mt-4 inline-block border-b border-[#111211]/40 pb-1 text-base font-medium tracking-[0.04em] hover:border-[#111211]">hello@kadex.vip</a>
+          <div className="grid gap-12 lg:grid-cols-2 lg:items-start">
+            <div>
+              <span className="text-[13px] tracking-[0.3em] opacity-70">{t.ctaHeader}</span>
+              <h2 className="mt-6 max-w-[900px] break-words text-4xl font-medium tracking-[-0.06em] sm:text-5xl md:text-7xl">{t.ctaTitle}</h2>
+              <p className="mt-6 max-w-[560px] text-base leading-7 opacity-75">{t.ctaDesc}</p>
+              <a href="mailto:hello@kadex.vip" className="mt-4 inline-block border-b border-[#111211]/40 pb-1 text-base font-medium tracking-[0.04em] hover:border-[#111211]">hello@kadex.vip</a>
+            </div>
+            <ContactForm />
+          </div>
         </div>
       </section>
     </main>

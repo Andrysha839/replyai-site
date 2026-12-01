@@ -6,13 +6,13 @@ import { ProductCard } from "./ProductCta";
 import ProductIcon from "./ProductIcon";
 
 export default function ProductView({ slug }: { slug: string }) {
-  const { t, fallback } = useSite();
+  const { t, fallback, h } = useSite();
   const p = t.solutionsList.find((x: any) => x.slug === slug);
   if (!p) return null;
   const others = t.solutionsList.filter((x: any) => x.slug !== slug);
   return (
     <main className={`mx-auto max-w-[1100px] px-6 pb-24 lg:px-10 ${fallback ? "pt-56" : "pt-44"}`}>
-      <Link href="/#products" className="text-[13px] tracking-[0.18em] text-white/50 transition hover:text-[#d7c6a5]">{t.back}</Link>
+      <Link href={h("/#products")} className="text-[13px] tracking-[0.18em] text-white/50 transition hover:text-[#d7c6a5]">{t.back}</Link>
       <div className="mt-10"><ProductIcon slug={p.slug} size={88} /></div>
       <div className="mt-8 flex flex-wrap items-center gap-3">
         <span className="text-[13px] tracking-[0.2em] text-[#d7c6a5]">{p.label}</span>
@@ -46,9 +46,9 @@ export default function ProductView({ slug }: { slug: string }) {
 
       <div className="mt-10 flex flex-wrap items-center gap-6">
         {p.cta && (
-          <a href={p.cta.href} className="bg-[#d7c6a5] px-6 py-3 text-[13px] font-medium tracking-[0.14em] text-[#111211] transition hover:bg-white">
+          <Link href={h(`/?p=${p.slug}#contact`)} className="bg-[#d7c6a5] px-6 py-3 text-[13px] font-medium tracking-[0.14em] text-[#111211] transition hover:bg-white">
             {p.cta.label}
-          </a>
+          </Link>
         )}
         {p.soon && (
           <a
