@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { allow } from "@/lib/ratelimit";
 import { kvEnabled, kvSetJson, zadd } from "@/lib/kv";
 
-const PRODUCTS = ["menu", "group", "reply", "maps", "social", "site", "shifts", "stock", "pro", "other"];
+const PRODUCTS = ["menu", "group", "reply", "maps", "social", "site", "shifts", "stock", "services", "pro", "other"];
 
 export async function POST(req: Request) {
   if (!(await allow(req, "contact", 5, 3600))) return NextResponse.json({ error: "too_many" }, { status: 429 });

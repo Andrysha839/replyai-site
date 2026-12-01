@@ -66,6 +66,13 @@ const marks: Record<string, React.ReactNode> = {
       <path d="M13 29h6M29 29h6M21 15h6" />
     </>
   ),
+  // прайс-аркуш із позначками
+  services: (
+    <>
+      <path d="M12 6h24v36H12z" />
+      <path d="M18 16l2 2 4-4M18 26l2 2 4-4M18 36l2 2 4-4M28 16h4M28 26h4M28 36h4" />
+    </>
+  ),
   // огранований камінь: усе в одному
   pro: (
     <>

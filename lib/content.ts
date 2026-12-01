@@ -221,6 +221,31 @@ export const translations: Record<string, any> = {
    },
    {
     "number": "09",
+    "name": "KADEX Services",
+    "label": "PRICE LIST & BOOKING REQUESTS",
+    "tagline": "Your services and prices on the client's phone, booking request straight to WhatsApp or Telegram",
+    "description": "For beauty salons, barbershops, auto repair shops and studios. The client picks services, sees the total price and duration, and sends a booking request that arrives on your WhatsApp or Telegram already written out. Fewer calls and no misunderstandings about prices. We set everything up for you.",
+    "points": [
+     "Price list with categories, photos and descriptions",
+     "Client selects services and sees total price and time",
+     "Booking request arrives as a ready WhatsApp or Telegram message",
+     "QR code for the counter, window and social media"
+    ],
+    "pricing": "From €150–250 one-off setup · Support & hosting from €15–25/month",
+    "cta": {
+     "label": "Get my price list",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Services%20-%20request"
+    },
+    "slug": "services",
+    "forWho": [
+     "Beauty salons and barbershops",
+     "Auto repair shops and tyre shops",
+     "Massage, nails and beauty studios",
+     "Fitness and wellness studios"
+    ]
+   },
+   {
+    "number": "10",
     "name": "KADEX Pro",
     "label": "EVERYTHING DONE FOR YOU",
     "tagline": "Menu, Maps and website in one package",
@@ -521,6 +546,31 @@ export const translations: Record<string, any> = {
    },
    {
     "number": "09",
+    "name": "KADEX Services",
+    "label": "ПРАЙС І ЗАПИС КЛІЄНТІВ",
+    "tagline": "Ваші послуги й ціни на телефоні клієнта, заявка на запис одразу у WhatsApp або Telegram",
+    "description": "Для салонів краси, барбершопів, СТО та студій. Клієнт обирає послуги, бачить загальну суму й тривалість та надсилає заявку на запис: вона приходить вам у WhatsApp або Telegram уже готовим текстом. Менше дзвінків і непорозумінь щодо цін. Ми все налаштовуємо за вас.",
+    "points": [
+     "Прайс із категоріями, фото й описами",
+     "Клієнт обирає послуги й бачить суму та час",
+     "Заявка приходить готовим повідомленням у WhatsApp або Telegram",
+     "QR-код для стійки, вітрини й соцмереж"
+    ],
+    "pricing": "Від 150–250 € разове налаштування · Підтримка й хостинг від 15–25 €/міс",
+    "cta": {
+     "label": "Отримати свій прайс",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Services%20-%20request"
+    },
+    "slug": "services",
+    "forWho": [
+     "Салони краси й барбершопи",
+     "СТО та шиномонтажі",
+     "Студії масажу, манікюру й краси",
+     "Фітнес- і велнес-студії"
+    ]
+   },
+   {
+    "number": "10",
     "name": "KADEX Pro",
     "label": "УСЕ ПІД КЛЮЧ",
     "tagline": "Меню, Maps і сайт в одному пакеті",
@@ -821,6 +871,31 @@ export const translations: Record<string, any> = {
    },
    {
     "number": "09",
+    "name": "KADEX Services",
+    "label": "LISTINO E RICHIESTE DI PRENOTAZIONE",
+    "tagline": "I tuoi servizi e prezzi sul telefono del cliente, la richiesta di prenotazione arriva su WhatsApp o Telegram",
+    "description": "Per saloni di bellezza, barbieri, officine e studi. Il cliente sceglie i servizi, vede il totale e la durata e invia una richiesta di prenotazione che arriva già scritta sul tuo WhatsApp o Telegram. Meno telefonate e nessun equivoco sui prezzi. Configuriamo tutto noi.",
+    "points": [
+     "Listino con categorie, foto e descrizioni",
+     "Il cliente sceglie i servizi e vede totale e tempo",
+     "La richiesta arriva come messaggio pronto su WhatsApp o Telegram",
+     "Codice QR per bancone, vetrina e social"
+    ],
+    "pricing": "Da 150–250 € una tantum · Assistenza e hosting da 15–25 €/mese",
+    "cta": {
+     "label": "Voglio il mio listino",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Services%20-%20request"
+    },
+    "slug": "services",
+    "forWho": [
+     "Saloni di bellezza e barbieri",
+     "Officine e gommisti",
+     "Centri massaggi, unghie ed estetica",
+     "Studi fitness e benessere"
+    ]
+   },
+   {
+    "number": "10",
     "name": "KADEX Pro",
     "label": "TUTTO CHIAVI IN MANO",
     "tagline": "Menu, Maps e sito in un unico pacchetto",
@@ -1121,6 +1196,31 @@ export const translations: Record<string, any> = {
    },
    {
     "number": "09",
+    "name": "KADEX Services",
+    "label": "CENNIK I ZAPISY KLIENTÓW",
+    "tagline": "Twoje usługi i ceny w telefonie klienta, prośba o rezerwację od razu na WhatsApp lub Telegram",
+    "description": "Dla salonów urody, barberów, warsztatów i studiów. Klient wybiera usługi, widzi łączną cenę i czas oraz wysyła prośbę o rezerwację, która trafia do Ciebie na WhatsApp lub Telegram w gotowej formie. Mniej telefonów i nieporozumień co do cen. Wszystko ustawiamy za Ciebie.",
+    "points": [
+     "Cennik z kategoriami, zdjęciami i opisami",
+     "Klient wybiera usługi i widzi cenę oraz czas",
+     "Prośba o rezerwację przychodzi jako gotowa wiadomość na WhatsApp lub Telegram",
+     "Kod QR na ladę, witrynę i do social mediów"
+    ],
+    "pricing": "Od 150–250 € jednorazowo · Wsparcie i hosting od 15–25 €/mies.",
+    "cta": {
+     "label": "Chcę swój cennik",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Services%20-%20request"
+    },
+    "slug": "services",
+    "forWho": [
+     "Salony urody i barberzy",
+     "Warsztaty i wulkanizacje",
+     "Studia masażu, paznokci i kosmetyki",
+     "Studia fitness i wellness"
+    ]
+   },
+   {
+    "number": "10",
     "name": "KADEX Pro",
     "label": "WSZYSTKO POD KLUCZ",
     "tagline": "Menu, Maps i strona w jednym pakiecie",
@@ -1421,6 +1521,31 @@ export const translations: Record<string, any> = {
    },
    {
     "number": "09",
+    "name": "KADEX Services",
+    "label": "PREISLISTE & TERMINANFRAGEN",
+    "tagline": "Ihre Leistungen und Preise auf dem Handy des Kunden, Terminanfrage direkt per WhatsApp oder Telegram",
+    "description": "Für Kosmetiksalons, Barbershops, Autowerkstätten und Studios. Der Kunde wählt Leistungen, sieht Gesamtpreis und Dauer und sendet eine Terminanfrage, die fertig formuliert bei Ihnen auf WhatsApp oder Telegram ankommt. Weniger Anrufe und keine Missverständnisse bei Preisen. Wir richten alles für Sie ein.",
+    "points": [
+     "Preisliste mit Kategorien, Fotos und Beschreibungen",
+     "Kunde wählt Leistungen und sieht Preis und Zeit",
+     "Anfrage kommt als fertige WhatsApp- oder Telegram-Nachricht",
+     "QR-Code für Theke, Schaufenster und Social Media"
+    ],
+    "pricing": "Ab 150–250 € einmalig · Support & Hosting ab 15–25 €/Monat",
+    "cta": {
+     "label": "Meine Preisliste erhalten",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Services%20-%20request"
+    },
+    "slug": "services",
+    "forWho": [
+     "Kosmetiksalons und Barbershops",
+     "Autowerkstätten und Reifenservice",
+     "Massage-, Nagel- und Beautystudios",
+     "Fitness- und Wellnessstudios"
+    ]
+   },
+   {
+    "number": "10",
     "name": "KADEX Pro",
     "label": "ALLES AUS EINER HAND",
     "tagline": "Menü, Maps und Website in einem Paket",
@@ -1721,6 +1846,31 @@ export const translations: Record<string, any> = {
    },
    {
     "number": "09",
+    "name": "KADEX Services",
+    "label": "TARIFS ET DEMANDES DE RENDEZ-VOUS",
+    "tagline": "Vos services et tarifs sur le téléphone du client, demande de rendez-vous directement sur WhatsApp ou Telegram",
+    "description": "Pour les salons de beauté, barbiers, garages et studios. Le client choisit les services, voit le total et la durée, puis envoie une demande de rendez-vous qui arrive déjà rédigée sur votre WhatsApp ou Telegram. Moins d'appels et pas de malentendus sur les prix. Nous configurons tout pour vous.",
+    "points": [
+     "Liste de tarifs avec catégories, photos et descriptions",
+     "Le client choisit les services et voit le total et la durée",
+     "La demande arrive sous forme de message WhatsApp ou Telegram prêt",
+     "QR code pour le comptoir, la vitrine et les réseaux"
+    ],
+    "pricing": "À partir de 150–250 € une fois · Support et hébergement à partir de 15–25 €/mois",
+    "cta": {
+     "label": "Obtenir ma liste de tarifs",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Services%20-%20request"
+    },
+    "slug": "services",
+    "forWho": [
+     "Salons de beauté et barbiers",
+     "Garages et centres de pneus",
+     "Studios de massage, ongles et esthétique",
+     "Studios de fitness et de bien-être"
+    ]
+   },
+   {
+    "number": "10",
     "name": "KADEX Pro",
     "label": "TOUT CLÉ EN MAIN",
     "tagline": "Menu, Maps et site web en un seul pack",
@@ -2021,6 +2171,31 @@ export const translations: Record<string, any> = {
    },
    {
     "number": "09",
+    "name": "KADEX Services",
+    "label": "TARIFAS Y SOLICITUDES DE CITA",
+    "tagline": "Tus servicios y precios en el móvil del cliente, solicitud de cita directa a WhatsApp o Telegram",
+    "description": "Para salones de belleza, barberías, talleres y estudios. El cliente elige servicios, ve el total y la duración y envía una solicitud de cita que llega a tu WhatsApp o Telegram ya escrita. Menos llamadas y sin malentendidos con los precios. Lo configuramos todo por ti.",
+    "points": [
+     "Lista de precios con categorías, fotos y descripciones",
+     "El cliente elige servicios y ve total y tiempo",
+     "La solicitud llega como mensaje listo en WhatsApp o Telegram",
+     "Código QR para el mostrador, el escaparate y las redes"
+    ],
+    "pricing": "Desde 150–250 € pago único · Soporte y hosting desde 15–25 €/mes",
+    "cta": {
+     "label": "Quiero mi lista de precios",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Services%20-%20request"
+    },
+    "slug": "services",
+    "forWho": [
+     "Salones de belleza y barberías",
+     "Talleres y neumáticos",
+     "Estudios de masaje, uñas y estética",
+     "Estudios de fitness y bienestar"
+    ]
+   },
+   {
+    "number": "10",
     "name": "KADEX Pro",
     "label": "TODO LLAVE EN MANO",
     "tagline": "Menú, Maps y web en un solo paquete",
@@ -2321,6 +2496,31 @@ export const translations: Record<string, any> = {
    },
    {
     "number": "09",
+    "name": "KADEX Services",
+    "label": "TABELA DE PREÇOS E PEDIDOS DE MARCAÇÃO",
+    "tagline": "Os seus serviços e preços no telemóvel do cliente, pedido de marcação direto para WhatsApp ou Telegram",
+    "description": "Para salões de beleza, barbearias, oficinas e estúdios. O cliente escolhe os serviços, vê o total e a duração e envia um pedido de marcação que chega ao seu WhatsApp ou Telegram já escrito. Menos chamadas e sem mal-entendidos sobre preços. Configuramos tudo por si.",
+    "points": [
+     "Tabela de preços com categorias, fotos e descrições",
+     "O cliente escolhe serviços e vê total e tempo",
+     "O pedido chega como mensagem pronta no WhatsApp ou Telegram",
+     "Código QR para o balcão, montra e redes sociais"
+    ],
+    "pricing": "Desde 150–250 € pagamento único · Suporte e alojamento desde 15–25 €/mês",
+    "cta": {
+     "label": "Quero a minha tabela de preços",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Services%20-%20request"
+    },
+    "slug": "services",
+    "forWho": [
+     "Salões de beleza e barbearias",
+     "Oficinas e pneus",
+     "Estúdios de massagem, unhas e estética",
+     "Estúdios de fitness e bem-estar"
+    ]
+   },
+   {
+    "number": "10",
     "name": "KADEX Pro",
     "label": "TUDO CHAVE NA MÃO",
     "tagline": "Menu, Maps e site num só pacote",
@@ -2621,6 +2821,31 @@ export const translations: Record<string, any> = {
    },
    {
     "number": "09",
+    "name": "KADEX Services",
+    "label": "PRIJSLIJST EN AFSPRAAKAANVRAGEN",
+    "tagline": "Uw diensten en prijzen op de telefoon van de klant, afspraakaanvraag rechtstreeks naar WhatsApp of Telegram",
+    "description": "Voor schoonheidssalons, barbershops, garages en studio's. De klant kiest diensten, ziet totaalprijs en duur en stuurt een afspraakaanvraag die kant-en-klaar op uw WhatsApp of Telegram binnenkomt. Minder telefoontjes en geen misverstanden over prijzen. Wij regelen alles voor u.",
+    "points": [
+     "Prijslijst met categorieën, foto's en beschrijvingen",
+     "Klant kiest diensten en ziet prijs en tijd",
+     "Aanvraag komt als kant-en-klaar WhatsApp- of Telegrambericht",
+     "QR-code voor de balie, het raam en social media"
+    ],
+    "pricing": "Vanaf 150–250 € eenmalig · Support en hosting vanaf 15–25 €/maand",
+    "cta": {
+     "label": "Mijn prijslijst aanvragen",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Services%20-%20request"
+    },
+    "slug": "services",
+    "forWho": [
+     "Schoonheidssalons en barbershops",
+     "Garages en bandenservice",
+     "Massage-, nagel- en beautystudio's",
+     "Fitness- en wellnessstudio's"
+    ]
+   },
+   {
+    "number": "10",
     "name": "KADEX Pro",
     "label": "ALLES VOOR JE GEREGELD",
     "tagline": "Menu, Maps en website in één pakket",
@@ -2921,6 +3146,31 @@ export const translations: Record<string, any> = {
    },
    {
     "number": "09",
+    "name": "KADEX Services",
+    "label": "价目表与预约请求",
+    "tagline": "您的服务和价格显示在客户手机上，预约请求直接发到 WhatsApp 或 Telegram",
+    "description": "适用于美容院、理发店、汽修厂和工作室。客户选择服务，查看总价和时长，并发送预约请求，请求会以写好的消息直接到达您的 WhatsApp 或 Telegram。电话更少，价格也不会产生误会。我们为您全部设置好。",
+    "points": [
+     "带分类、照片和说明的价目表",
+     "客户选择服务并查看总价和时间",
+     "预约请求以现成的 WhatsApp 或 Telegram 消息到达",
+     "适用于柜台、橱窗和社交媒体的二维码"
+    ],
+    "pricing": "一次性设置 150–250 € 起 · 维护和托管 15–25 €/月起",
+    "cta": {
+     "label": "获取我的价目表",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Services%20-%20request"
+    },
+    "slug": "services",
+    "forWho": [
+     "美容院和理发店",
+     "汽修厂和轮胎店",
+     "按摩、美甲和美容工作室",
+     "健身和养生工作室"
+    ]
+   },
+   {
+    "number": "10",
     "name": "KADEX Pro",
     "label": "全程代办",
     "tagline": "菜单、Maps 和网站，一个套餐搞定",
@@ -3221,6 +3471,31 @@ export const translations: Record<string, any> = {
    },
    {
     "number": "09",
+    "name": "KADEX Services",
+    "label": "قائمة الأسعار وطلبات الحجز",
+    "tagline": "خدماتك وأسعارك على هاتف العميل، وطلب الحجز يصل مباشرة إلى واتساب أو تيليغرام",
+    "description": "لصالونات التجميل والحلاقة وورش السيارات والاستوديوهات. يختار العميل الخدمات ويرى السعر الإجمالي والمدة ويرسل طلب حجز يصلك على واتساب أو تيليغرام مكتوبًا وجاهزًا. مكالمات أقل ولا التباس في الأسعار. نقوم بإعداد كل شيء نيابةً عنك.",
+    "points": [
+     "قائمة أسعار بفئات وصور ووصف",
+     "يختار العميل الخدمات ويرى السعر والوقت",
+     "يصل الطلب كرسالة جاهزة على واتساب أو تيليغرام",
+     "رمز QR للكاونتر والواجهة ووسائل التواصل"
+    ],
+    "pricing": "ابتداءً من 150–250 € دفعة واحدة · الدعم والاستضافة من 15–25 €/شهريًا",
+    "cta": {
+     "label": "احصل على قائمة أسعاري",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Services%20-%20request"
+    },
+    "slug": "services",
+    "forWho": [
+     "صالونات التجميل والحلاقة",
+     "ورش السيارات والإطارات",
+     "استوديوهات المساج والأظافر والتجميل",
+     "استوديوهات اللياقة والعافية"
+    ]
+   },
+   {
+    "number": "10",
     "name": "KADEX Pro",
     "label": "كل شيء جاهز لك",
     "tagline": "القائمة والخرائط والموقع في باقة واحدة",
@@ -3521,6 +3796,31 @@ export const translations: Record<string, any> = {
    },
    {
     "number": "09",
+    "name": "KADEX Services",
+    "label": "料金表と予約リクエスト",
+    "tagline": "お客様のスマホにサービスと料金を表示し、予約リクエストをWhatsAppまたはTelegramへ直接送信",
+    "description": "美容院、理容室、自動車整備、スタジオ向け。お客様がサービスを選ぶと合計金額と所要時間が表示され、予約リクエストが文面のまま WhatsApp または Telegram に届きます。電話が減り、料金の行き違いもなくなります。設定はすべてこちらで行います。",
+    "points": [
+     "カテゴリ・写真・説明付きの料金表",
+     "サービスを選ぶと合計金額と時間を表示",
+     "予約リクエストが完成した文面でWhatsApp/Telegramに届く",
+     "カウンター・ショーウィンドウ・SNS用のQRコード"
+    ],
+    "pricing": "初期設定 150〜250 € · サポート・ホスティング 15〜25 €/月",
+    "cta": {
+     "label": "料金表を作る",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Services%20-%20request"
+    },
+    "slug": "services",
+    "forWho": [
+     "美容院・理容室",
+     "自動車整備・タイヤ店",
+     "マッサージ・ネイル・エステ",
+     "フィットネス・ウェルネススタジオ"
+    ]
+   },
+   {
+    "number": "10",
     "name": "KADEX Pro",
     "label": "まるごとお任せ",
     "tagline": "メニュー、マップ、サイトをひとつのパッケージで",
@@ -3609,4 +3909,4 @@ export const translations: Record<string, any> = {
 
 
 
-export const productSlugs = ["menu", "group", "reply", "maps", "social", "site", "shifts", "stock", "pro"];
+export const productSlugs = ["menu", "group", "reply", "maps", "social", "site", "shifts", "stock", "services", "pro"];

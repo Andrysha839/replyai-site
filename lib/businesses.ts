@@ -6,21 +6,22 @@ export const BUSINESSES: { id: BusinessId; rec: string[] }[] = [
   { id: "restaurant", rec: ["menu", "group", "maps", "reply", "social", "site", "shifts", "stock", "pro"] },
   { id: "bar", rec: ["menu", "group", "maps", "social", "reply", "shifts", "stock", "site", "pro"] },
   { id: "hotel", rec: ["maps", "site", "reply", "social", "stock", "shifts", "pro"] },
-  { id: "beauty", rec: ["maps", "social", "reply", "site", "shifts", "stock", "pro"] },
-  { id: "auto", rec: ["maps", "site", "reply", "stock", "shifts", "social", "pro"] },
-  { id: "fitness", rec: ["maps", "social", "site", "reply", "shifts", "pro"] },
+  { id: "beauty", rec: ["services", "maps", "social", "reply", "site", "shifts", "stock", "pro"] },
+  { id: "auto", rec: ["services", "maps", "site", "reply", "stock", "shifts", "social", "pro"] },
+  { id: "fitness", rec: ["services", "maps", "social", "site", "reply", "shifts", "pro"] },
 ];
 
 // Які продукти розумно показати поруч, коли клієнт відкрив певний продукт (від найближчого).
 export const RELATED: Record<string, string[]> = {
   menu: ["maps", "social", "site", "reply", "group", "pro"],
   group: ["menu", "maps", "social", "site", "reply", "pro"],
-  reply: ["maps", "social", "site", "menu", "pro"],
-  maps: ["reply", "social", "site", "menu", "pro"],
-  social: ["maps", "reply", "site", "menu", "pro"],
-  site: ["maps", "social", "reply", "menu", "pro"],
+  reply: ["maps", "social", "site", "menu", "services", "pro"],
+  maps: ["reply", "social", "site", "menu", "services", "pro"],
+  social: ["maps", "reply", "site", "menu", "services", "pro"],
+  site: ["maps", "social", "reply", "menu", "services", "pro"],
   shifts: ["stock", "pro", "maps", "reply", "site"],
   stock: ["shifts", "pro", "maps", "site", "reply"],
+  services: ["maps", "reply", "social", "site", "shifts", "pro"],
   pro: ["menu", "maps", "site", "social", "reply"],
 };
 
