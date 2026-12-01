@@ -21,7 +21,8 @@ export default function Info() {
         <p className="text-sm font-semibold uppercase tracking-wide text-green-700">KADEX Menu</p>
         <h1 className="text-3xl font-bold leading-tight">Il suo menu sul telefono dei clienti. Gli ordini su WhatsApp.</h1>
         <p className="text-lg text-neutral-700">Meno errori al telefono e meno tempo perso nelle ore di punta.</p>
-        <a href="/m/demo" className="block rounded-xl bg-green-600 py-3 text-center text-lg font-semibold text-white">Vedi un esempio dal vivo</a>
+        <a href="/m/demo" className="block rounded-xl border-2 border-green-600 py-3 text-center text-lg font-semibold text-green-700">Vedi un esempio dal vivo</a>
+        <a href="/menu/demo" className="block rounded-xl bg-green-600 py-3 text-center text-lg font-semibold text-white">Crea il tuo menu di prova</a>
       </header>
 
       <section>
@@ -56,8 +57,11 @@ export default function Info() {
         <p className="mt-3 text-sm text-neutral-600">Aggiornamento prezzi e assistenza: facoltativi, 15 € al mese.</p>
       </section>
 
-      <section className="space-y-3">
-        <h2 className="text-xl font-bold">Lo provi senza impegno</h2>
+      <section id="ordina" className="space-y-3">
+        <h2 className="text-xl font-bold">Lo voglio</h2>
+        <a href="https://buy.stripe.com/3cI8wOctZ64w3hZ2P8bZe02" className="block rounded-xl bg-green-600 py-3 text-center font-semibold text-white">Paga 150 € (una tantum)</a>
+        <a href="https://buy.stripe.com/bJe6oGfGb50saKr75obZe03" className="block rounded-xl border-2 border-green-600 py-3 text-center font-semibold text-green-700">Offerta di lancio 99 € (primi 3 locali)</a>
+        <p className="text-sm text-neutral-600">Oppure lasci i suoi dati e la ricontattiamo.</p>
         {WA ? (
           <a href={`https://wa.me/${WA}?text=${encodeURIComponent("Buongiorno, vorrei vedere il menu digitale per il mio locale.")}`} className="block rounded-xl border-2 border-green-600 py-3 text-center font-semibold text-green-700">
             Scrivimi su WhatsApp
