@@ -1,0 +1,67 @@
+"use client";
+import { useState } from "react";
+import type { Menu } from "@/lib/menu";
+
+const eur = (n: number) => `${n.toFixed(2).replace(".", ",")} €`;
+
+export default function MenuView({ menu }: { menu: Menu }) {
+  const [cart, setCart] = useState<Record<string, number>>({});
+  const prices = new Map<string, number>();
+  menu.categories.forEach((c) => c.items.forEach((i) => prices.set(`${c.title}|${i.name}`, i.price ?? 0)));
+  const entries = Object.entries(cart).filter(([, q]) => q > 0);
+  const total = entries.reduce((s, [k, q]) => s + (prices.get(k) ?? 0) * q, 0);
+  const count = entries.reduce((s, [, q]) => s + q, 0);
+  const add = (k: string, d: number) => setCart((c) => ({ ...c, [k]: Math.max(0, (c[k] ?? 0) + d) }));
+
+  const order = () => {
+    const lines = entries.map(([k, q]) => `${q} x ${k.split("|")[1]}`);
+    const text = `Buongiorno, vorrei ordinare:\n${lines.join("\n")}\nTotale: ${eur(total)}`;
+    window.open(`https://wa.me/${menu.whatsapp}?text=${encodeURIComponent(text)}`, "_blank");
+  };
+
+  return (
+    <main className="mx-auto max-w-xl px-4 pb-28 pt-8 text-neutral-900">
+      <h1 className="text-3xl font-bold">{menu.name}</h1>
+      {menu.address && <p className="mt-1 text-sm text-neutral-600">{menu.address}</p>}
+      {menu.hours && <p className="text-sm text-neutral-600">{menu.hours}</p>}
+      {menu.categories.map((c) => (
+        <section key={c.title} className="mt-8">
+          <h2 className="border-b pb-1 text-xl font-semibold">{c.title}</h2>
+          <ul className="divide-y">
+            {c.items.map((i) => {
+              const k = `${c.title}|${i.name}`;
+              const q = cart[k] ?? 0;
+              return (
+                <li key={k} className="flex items-start justify-between gap-3 py-3">
+                  <div>
+                    <div className="font-medium">{i.name}</div>
+                    {i.desc && <div className="text-sm text-neutral-600">{i.desc}</div>}
+                    {i.price != null && <div className="text-sm font-semibold">{eur(i.price)}</div>}
+                  </div>
+                  {menu.whatsapp && (
+                    <div className="flex shrink-0 items-center gap-2">
+                      {q > 0 && (
+                        <>
+                          <button aria-label="−" onClick={() => add(k, -1)} className="h-8 w-8 rounded-full border text-lg">−</button>
+                          <span className="w-4 text-center">{q}</span>
+                        </>
+                      )}
+                      <button aria-label="+" onClick={() => add(k, 1)} className="h-8 w-8 rounded-full bg-green-600 text-lg text-white">+</button>
+                    </div>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))}
+      {menu.whatsapp && count > 0 && (
+        <div className="fixed inset-x-0 bottom-0 border-t bg-white p-3">
+          <button onClick={order} className="mx-auto block w-full max-w-xl rounded-xl bg-green-600 py-3 font-semibold text-white">
+            Ordina su WhatsApp · {count} · {eur(total)}
+          </button>
+        </div>
+      )}
+    </main>
+  );
+}
