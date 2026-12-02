@@ -40,6 +40,7 @@ export async function POST(_req: Request, { params }: { params: Promise<{ token:
   const session = await stripe<CheckoutSession>("POST", "/checkout/sessions", {
     mode: monthly ? "subscription" : "payment",
     line_items: items,
+    allow_promotion_codes: true,
     client_reference_id: c.id,
     metadata: meta,
     ...(monthly ? { subscription_data: { metadata: meta } } : { payment_intent_data: { metadata: meta } }),
