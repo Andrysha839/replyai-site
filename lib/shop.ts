@@ -16,6 +16,7 @@ const catalogKeyboard = (l: Lang): Keyboard => [
 ];
 
 const startKeyboard = (l: Lang): Keyboard => [
+  [{ text: T.openApp[l], web_app: { url: `${SITE}/tg` } }],
   [{ text: T.products[l], callback_data: "sc" }],
   [{ text: T.site[l], url: SITE }],
 ];

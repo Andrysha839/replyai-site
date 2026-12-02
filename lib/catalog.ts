@@ -114,6 +114,7 @@ export const T = {
     it: "<b>Chi è KADEX</b>\nKADEX è un piccolo marchio indipendente di strumenti pratici per piccole attività: menu digitali per ristoranti, profili Google e database di aziende B2B. Prezzi chiari subito e onestà su cosa è pronto e cosa è in sviluppo. Lavoriamo con clienti in ogni paese.",
     pl: "<b>O KADEX</b>\nKADEX to mała niezależna marka praktycznych narzędzi dla małych firm: menu online dla restauracji, profile firm w Google i bazy firm B2B. Jasne ceny z góry i uczciwie o tym, co gotowe, a co w przygotowaniu. Pracujemy z klientami z każdego kraju.",
   },
+  openApp: { en: "📱 Open KADEX app", uk: "📱 Відкрити застосунок KADEX", it: "📱 Apri l'app KADEX", pl: "📱 Otwórz aplikację KADEX" },
   products: { en: "🛍 Products", uk: "🛍 Продукти", it: "🛍 Prodotti", pl: "🛍 Produkty" },
   aboutBtn: { en: "ℹ️ About us", uk: "ℹ️ Про нас", it: "ℹ️ Chi siamo", pl: "ℹ️ O nas" },
   check: { en: "🔍 Free profile check", uk: "🔍 Безкоштовна перевірка профілю", it: "🔍 Verifica gratuita del profilo", pl: "🔍 Darmowa analiza profilu" },

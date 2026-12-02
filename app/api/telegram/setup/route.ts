@@ -30,6 +30,8 @@ export async function GET(req: Request) {
       ],
     });
   }
+  // Mini App: the bot's menu button opens the KADEX app (kadex.vip/tg) for everyone.
+  await tg("setChatMenuButton", { menu_button: { type: "web_app", text: "KADEX", web_app: { url: `${url.origin}/tg` } } });
   await tg("setMyDescription", {
     description: "KADEX: digital menus for restaurants, Google Business profiles, B2B company databases. Browse, buy or send a request right here.",
   });

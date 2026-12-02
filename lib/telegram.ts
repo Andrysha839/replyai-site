@@ -1,7 +1,7 @@
 // Telegram Bot API helpers. Admin-only bot: messages go to TELEGRAM_CHAT_ID.
 // Env: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, TELEGRAM_WEBHOOK_SECRET
 
-export type Button = { text: string; callback_data?: string; url?: string };
+export type Button = { text: string; callback_data?: string; url?: string; web_app?: { url: string } };
 export type Keyboard = Button[][];
 
 export const tgEnabled = () => Boolean(process.env.TELEGRAM_BOT_TOKEN && process.env.TELEGRAM_CHAT_ID);
@@ -10,13 +10,19 @@ export const adminChatId = () => process.env.TELEGRAM_CHAT_ID || "";
 export async function tg<T = unknown>(method: string, payload: Record<string, unknown>): Promise<T | null> {
   const token = process.env.TELEGRAM_BOT_TOKEN;
   if (!token) return null;
-  const res = await fetch(`https://api.telegram.org/bot${token}/${method}`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(payload),
-    cache: "no-store",
-  });
-  const data = (await res.json()) as { ok: boolean; result?: T; description?: string };
+  let data: { ok: boolean; result?: T; description?: string };
+  try {
+    const res = await fetch(`https://api.telegram.org/bot${token}/${method}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload),
+      cache: "no-store",
+    });
+    data = await res.json();
+  } catch (e) {
+    console.error(`Telegram ${method} network error`, e);
+    return null; // a Telegram outage must not break site forms or Stripe webhooks
+  }
   if (!data.ok) {
     console.error(`Telegram ${method} failed: ${data.description}`);
     return null;

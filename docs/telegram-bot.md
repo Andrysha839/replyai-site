@@ -51,3 +51,11 @@ WhatsApp (клієнтам автоматично нічого не пишемо
 Функції для бота (lib/clients.ts): createClient, listClients, getClient, setStatus,
 setPreviewUrl, setLiveUrl, setPrice, markRequestDone, markPaid, clientUrl.
 Статуси: new → in_progress → review ⇄ changes → awaiting_payment → paid → live.
+
+## Mini App (kadex.vip/tg)
+Застосунок усередині Telegram: каталог продуктів (тексти з сайту, 12 мов), демо KADEX Menu (клієнт вставляє меню або фото),
+приклади Services, заявка / «Повідомити про запуск», купівля бази Польщі, «Мої замовлення» з кнопкою «Оплатити».
+Усе йде в ту саму базу й ті самі картки в пульті. Підпис initData перевіряється на сервері токеном бота.
+Нових змінних не треба. Після Redeploy відкрий ще раз `/api/telegram/setup?secret=…`: він поставить кнопку меню бота «KADEX»
+(відкриває /tg), а в /start зʼявиться кнопка «Відкрити застосунок».
+Без Telegram сторінка /tg відкривається як звичайний сайт (для перегляду), але заявки приймає лише з Telegram.

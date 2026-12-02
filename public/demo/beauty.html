@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beauty Studio Demo · Servizi</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Figtree:wght@400;600;800&display=swap">
+<style>
+/* VOICE: calm, tidy, reassuring — a salon price list that books itself
+   IDEA: the price card by the till, turned into a booking request
+   PICTURE: flat mirror, scissors and nail-polish shapes in SVG
+   COLOUR/TYPE: plum ink on blush, gold accent; Fraunces + Figtree */
+:root{color-scheme:light dark;--bg:light-dark(#fffaf8,#1a1216);--ink:light-dark(#2b1a24,#f7ecf0);--soft:light-dark(#745f6a,#c4adb7);--plum:light-dark(#6d2a4d,#e7a6c6);--plumbg:#6d2a4d;--gold:#c9973a;--line:light-dark(#f0e0e4,#3a2830);--card:light-dark(#fdeff2,#25181e);--ok:#25995c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:110px}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:800;line-height:1.1;margin:0;text-wrap:balance}
+.demo{background:#2b1a24;color:#fff;font-size:13px;text-align:center;padding:6px 12px}
+.top{display:flex;justify-content:flex-end;padding:10px max(5vw,16px) 0}
+.lang{display:flex;border:1.5px solid var(--line);border-radius:99px;overflow:hidden}
+.lang button{border:0;background:none;color:var(--ink);font:700 14px Figtree,sans-serif;padding:8px 16px;min-height:40px;cursor:pointer}
+.lang button.on{background:var(--plumbg);color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:24px;padding:clamp(18px,3vw,40px) max(5vw,16px)}
+.hero h1{font-size:clamp(34px,6vw,54px);color:var(--plum)}
+.hero p{font-size:17px;max-width:38ch;margin:14px 0 18px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--card);border-radius:99px;padding:6px 12px;font-size:14px;font-weight:600}
+.chip.ok{background:var(--ok);color:#fff}
+.fig svg{width:100%;height:auto;max-height:300px}
+.cats{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;padding:10px max(5vw,16px);scrollbar-width:none}
+.cats button{flex:none;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:10px 16px;font:600 15px Figtree,sans-serif;min-height:44px;cursor:pointer}
+.cats button.on{background:var(--plumbg);color:#fff;border-color:var(--plumbg)}
+.band{padding:clamp(16px,3vw,36px) max(5vw,16px);max-width:1100px;margin:0 auto}
+.sec h2{font-size:28px;margin:18px 0 6px}
+.sub{color:var(--soft);margin:0 0 8px}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.item b{font-size:17px}
+.item .d{color:var(--soft);font-size:15px}
+.item .r{grid-row:1/3;grid-column:2;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.price{font-weight:800;white-space:nowrap}.dur{color:var(--soft);font-size:14px;white-space:nowrap}
+.add{width:auto;min-width:44px;height:44px;border-radius:99px;border:1.5px solid var(--plum);background:none;color:var(--plum);font:800 15px Figtree,sans-serif;padding:0 16px;cursor:pointer}
+.add.on{background:var(--plumbg);color:#fff;border-color:var(--plumbg)}
+.tag{font-size:12px;font-weight:700;color:var(--gold);margin-left:6px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.box{background:var(--card);border-radius:18px;padding:20px}.box h2{font-size:22px;margin-bottom:10px}
+.hours{width:100%;border-collapse:collapse;font-size:15px}.hours td{padding:4px 0}.hours td:last-child{text-align:right;white-space:nowrap}
+.hours tr.today td{font-weight:800;color:var(--plum)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:10;padding:12px max(4vw,12px) calc(12px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);display:flex;gap:10px;align-items:center;transform:translateY(110%);transition:transform .25s}
+.bar.show{transform:none}
+.bar .sum{flex:1;font-size:15px}.bar .sum b{font-size:19px;display:block}
+.bar button{border:0;border-radius:14px;min-height:50px;padding:0 20px;font:800 16px Figtree,sans-serif;cursor:pointer;background:var(--plumbg);color:#fff}
+.sheet{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.45);display:none;align-items:flex-end;justify-content:center}
+.sheet.show{display:flex}
+.panel{background:var(--bg);width:100%;max-width:560px;border-radius:22px 22px 0 0;padding:22px max(5vw,18px) calc(22px + env(safe-area-inset-bottom));max-height:92vh;overflow:auto}
+.panel h2{font-size:26px;margin-bottom:12px}
+.panel label{display:block;font-weight:600;font-size:15px;margin:12px 0 4px}
+.panel input,.panel select,.panel textarea{width:100%;font:16px Figtree,sans-serif;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+.lines{margin:0;padding:0;list-style:none}.lines li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.total{display:flex;justify-content:space-between;font-weight:800;font-size:18px;margin:12px 0 0}
+.ch{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ch label{margin:0;border:1.5px solid var(--line);border-radius:12px;padding:12px;text-align:center;cursor:pointer;font-weight:700;background:var(--card)}
+.ch input{position:absolute;opacity:0;width:1px;height:1px}
+.ch input:checked+span{color:var(--plum)}
+.ch label:has(input:checked){border-color:var(--plumbg);outline:2px solid var(--plumbg)}
+.ch label:has(input:focus-visible){outline:3px solid var(--gold)}
+.row{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.row>*{flex:1 1 160px;text-align:center;border:0;border-radius:14px;min-height:50px;font:800 16px Figtree,sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;text-decoration:none;padding:0 14px}
+.send{background:var(--ok);color:#fff!important}.ghost{background:var(--card);color:var(--ink)}
+.note{font-size:13px;color:var(--soft);margin-top:10px}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+footer{text-align:center;color:var(--soft);font-size:14px;padding:30px 16px}
+@media(max-width:600px){.hero{grid-template-columns:1fr}.fig{order:-1}}
+</style>
+</head>
+<body>
+<div class="demo" id="demoBar"></div>
+<div class="top"><div class="lang" role="group" aria-label="Lingua / Language"><button data-l="it" class="on">IT</button><button data-l="en">EN</button></div></div>
+
+<header class="hero">
+  <div>
+    <h1 id="hTitle"></h1>
+    <p id="hSub"></p>
+    <div class="chips"><span class="chip ok" id="openChip"></span><span class="chip" id="c1"></span><span class="chip" id="c2"></span></div>
+  </div>
+  <div class="fig" aria-hidden="true">
+    <svg viewBox="0 0 400 300">
+      <ellipse cx="200" cy="280" rx="170" ry="12" fill="#000" opacity=".12"/>
+      <ellipse cx="200" cy="140" rx="100" ry="125" fill="#c9973a"/>
+      <ellipse cx="200" cy="140" rx="88" ry="113" fill="#f6e3ea"/>
+      <path d="M130 90 Q170 60 200 70" stroke="#fff" stroke-width="10" stroke-linecap="round" fill="none" opacity=".8"/>
+      <rect x="150" y="262" width="100" height="12" rx="6" fill="#c9973a"/>
+      <g transform="translate(60 150) rotate(-18)"><rect x="0" y="0" width="22" height="90" rx="6" fill="#6d2a4d"/><rect x="4" y="-22" width="14" height="26" rx="4" fill="#2b1a24"/><rect x="0" y="40" width="22" height="8" fill="#c9973a"/></g>
+      <g transform="translate(320 120) rotate(20)" stroke="#6d2a4d" stroke-width="8" stroke-linecap="round" fill="none"><path d="M0 0 L22 110"/><path d="M26 0 L4 110"/><circle cx="2" cy="128" r="14"/><circle cx="26" cy="128" r="14"/></g>
+    </svg>
+  </div>
+</header>
+
+<nav class="cats" id="cats"></nav>
+<main class="band" id="menu"></main>
+
+<section class="band">
+  <div class="info">
+    <div class="box"><h2 id="tHours"></h2><table class="hours" id="hours"></table></div>
+    <div class="box"><h2 id="tWhere"></h2><p style="margin:0" id="pWhere"></p></div>
+    <div class="box"><h2 id="tHow"></h2><p style="margin:0" id="pHow"></p></div>
+  </div>
+</section>
+<footer id="foot"></footer>
+
+<div class="bar" id="bar"><div class="sum"><span id="cnt"></span><b id="tot"></b></div><button id="openReq"></button></div>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="rTitle">
+  <div class="panel">
+    <h2 id="rTitle"></h2>
+    <ul class="lines" id="lines"></ul>
+    <div class="total"><span id="lTot"></span><span id="tot2"></span></div>
+    <p class="note" id="durNote" style="margin:4px 0 0"></p>
+    <label for="nome" id="lName"></label><input id="nome" autocomplete="name">
+    <label for="data" id="lDate"></label><input id="data" type="date">
+    <label for="ora" id="lTime"></label><select id="ora"></select>
+    <label for="note" id="lNote"></label><textarea id="note" rows="2"></textarea>
+    <label id="lChan" style="margin-top:14px"></label>
+    <div class="ch"><label><input type="radio" name="ch" value="wa" checked><span>WhatsApp</span></label><label><input type="radio" name="ch" value="tg"><span>Telegram</span></label></div>
+    <div class="row"><a class="send" id="send" href="#" target="_blank" rel="noopener"></a><button class="ghost" id="copy"></button></div>
+    <div class="row"><button class="ghost" id="close"></button></div>
+    <p class="note" id="copyNote"></p>
+  </div>
+</div>
+
+<script>
+{
+const T={
+it:{demo:"Esempio dimostrativo: nome, servizi e prezzi sono di prova",title:"Beauty Studio Aurora",sub:"Capelli, unghie e cura del viso. Scegli i trattamenti dal telefono e invia la richiesta: ti confermiamo l'orario.",open:"Aperto oggi",closed:"Oggi chiuso",c1:"Su appuntamento",c2:"Pagamento in sede",hours:"Orari",where:"Dove siamo",pWhere:"Via Roma 1, 46035 Ostiglia (MN)<br>Parcheggio di fronte al locale.",how:"Come funziona",pHow:"Scegli i servizi, indica giorno e orario preferiti e invia la richiesta su WhatsApp o Telegram. Ti rispondiamo per confermare.",foot:"Beauty Studio Aurora · Ostiglia · Listino digitale di esempio",
+ items:(n)=>n+(n===1?" servizio":" servizi"),req:"Richiedi appuntamento",reqT:"La tua richiesta",total:"Totale",dur:"Durata stimata: ",name:"Nome",date:"Giorno preferito",time:"Orario preferito",notes:"Note",notesPh:"Es. capelli lunghi, prima volta da voi",chan:"Invia su",send:"Invia richiesta",copy:"Copia richiesta",close:"Continua a scegliere",note0:"La richiesta arriva già scritta: basta premere Invia. L'appuntamento è confermato solo dopo la nostra risposta.",copied:"Richiesta copiata: incollala nella chat.",copyFail:"Copia non riuscita: usa il pulsante Invia.",add:"Aggiungi",added:"Aggiunto",from:"da ",min:" min",
+ msg:{hi:"Ciao! Vorrei richiedere un appuntamento per:",tot:"Totale: ",dur:"Durata: ",name:"Nome: ",day:"Giorno: ",time:"Orario: ",note:"Note: ",end:"Potete confermarmi la disponibilità? Grazie!"},
+ days:["Lunedì","Martedì","Mercoledì","Giovedì","Venerdì","Sabato","Domenica"],closedW:"Chiuso",anyTime:"Qualsiasi orario",
+ cats:[["capelli","Capelli","Taglio, colore e trattamenti"],["unghie","Unghie","Mani e piedi"],["viso","Viso e corpo","Pulizia e massaggi"],["epil","Epilazione","Cera"]],
+ svc:{taglioD:["Taglio donna","Lavaggio, taglio e piega"],piega:["Piega","Per capelli corti o medi"],colore:["Colore","Colore completo, radici"],meches:["Colpi di sole","Con tonalizzante e piega","Più richiesto"],keratina:["Trattamento ricostruttivo","Maschera profonda"],taglioU:["Taglio uomo","Taglio a forbice o macchina"],semi:["Manicure semipermanente","Preparazione e smalto"],manic:["Manicure classica","Cura e smalto normale"],pedi:["Pedicure","Cura completa"],ricostr:["Ricostruzione gel","Set completo"],pulizia:["Pulizia viso","Detersione e maschera"],massaggio:["Massaggio schiena","Rilassante"],sopra:["Sopracciglia","Forma con cera"],gambe:["Gambe complete","Cera"],asc:["Ascelle","Cera"]}},
+en:{demo:"Demo example: name, services and prices are made up",title:"Beauty Studio Aurora",sub:"Hair, nails and skin care. Pick your treatments on your phone and send a request: we confirm the time.",open:"Open today",closed:"Closed today",c1:"By appointment",c2:"Pay at the salon",hours:"Opening hours",where:"Find us",pWhere:"Via Roma 1, 46035 Ostiglia (MN), Italy<br>Parking in front of the salon.",how:"How it works",pHow:"Choose your services, pick a preferred day and time, and send the request on WhatsApp or Telegram. We reply to confirm.",foot:"Beauty Studio Aurora · Ostiglia · Sample digital price list",
+ items:(n)=>n+(n===1?" service":" services"),req:"Request appointment",reqT:"Your request",total:"Total",dur:"Estimated duration: ",name:"Name",date:"Preferred day",time:"Preferred time",notes:"Notes",notesPh:"E.g. long hair, first visit",chan:"Send via",send:"Send request",copy:"Copy request",close:"Keep browsing",note0:"The message arrives already written: just press Send. The appointment is confirmed only after our reply.",copied:"Request copied: paste it into the chat.",copyFail:"Copy failed: use the Send button.",add:"Add",added:"Added",from:"from ",min:" min",
+ msg:{hi:"Hi! I'd like to request an appointment for:",tot:"Total: ",dur:"Duration: ",name:"Name: ",day:"Day: ",time:"Time: ",note:"Notes: ",end:"Can you confirm availability? Thank you!"},
+ days:["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],closedW:"Closed",anyTime:"Any time",
+ cats:[["capelli","Hair","Cut, colour and treatments"],["unghie","Nails","Hands and feet"],["viso","Face and body","Cleansing and massage"],["epil","Waxing","Wax"]],
+ svc:{taglioD:["Women's cut","Wash, cut and blow-dry"],piega:["Blow-dry","Short or medium hair"],colore:["Colour","Full colour, roots"],meches:["Highlights","With toner and blow-dry","Most requested"],keratina:["Repair treatment","Deep mask"],taglioU:["Men's cut","Scissor or clipper"],semi:["Gel manicure","Prep and polish"],manic:["Classic manicure","Care and regular polish"],pedi:["Pedicure","Full care"],ricostr:["Gel extensions","Full set"],pulizia:["Facial cleanse","Cleanse and mask"],massaggio:["Back massage","Relaxing"],sopra:["Eyebrows","Wax shaping"],gambe:["Full legs","Wax"],asc:["Underarms","Wax"]}}};
+// id, category, price, minutes
+const S=[["taglioD","capelli",30,45],["piega","capelli",15,30],["colore","capelli",45,90],["meches","capelli",70,120],["keratina","capelli",35,45],["taglioU","capelli",15,30],["semi","unghie",25,45],["manic","unghie",15,30],["pedi","unghie",30,60],["ricostr","unghie",55,90],["pulizia","viso",40,60],["massaggio","viso",35,40],["sopra","epil",8,15],["gambe","epil",28,40],["asc","epil",10,15]];
+const OPEN=[null,[9,19],[9,19],[9,19],[9,19],[9,17],null];// Mon closed, Sun closed
+const PHONE="390000000000";
+let L="it",sel=new Set();
+const q=id=>document.getElementById(id);
+const eur=n=>n.toFixed(2).replace(".",",")+" €";
+const day=(new Date().getDay()+6)%7;
+function tot(){let p=0,m=0;S.forEach(s=>{if(sel.has(s[0])){p+=s[2];m+=s[3]}});return{p,m}}
+function dur(m){const h=Math.floor(m/60),r=m%60;return (h?h+" h ":"")+(r?r+T[L].min:"")}
+function buildStatic(){
+ const t=T[L];document.documentElement.lang=L;document.title="Beauty Studio Demo · "+(L==="it"?"Servizi":"Services");
+ q("demoBar").textContent=t.demo;q("hTitle").textContent=t.title;q("hSub").textContent=t.sub;
+ q("c1").textContent=t.c1;q("c2").textContent=t.c2;
+ const o=q("openChip");const op=OPEN[day];o.textContent=op?t.open+" · "+op[0]+":00–"+op[1]+":00":t.closed;o.classList.toggle("ok",!!op);
+ q("tHours").textContent=t.hours;q("tWhere").textContent=t.where;q("pWhere").innerHTML=t.pWhere;q("tHow").textContent=t.how;q("pHow").textContent=t.pHow;q("foot").textContent=t.foot;
+ q("hours").innerHTML=t.days.map((d,i)=>`<tr class="${i===day?"today":""}"><td>${d}</td><td>${OPEN[i]?OPEN[i][0]+":00–"+OPEN[i][1]+":00":t.closedW}</td></tr>`).join("");
+ q("cats").innerHTML=t.cats.map((c,i)=>`<button data-c="${c[0]}" class="${i?"":"on"}">${c[1]}</button>`).join("");
+ q("menu").innerHTML=t.cats.map(c=>`<section class="sec" id="s-${c[0]}"><h2>${c[1]}</h2><p class="sub">${c[2]}</p>${S.filter(s=>s[1]===c[0]).map(s=>{const v=t.svc[s[0]];return `<div class="item"><b>${v[0]}${v[2]?`<span class="tag">${v[2]}</span>`:""}</b><div class="r"><span class="price">${eur(s[2])}</span><span class="dur">${dur(s[3])}</span><button class="add" data-s="${s[0]}" aria-pressed="false"></button></div><span class="d">${v[1]}</span></div>`}).join("")}</section>`).join("");
+ q("openReq").textContent=t.req;q("rTitle").textContent=t.reqT;q("lTot").textContent=t.total;
+ q("lName").textContent=t.name;q("lDate").textContent=t.date;q("lTime").textContent=t.time;q("lNote").textContent=t.notes;q("note").placeholder=t.notesPh;q("lChan").textContent=t.chan;
+ q("send").textContent=t.send;q("copy").textContent=t.copy;q("close").textContent=t.close;q("copyNote").textContent=t.note0;
+ const slots=[t.anyTime];for(let h=9;h<19;h++)for(const m of["00","30"])slots.push(h+":"+m);
+ const cur=q("ora").value;q("ora").innerHTML=slots.map(s=>`<option>${s}</option>`).join("");
+ observe();render();
+}
+function render(){
+ const t=T[L],x=tot();
+ document.querySelectorAll(".add").forEach(b=>{const on=sel.has(b.dataset.s);b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);b.textContent=on?"✓ "+t.added:"+ "+t.add});
+ q("cnt").textContent=t.items(sel.size);q("tot").textContent=eur(x.p)+" · "+dur(x.m);
+ q("tot2").textContent=eur(x.p);q("durNote").textContent=t.dur+dur(x.m);
+ q("bar").classList.toggle("show",sel.size>0);
+ q("lines").innerHTML=S.filter(s=>sel.has(s[0])).map(s=>`<li><span>${t.svc[s[0]][0]}</span><span class="price">${eur(s[2])}</span></li>`).join("");
+ upd();
+}
+function message(){
+ const t=T[L],m=t.msg,x=tot();
+ const lines=S.filter(s=>sel.has(s[0])).map(s=>"• "+t.svc[s[0]][0]+" ("+eur(s[2])+")");
+ const d=q("data").value,n=q("nome").value.trim(),no=q("note").value.trim();
+ return [m.hi,...lines,m.tot+eur(x.p),m.dur+dur(x.m),m.name+(n||"-"),d?m.day+d:"",m.time+q("ora").value,no?m.note+no:"",m.end].filter(Boolean).join("\n");
+}
+function upd(){
+ const ch=document.querySelector("input[name=ch]:checked").value,msg=message();
+ q("send").href=ch==="wa"?"https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg):"https://t.me/share/url?url="+encodeURIComponent("https://kadex.vip")+"&text="+encodeURIComponent(msg);
+}
+document.addEventListener("click",e=>{
+ const b=e.target.closest("[data-s]"),c=e.target.closest("[data-c]"),l=e.target.closest("[data-l]");
+ if(b){const k=b.dataset.s;sel.has(k)?sel.delete(k):sel.add(k);render()}
+ if(c)q("s-"+c.dataset.c).scrollIntoView({behavior:"smooth",block:"start"});
+ if(l&&l.dataset.l!==L){L=l.dataset.l;document.querySelectorAll(".lang button").forEach(x=>x.classList.toggle("on",x===l));buildStatic()}
+});
+const sheet=q("sheet");
+q("openReq").onclick=()=>{sheet.classList.add("show");upd()};
+q("close").onclick=()=>sheet.classList.remove("show");
+sheet.addEventListener("click",e=>{if(e.target===sheet)sheet.classList.remove("show")});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")sheet.classList.remove("show")});
+["nome","data","ora","note"].forEach(id=>q(id).addEventListener("input",upd));
+document.querySelectorAll("input[name=ch]").forEach(r=>r.addEventListener("change",upd));
+q("copy").onclick=async()=>{try{await navigator.clipboard.writeText(message());q("copyNote").textContent=T[L].copied}catch(err){q("copyNote").textContent=T[L].copyFail}};
+let io;function observe(){if(io)io.disconnect();io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){const id=en.target.id.slice(2);q("cats").querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.c===id))}})},{rootMargin:"-40% 0px -55% 0px"});document.querySelectorAll(".sec").forEach(s=>io.observe(s))}
+if((navigator.language||"").toLowerCase().startsWith("en")){L="en";document.querySelectorAll(".lang button").forEach(x=>x.classList.toggle("on",x.dataset.l==="en"))}
+buildStatic();
+}
+</script>
+</body>
+</html>
