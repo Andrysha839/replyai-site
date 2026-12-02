@@ -71,6 +71,7 @@ export type Client = {
   requests: ChangeRequest[];
   previewUrl?: string; // посилання на превʼю меню, ставить Андрій
   liveUrl?: string; // фінальне посилання на меню
+  menuSlug?: string; // slug опублікованого меню (menu:{slug}), яке клієнт може редагувати сам
   payment: {
     amountCents?: number; // разова оплата, напр. 19000 = €190
     monthlyCents?: number; // підписка (хостинг/підтримка), напр. 1900 = €19/міс
@@ -194,9 +195,17 @@ export const setPreviewUrl = (id: string, url: string) =>
     addEvent(c, "preview", { url });
   });
 
+/** slug меню з liveUrl виду https://kadex.vip/m/<slug>, якщо menuSlug не задано. */
+export function menuSlugOf(c: Pick<Client, "menuSlug" | "liveUrl">): string | undefined {
+  if (c.menuSlug) return c.menuSlug;
+  const m = c.liveUrl?.match(/\/m\/([a-z0-9-]{3,60})(?:[/?#]|$)/);
+  return m?.[1];
+}
+
 export const setLiveUrl = (id: string, url: string) =>
   mutate(id, (c) => {
     c.liveUrl = url;
+    c.menuSlug = menuSlugOf({ liveUrl: url }) ?? c.menuSlug;
     c.status = "live";
     addEvent(c, "live", { url });
   });
@@ -242,6 +251,7 @@ export function toPublic(c: Client): PublicClient {
   const { id, events, reminders, contact, token, files, ...rest } = c;
   return {
     ...rest,
+    menuSlug: menuSlugOf(c),
     files: files.map(({ pathname, ...f }) => f), // eslint-disable-line @typescript-eslint/no-unused-vars
   };
 }

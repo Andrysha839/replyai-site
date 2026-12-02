@@ -2,7 +2,7 @@
 import { randomBytes, timingSafeEqual } from "crypto";
 import { kv, kvEnabled, kvGetJson } from "./kv";
 
-export type MenuItem = { name: string; desc?: string; price?: number };
+export type MenuItem = { name: string; desc?: string; price?: number; soldOut?: boolean };
 export type MenuCategory = { title: string; items: MenuItem[] };
 export type Menu = {
   slug: string;
@@ -149,6 +149,7 @@ export function sanitize(cats: unknown): MenuCategory[] {
         name: String(i?.name ?? "").slice(0, 100),
         desc: i?.desc ? String(i.desc).slice(0, 300) : undefined,
         price: typeof i?.price === "number" && isFinite(i.price) ? i.price : undefined,
+        soldOut: i?.soldOut === true ? true : undefined,
       })).filter((i: MenuItem) => i.name),
     }))
     .filter((c) => c.title && c.items.length);

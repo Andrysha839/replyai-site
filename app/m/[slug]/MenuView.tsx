@@ -38,11 +38,11 @@ export default function MenuView({ menu }: { menu: Menu }) {
               return (
                 <li key={k} className="flex items-start justify-between gap-3 py-3">
                   <div>
-                    <div className="font-medium">{i.name}</div>
+                    <div className={`font-medium ${i.soldOut ? "text-neutral-400 line-through" : ""}`}>{i.name}{i.soldOut && <span className="ml-2 text-xs font-semibold no-underline">Esaurito</span>}</div>
                     {i.desc && <div className="text-sm text-neutral-600">{i.desc}</div>}
                     {i.price != null && <div className="text-sm font-semibold">{eur(i.price)}</div>}
                   </div>
-                  {live && (
+                  {live && !i.soldOut && (
                     <div className="flex shrink-0 items-center gap-2">
                       {q > 0 && (
                         <>

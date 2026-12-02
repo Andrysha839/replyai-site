@@ -18,6 +18,8 @@ export function demoClient(s: unknown): PublicClient {
         ? [{ id: "r1", text: "La Margherita costa 7 €, togliere la Diavola", at: ts, done: status !== "changes" }]
         : [],
     previewUrl: "https://claude.ai/artifact/188tDr94bNUR5gDfBSoPcY",
+    menuSlug: status === "live" ? "demo" : undefined,
+    subscription: status === "live" ? { active: true } : undefined,
     liveUrl: status === "live" ? "https://claude.ai/artifact/188tDr94bNUR5gDfBSoPcY" : undefined,
     payment: { currency: "eur", status: status === "paid" || status === "live" ? "paid" : "none", amountCents: 19000, monthlyCents: 1900 },
     createdAt: ts,
