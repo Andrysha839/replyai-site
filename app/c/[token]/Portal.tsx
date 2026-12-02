@@ -79,6 +79,9 @@ const T = {
     errBig: "File troppo grande (max 4 MB).",
     contactQ: "Domande? Rispondi pure al nostro messaggio WhatsApp.",
     privacy: "Privacy",
+    dataSec: "I tuoi dati",
+    dataTxt: "Usiamo solo ciò che ci mandi (dati del locale, foto del menu) per preparare il tuo menu. I file sono privati e si vedono solo da questa pagina. Il pagamento avviene su Stripe: non vediamo mai il numero della tua carta. Non vendiamo i dati. Puoi chiederci di cancellarli quando vuoi. Non condividere questo link: chi lo ha può aprire la pagina.",
+    dataLink: "Come funziona e come proteggiamo i dati",
     paidBanner: "Grazie! Il pagamento è stato registrato.",
   },
   en: {
@@ -144,6 +147,9 @@ const T = {
     errBig: "File too large (max 4 MB).",
     contactQ: "Questions? Just reply to our WhatsApp message.",
     privacy: "Privacy",
+    dataSec: "Your data",
+    dataTxt: "We use only what you send us (venue details, menu photos) to prepare your menu. Files are private and visible only from this page. Payment happens on Stripe: we never see your card number. We do not sell data. You can ask us to delete it at any time. Please do not share this link: anyone who has it can open this page.",
+    dataLink: "How it works and how we protect your data",
     paidBanner: "Thank you! Your payment has been recorded.",
   },
 } as const;
@@ -312,6 +318,14 @@ export default function Portal({
         </section>
 
         <Requests client={client} t={t} api={api} onDone={() => router.refresh()} />
+
+        <section className={card}>
+          <h2 className="text-[18px] font-bold">{t.dataSec}</h2>
+          <p className="mt-1 text-[15px] text-black/55">{t.dataTxt}</p>
+          <a href={`/${lang}/how-it-works`} className="mt-3 inline-block text-[15px] font-medium underline">
+            {t.dataLink}
+          </a>
+        </section>
 
         <footer className="px-1 pt-4 text-center text-[13px] text-black/45">
           <p>{t.contactQ}</p>

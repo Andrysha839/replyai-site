@@ -4,7 +4,7 @@ import { TRANSLATED } from "@/lib/langs";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://www.kadex.vip";
-  const paths = ["", "/about", "/privacy", "/terms", ...productSlugs.map((s) => `/products/${s}`)];
+  const paths = ["", "/about", "/how-it-works", "/privacy", "/terms", ...productSlugs.map((s) => `/products/${s}`)];
   const out: MetadataRoute.Sitemap = paths.flatMap((p) =>
     TRANSLATED.map((l) => ({
       url: `${base}/${l}${p}`,
