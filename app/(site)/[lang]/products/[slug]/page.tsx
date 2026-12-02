@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   const { lang, slug } = await params;
   const t = translations[lang] ?? translations.en;
   const p = t.solutionsList.find((x: any) => x.slug === slug);
-  return p ? { title: `${p.name} — KADEX`, description: p.tagline, alternates: alternates(lang, `/products/${slug}`) } : {};
+  return p ? { title: `${p.name} — KADEX`, description: p.tagline, alternates: alternates(lang, `/products/${slug}`), openGraph: { title: `${p.name} — KADEX`, description: p.tagline, url: `https://www.kadex.vip/${lang}/products/${slug}`, siteName: "KADEX", type: "website" } } : {};
 }
 
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {

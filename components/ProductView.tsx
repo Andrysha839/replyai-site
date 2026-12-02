@@ -8,8 +8,12 @@ import { useEffect, useState } from "react";
 import { useBusiness } from "./BusinessPicker";
 import { markViewed, pickOthers, readViewed } from "@/lib/businesses";
 
+const DEMO: Record<string, string> = {
+  en: "View live demo", it: "Vedi un esempio dal vivo", uk: "Дивитись демо", pl: "Zobacz demo na żywo",
+};
+
 export default function ProductView({ slug }: { slug: string }) {
-  const { t, fallback, h } = useSite();
+  const { t, fallback, h, lang } = useSite();
   const business = useBusiness();
   const [viewed, setViewed] = useState<string[]>([]);
   useEffect(() => {
@@ -54,13 +58,18 @@ export default function ProductView({ slug }: { slug: string }) {
         </div>
       )}
 
-      {p.pricing && <p className="mt-10 text-[13px] tracking-[0.14em] text-[#d7c6a5]">{p.pricing}</p>}
+      {p.pricing && !p.soon && <p className="mt-10 text-[13px] tracking-[0.14em] text-[#d7c6a5]">{p.pricing}</p>}
 
       <div className="mt-10 flex flex-wrap items-center gap-6">
-        {p.cta && (
+        {p.cta && !p.soon && (
           <Link href={h(`/?p=${p.slug}#contact`)} className="bg-[#d7c6a5] px-6 py-3 text-[13px] font-medium tracking-[0.14em] text-[#111211] transition hover:bg-white">
             {p.cta.label}
           </Link>
+        )}
+        {p.slug === "menu" && (
+          <a href="/m/demo" className="border border-[#d7c6a5] px-6 py-3 text-[13px] font-medium tracking-[0.14em] text-[#d7c6a5] transition hover:bg-[#d7c6a5] hover:text-[#111211]">
+            {DEMO[lang] ?? DEMO.en}
+          </a>
         )}
         {p.soon && (
           <a

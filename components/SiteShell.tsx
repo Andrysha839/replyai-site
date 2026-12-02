@@ -11,7 +11,7 @@ const SiteCtx = createContext<Ctx>({ lang: "en", t: translations.en, fallback: f
 export const useSite = () => useContext(SiteCtx);
 
 const SOCIAL = {
-  x: "https://twitter.com/KadexVIP",
+  x: "https://x.com/KadexVIP",
   ig: "https://www.instagram.com/kadex.vip",
   fb: "https://www.facebook.com/Kadex.vip/",
 };

@@ -9,6 +9,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
     title: `KADEX — ${t.heroTitle.join(" ")}`,
     description: t.heroDesc,
     alternates: alternates(lang, ""),
+    openGraph: { title: "KADEX", description: t.heroDesc, url: `https://www.kadex.vip/${lang}`, siteName: "KADEX", type: "website" },
   };
 }
 

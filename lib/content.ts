@@ -3922,3 +3922,10 @@ export const translations: Record<string, any> = {
 
 
 export const productSlugs = ["menu", "group", "reply", "maps", "social", "site", "shifts", "stock", "services", "pro"];
+
+// Статус «Скоро»: працюючим продуктом лишається тільки KADEX Menu (рішення 02.12.2026).
+// Щоб знову відкрити продукт, прибрати його slug зі списку.
+const SOON_SLUGS = ["maps", "social", "site", "services", "pro"];
+for (const t of Object.values(translations)) {
+  for (const p of t.solutionsList ?? []) if (SOON_SLUGS.includes(p.slug)) p.soon = true;
+}
