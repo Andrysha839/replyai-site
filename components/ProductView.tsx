@@ -12,6 +12,10 @@ const DEMO: Record<string, string> = {
   en: "View live demo", it: "Vedi un esempio dal vivo", uk: "Дивитись демо", pl: "Zobacz demo na żywo",
 };
 
+const DEMO_BEAUTY: Record<string, string> = { en: "Beauty salon demo", it: "Demo centro estetico", uk: "Демо б'юті-салону", pl: "Demo salonu beauty" };
+const DEMO_AUTO: Record<string, string> = { en: "Auto repair demo", it: "Demo officina", uk: "Демо СТО", pl: "Demo warsztatu" };
+const demoBtn = "border border-[#d7c6a5] px-6 py-3 text-[13px] font-medium tracking-[0.14em] text-[#d7c6a5] transition hover:bg-[#d7c6a5] hover:text-[#111211]";
+
 export default function ProductView({ slug }: { slug: string }) {
   const { t, fallback, h, lang } = useSite();
   const business = useBusiness();
@@ -70,6 +74,12 @@ export default function ProductView({ slug }: { slug: string }) {
           <a href="/m/demo" className="border border-[#d7c6a5] px-6 py-3 text-[13px] font-medium tracking-[0.14em] text-[#d7c6a5] transition hover:bg-[#d7c6a5] hover:text-[#111211]">
             {DEMO[lang] ?? DEMO.en}
           </a>
+        )}
+        {p.slug === "services" && (
+          <>
+            <a href="/demo/beauty.html" className={demoBtn}>{DEMO_BEAUTY[lang] ?? DEMO_BEAUTY.en}</a>
+            <a href="/demo/auto.html" className={demoBtn}>{DEMO_AUTO[lang] ?? DEMO_AUTO.en}</a>
+          </>
         )}
         {p.soon && (
           <a
