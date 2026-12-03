@@ -279,6 +279,7 @@ export default function Portal({
           slug={client.menuSlug}
           hasFiles={menuFiles.length > 0}
           currentStyle={client.menuStyle}
+          check={client.menuCheck}
           demo={demo}
           onChange={() => router.refresh()}
         />

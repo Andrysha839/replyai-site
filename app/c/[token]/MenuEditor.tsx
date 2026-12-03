@@ -24,6 +24,7 @@ const S = {
     sub: "Abbonamento",
     subHint: "Cambia carta, vedi le fatture o disdici.",
     manage: "Gestisci abbonamento",
+    confirm: "Controllato, ok",
     mPrices: "Prezzi",
     mDishes: "Piatti",
     mSections: "Sezioni",
@@ -46,6 +47,7 @@ const S = {
     sub: "Subscription",
     subHint: "Change card, see invoices or cancel.",
     manage: "Manage subscription",
+    confirm: "Checked, OK",
     mPrices: "Prices",
     mDishes: "Dishes",
     mSections: "Sections",
@@ -151,7 +153,7 @@ export function MenuEditor({ api, lang, liveUrl, demo }: { api: string; lang: La
             {mode !== "sections" && c.items.map((i, ii) => (
               mode === "prices" ? (
               <div key={ii} className="flex items-center gap-2">
-                <div className={`flex-1 text-[16px] ${i.soldOut ? "text-black/40 line-through" : ""}`}>{i.name || "—"}</div>
+                <div className={`flex-1 text-[16px] ${i.soldOut ? "text-black/40 line-through" : ""}`}>{i.check && <button type="button" title="OK" onClick={() => touch((n) => (n[ci].items[ii].check = undefined))} className="mr-1">⚠</button>}{i.name || "—"}</div>
                 <input
                   inputMode="decimal"
                   aria-label={t.price}
@@ -171,6 +173,11 @@ export function MenuEditor({ api, lang, liveUrl, demo }: { api: string; lang: La
               </div>
               ) : (
               <div key={ii} className="space-y-2 rounded-2xl bg-black/[0.03] p-3">
+                {i.check && (
+                  <button type="button" onClick={() => touch((n) => (n[ci].items[ii].check = undefined))} className="min-h-11 rounded-full bg-amber-100 px-3 text-[13px] font-semibold text-amber-900">
+                    ⚠ {t.confirm}
+                  </button>
+                )}
                 <div className="flex gap-2">
                   <label className="block flex-1">
                     <span className="text-[13px] text-black/60">{t.name}</span>
@@ -281,6 +288,9 @@ const AI = {
     noai: "Il servizio non è ancora attivo. Ti scriviamo noi.",
     style: "Scegli lo stile",
     names: { trattoria: "Trattoria", moderno: "Moderno", notte: "Notte" },
+    checked: "Controllato due volte dall'IA. Ecco cosa guardare:",
+    unchecked: "Controlla bene piatti e prezzi prima di approvare.",
+    checkHint: "I piatti con ⚠ nel menu sono da confermare.",
     qr: "QR code da stampare",
     qrHint: "Per i tavoli: apri, premi Stampa e scegli «Salva come PDF».",
   },
@@ -294,6 +304,9 @@ const AI = {
     noai: "This service is not active yet. We'll write to you.",
     style: "Pick a style",
     names: { trattoria: "Trattoria", moderno: "Modern", notte: "Night" },
+    checked: "Double-checked by AI. Here is what to look at:",
+    unchecked: "Check dishes and prices carefully before approving.",
+    checkHint: "Items marked ⚠ in the menu need your confirmation.",
     qr: "Printable QR code",
     qrHint: "For tables: open it, press Print and choose “Save as PDF”.",
   },
@@ -305,6 +318,7 @@ export function MenuStudio({
   slug,
   hasFiles,
   currentStyle,
+  check,
   demo,
   onChange,
 }: {
@@ -313,6 +327,7 @@ export function MenuStudio({
   slug?: string;
   hasFiles: boolean;
   currentStyle?: MenuStyle;
+  check?: { issues: { where: string; note: string }[]; verified: boolean };
   demo: boolean;
   onChange: () => void;
 }) {
@@ -351,7 +366,23 @@ export function MenuStudio({
       {state === "noai" && <p className="mt-2 text-[14px] text-black/60">{t.noai}</p>}
       {slug && (
         <>
-          <div className="mt-2 text-[15px] font-medium">{t.style}</div>
+          {check && (
+            <div className="mt-3 rounded-2xl bg-[#f6efe2] p-4 text-[14px]">
+              <div className="font-semibold">{check.verified ? t.checked : t.unchecked}</div>
+              {check.issues.length > 0 && (
+                <ul className="mt-2 list-disc space-y-1 pl-5">
+                  {check.issues.map((i, n) => (
+                    <li key={n}>
+                      {i.where && <b>{i.where}: </b>}
+                      {i.note}
+                    </li>
+                  ))}
+                </ul>
+              )}
+              <p className="mt-2 text-black/55">{t.checkHint}</p>
+            </div>
+          )}
+          <div className="mt-4 text-[15px] font-medium">{t.style}</div>
           <div className="mt-3 grid grid-cols-3 gap-2">
             {MENU_STYLES.map((s) => (
               <button
