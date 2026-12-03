@@ -197,4 +197,67 @@ export const howItWorks: Record<string, HowDoc> = {
       },
     ],
   },
+  pl: {
+    title: "Jak to działa i jak chronimy Twoje dane",
+    updated: "Ostatnia aktualizacja: 2 grudnia 2026",
+    intro:
+      "Prosty przewodnik, przed zakupem lub po nim: co robi KADEX, jak połączone są elementy, jakie dane zbieramy i co je chroni. Jesteśmy małym, niezależnym zespołem, więc opisujemy tylko to, co naprawdę istnieje, i nie obiecujemy rzeczy, których nie możemy spełnić.",
+    sections: [
+      {
+        h: "1. Co możesz kupić",
+        p: [
+          "KADEX Menu: cyfrowe menu dla lokalu z kodem QR na stoliki i zamówieniem, które przychodzi już napisane na WhatsApp lokalu.",
+          "Bazy firm: arkusz firm (nazwa, telefon, strona, kategoria, miasto, adres) zebranych z publicznych źródeł, takich jak Google Maps. Nie zawierają adresów email ani numerów NIP.",
+          "ReplyAI i TurniFlow są oznaczone „Wkrótce” i nie są jeszcze w sprzedaży.",
+        ],
+      },
+      {
+        h: "2. Jak połączone są elementy (KADEX Menu)",
+        p: [
+          "1) Wysyłasz zdjęcie menu i podstawowe dane lokalu przez swoją osobistą stronę kadex.vip/c/<twój prywatny kod>. Możesz też napisać do nas na WhatsApp lub Telegram.",
+          "2) Przygotowujemy menu i pokazujemy podgląd na tej samej stronie. Tam je zatwierdzasz albo prosisz o zmiany.",
+          "3) Płacisz na stronie płatności Stripe. Po płatności publikujemy menu pod adresem kadex.vip/m/<nazwa> i wysyłamy kod QR, zwykle w ciągu 24 godzin.",
+          "4) Twój gość otwiera menu z kodu QR, wybiera dania i dotyka przycisku zamówienia. Telefon otwiera WhatsApp z zamówieniem już napisanym na Twój numer. Zamówienie idzie od gościa do Ciebie przez WhatsApp: nie przechodzi przez serwer KADEX i go nie przechowujemy.",
+        ],
+      },
+      {
+        h: "3. Jakie dane zbieramy",
+        p: [
+          "Od Ciebie jako klienta: nazwa lokalu, adres, godziny otwarcia, numer WhatsApp do zamówień, opcjonalnie Instagram, zdjęcia menu, logo, zdjęcia lokalu oraz prośby o zmiany, które piszesz. Jeśli się z nami kontaktujesz, także imię i telefon lub email.",
+          "Płatność: płacisz na własnej stronie Stripe. Numer Twojej karty nigdy nie trafia do KADEX. Otrzymujemy tylko potwierdzenie płatności, kwotę i dane kontaktowe przekazane przez Stripe (na przykład imię i email).",
+          "Od odwiedzających stronę: żadnych reklamowych ani śledzących plików cookie. Używamy statystyk odwiedzin bez cookie (Vercel Web Analytics), które liczą wyświetlenia bez identyfikowania osoby. Wybrany język jest zapamiętany w Twojej przeglądarce.",
+          "Od gości lokalu: cyfrowe menu nie prosi ich o żadne dane osobowe.",
+          "Dla baz: firmy pochodzą z publicznych źródeł. Część to jednoosobowe działalności, więc ich dane mogą być danymi osobowymi w rozumieniu RODO. Kupujący odpowiada za zgodne z prawem wykorzystanie, w szczególności do marketingu.",
+        ],
+      },
+      {
+        h: "4. Gdzie są dane i kto je widzi",
+        p: [
+          "Strona i kod serwera: Vercel (hosting).",
+          "Dane klientów i zgłoszenia: Upstash Redis, baza danych w chmurze.",
+          "Przesłane zdjęcia i pliki: Vercel Blob w trybie prywatnym. Pliki nie są publiczne: są udostępniane tylko przez Twoją osobistą stronę, która wymaga prywatnego kodu.",
+          "Płatności: Stripe, niezależna firma płatnicza, która przetwarza dane kart według własnych standardów bezpieczeństwa.",
+          "Wiadomości: WhatsApp (Meta) i Telegram. Telegrama używamy wewnętrznie, aby otrzymywać powiadomienia o nowych zgłoszeniach i działaniach klientów.",
+          "Tekst menu: aby odczytać sfotografowane menu, możemy użyć usługi AI (API Anthropic) w naszym narzędziu wewnętrznym. Nie używamy Twoich plików do profili reklamowych i nie sprzedajemy danych.",
+          "Wewnątrz KADEX dane widzi tylko założyciel, który prowadzi usługę. Obecnie nie ma pracowników ani podwykonawców z dostępem.",
+          "Menu opublikowane pod kadex.vip/m/<nazwa> jest z założenia publiczne: pokazuje informacje, które sam zdecydowałeś się opublikować (dania, ceny, adres, godziny, numer WhatsApp).",
+        ],
+      },
+      {
+        h: "5. Jak to jest chronione, szczerze",
+        p: [
+          "Co robimy: wszystkie połączenia używają HTTPS. Twoja osobista strona otwiera się tylko z długim losowym kodem (około 144 bity losowości, nie do odgadnięcia) i jest ukryta przed wyszukiwarkami. Pliki są przechowywane prywatnie. Formularze mają limity zapytań i ochronę przed spamem. Klucze dostępu są w ustawieniach hostingu, a nie w publicznym kodzie. Powiadomienia wewnętrzne trafiają na prywatny czat Telegram.",
+          "Czego nie mamy: KADEX nie ma własnej certyfikacji bezpieczeństwa (jak ISO 27001) i nie przeszedł niezależnego audytu. Ochrona opiera się na naszych dostawcach (Vercel, Upstash, Stripe) i starannej konfiguracji. Kto ma Twój prywatny link, może otworzyć Twoją stronę, więc nie udostępniaj go publicznie.",
+          "Żaden system nie jest idealnie bezpieczny. Jeśli dowiemy się, że Twoje dane osobowe zostały ujawnione, powiadomimy Ciebie i organy tam, gdzie wymaga tego prawo.",
+        ],
+      },
+      {
+        h: "6. Jak długo przechowujemy i Twoje prawa",
+        p: [
+          "Zgłoszenia i korespondencja są przechowywane do 24 miesięcy od ostatniego kontaktu, chyba że prawo wymaga dłużej. W każdej chwili możesz poprosić o wgląd, poprawienie, eksport lub usunięcie swoich danych, w tym przesłanych plików, pisząc na hello@kadex.vip. Usunięte menu przestaje być dostępne.",
+          "Szczegóły w Polityce prywatności i Warunkach usługi.",
+        ],
+      },
+    ],
+  },
 };
