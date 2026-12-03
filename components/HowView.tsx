@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useSite } from "./SiteShell";
 import { howItWorks } from "@/lib/howItWorks";
+import HowDiagram from "./HowDiagram";
 
 export default function HowView() {
   const { lang, t, fallback, h } = useSite();
@@ -12,6 +13,7 @@ export default function HowView() {
       <h1 className="mt-8 text-4xl font-semibold tracking-[-0.04em] md:text-5xl">{doc.title}</h1>
       <p className="mt-4 text-sm text-white/40">{doc.updated}</p>
       <p className="mt-8 text-lg leading-8 text-white/75">{doc.intro}</p>
+      <HowDiagram lang={lang} />
       <div className="mt-12 space-y-10">
         {doc.sections.map((s) => (
           <section key={s.h}>
