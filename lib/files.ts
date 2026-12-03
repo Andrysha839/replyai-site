@@ -31,3 +31,11 @@ export async function readFile(pathname: string): Promise<ReadableStream | Buffe
     return null;
   }
 }
+
+/** Читає файл повністю в памʼять (для розпізнавання меню). */
+export async function readFileBuffer(pathname: string): Promise<Buffer | null> {
+  const f = await readFile(pathname);
+  if (!f) return null;
+  if (Buffer.isBuffer(f)) return f;
+  return Buffer.from(await new Response(f as ReadableStream).arrayBuffer());
+}

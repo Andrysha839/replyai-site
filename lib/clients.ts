@@ -71,6 +71,7 @@ export type Client = {
   requests: ChangeRequest[];
   previewUrl?: string; // посилання на превʼю меню, ставить Андрій
   liveUrl?: string; // фінальне посилання на меню
+  menuStyle?: "trattoria" | "moderno" | "notte"; // обране клієнтом оформлення
   menuSlug?: string; // slug опублікованого меню (menu:{slug}), яке клієнт може редагувати сам
   payment: {
     amountCents?: number; // разова оплата, напр. 19000 = €190

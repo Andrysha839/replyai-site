@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { MenuEditor, BillingCard } from "./MenuEditor";
+import { MenuEditor, MenuStudio, BillingCard } from "./MenuEditor";
 import type { PublicClient, ClientStatus, FileKind } from "@/lib/clients";
 
 type Lang = "it" | "en";
@@ -273,9 +273,17 @@ export default function Portal({
 
         <NextAction client={client} t={t} api={api} onDone={() => router.refresh()} />
 
-        {(client.status === "live" || client.payment.status === "paid") && client.menuSlug && (
-          <MenuEditor api={api} lang={lang} liveUrl={client.liveUrl} demo={demo} />
-        )}
+        <MenuStudio
+          api={api}
+          lang={lang}
+          slug={client.menuSlug}
+          hasFiles={menuFiles.length > 0}
+          currentStyle={client.menuStyle}
+          demo={demo}
+          onChange={() => router.refresh()}
+        />
+
+        {client.menuSlug && <MenuEditor api={api} lang={lang} liveUrl={client.liveUrl || client.previewUrl} demo={demo} />}
 
         {client.subscription?.active && <BillingCard api={api} lang={lang} demo={demo} />}
 

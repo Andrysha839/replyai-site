@@ -1,6 +1,9 @@
 import { NextResponse } from "next/server";
 import { addEvent, saveClient } from "@/lib/clients";
 import { clean, clientFromParams, notifyClientAction } from "@/lib/portal";
+import { syncVenue } from "@/lib/clientmenu";
+import { getMenu, saveMenu } from "@/lib/menu";
+import { menuSlugOf } from "@/lib/clients";
 import { esc } from "@/lib/telegram";
 
 const FIELDS = ["name", "address", "hours", "whatsapp", "instagram", "notes"] as const;
@@ -32,6 +35,12 @@ export async function POST(req: Request, { params }: { params: Promise<{ token: 
 
   addEvent(c, "venue", { fields: changed.length });
   await saveClient(c);
+  const slug = menuSlugOf(c);
+  const menu = slug ? await getMenu(slug) : null;
+  if (menu && !menu.demo) {
+    syncVenue(menu, c);
+    await saveMenu(menu);
+  }
   await notifyClientAction(c, "📝", `Оновив дані закладу:\n${changed.join("\n")}`);
   return NextResponse.json({ ok: true });
 }

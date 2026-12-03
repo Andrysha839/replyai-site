@@ -4,7 +4,12 @@ import { kv, kvEnabled, kvGetJson } from "./kv";
 
 export type MenuItem = { name: string; desc?: string; price?: number; soldOut?: boolean };
 export type MenuCategory = { title: string; items: MenuItem[] };
+export type MenuStyle = "trattoria" | "moderno" | "notte";
+export const MENU_STYLES: MenuStyle[] = ["trattoria", "moderno", "notte"];
+export const isMenuStyle = (v: unknown): v is MenuStyle => MENU_STYLES.includes(v as MenuStyle);
+
 export type Menu = {
+  style?: MenuStyle; // оформлення, яке обирає клієнт
   slug: string;
   name: string;
   address?: string;
@@ -110,6 +115,11 @@ export function parseMenuText(text: string): MenuCategory[] {
 
 /** Розбір фото меню через Claude (потрібен ANTHROPIC_API_KEY у Vercel). */
 export async function parseMenuImage(base64: string, mediaType: string): Promise<MenuCategory[]> {
+  return parseMenuFile(base64, mediaType);
+}
+
+/** Фото або PDF меню → категорії (Claude). */
+export async function parseMenuFile(base64: string, mediaType: string): Promise<MenuCategory[]> {
   const key = process.env.ANTHROPIC_API_KEY;
   if (!key) throw new Error("no_ai_key");
   const res = await fetch("https://api.anthropic.com/v1/messages", {
@@ -122,10 +132,12 @@ export async function parseMenuImage(base64: string, mediaType: string): Promise
         {
           role: "user",
           content: [
-            { type: "image", source: { type: "base64", media_type: mediaType, data: base64 } },
+            mediaType === "application/pdf"
+              ? { type: "document", source: { type: "base64", media_type: mediaType, data: base64 } }
+              : { type: "image", source: { type: "base64", media_type: mediaType, data: base64 } },
             {
               type: "text",
-              text: 'Extract the restaurant menu from this photo. Keep the original language and spelling. Reply ONLY with JSON: {"categories":[{"title":string,"items":[{"name":string,"desc":string|null,"price":number|null}]}]}. Prices in euro as numbers. Do not invent items.',
+              text: 'Extract the restaurant menu from this file (photo or PDF). Keep the original language and spelling. Reply ONLY with JSON: {"categories":[{"title":string,"items":[{"name":string,"desc":string|null,"price":number|null}]}]}. Prices in euro as numbers. Do not invent items.',
             },
           ],
         },
