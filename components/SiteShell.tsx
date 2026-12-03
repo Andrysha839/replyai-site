@@ -10,6 +10,11 @@ type Ctx = { lang: string; t: any; fallback: boolean; h: (path: string) => strin
 const SiteCtx = createContext<Ctx>({ lang: "en", t: translations.en, fallback: false, h: (p) => p });
 export const useSite = () => useContext(SiteCtx);
 
+const HOW_LABEL: Record<string, string> = {
+  uk: "ЯК ЦЕ ПРАЦЮЄ", it: "COME FUNZIONA", pl: "JAK TO DZIAŁA", de: "SO FUNKTIONIERT ES", fr: "COMMENT ÇA MARCHE",
+  es: "CÓMO FUNCIONA", pt: "COMO FUNCIONA", nl: "HOE HET WERKT", zh: "运作方式", ar: "كيف يعمل", ja: "仕組み",
+};
+
 const SOCIAL = {
   x: "https://x.com/KadexVIP",
   ig: "https://www.instagram.com/kadex.vip",
@@ -277,7 +282,7 @@ export default function SiteShell({ children, urlLang }: { children: React.React
             <div className="flex flex-wrap gap-8 text-[13px] tracking-[0.15em] text-white/50">
               <Link href={h("/#products")} className="hover:text-white">{t.navSolutions}</Link>
               <Link href={h("/about")} className="hover:text-white">{t.navAbout}</Link>
-              <Link href={h("/how-it-works")} className="hover:text-white">{lang === "uk" ? "ЯК ЦЕ ПРАЦЮЄ" : lang === "it" ? "COME FUNZIONA" : lang === "pl" ? "JAK TO DZIAŁA" : "HOW IT WORKS"}</Link>
+              <Link href={h("/how-it-works")} className="hover:text-white">{HOW_LABEL[lang] ?? "HOW IT WORKS"}</Link>
               <Link href={h("/privacy")} className="hover:text-white">{t.navPrivacy}</Link>
               <Link href={h("/terms")} className="hover:text-white">{t.navTerms}</Link>
               <a href="mailto:hello@kadex.vip" className="hover:text-white">HELLO@KADEX.VIP</a>
