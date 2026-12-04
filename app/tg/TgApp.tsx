@@ -3,6 +3,8 @@ import { useCallback, useEffect, useState } from "react";
 import { translations } from "@/lib/content";
 import { LANGS } from "@/lib/langs";
 import { ui } from "./i18n";
+import HeroFlow from "@/components/HeroFlow";
+import StatsCard from "@/components/StatsCard";
 
 type Tg = {
   initData: string;
@@ -137,6 +139,8 @@ export default function TgApp() {
 
       {screen.name === "home" && (
         <>
+          <HeroFlow lang={lang} />
+          {tg?.initData && <StatsCard initData={tg.initData} lang={lang} />}
           <p className="mb-6 text-base leading-7 text-white/70">{s.about}</p>
           <h2 className={`mb-3 text-xs tracking-[0.25em] ${gold}`}>{s.products.toUpperCase()}</h2>
           <div className="grid gap-3">
