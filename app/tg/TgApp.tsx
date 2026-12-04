@@ -40,7 +40,7 @@ type Product = {
 };
 type Tr = { soonLabel: string; notifyLabel: string; formName: string; formContact: string; formMessage: string; formSend: string; formSent: string };
 type Order = { id: string; title: string; status: string; at: string; payUrl?: string; amount?: number; currency?: string };
-type Screen = { name: "home" } | { name: "product"; p: Product } | { name: "demo" } | { name: "request"; p: Product | "data"; notify?: boolean } | { name: "orders" };
+type Screen = { name: "home" } | { name: "product"; p: Product } | { name: "demo" } | { name: "request"; p: Product; notify?: boolean } | { name: "orders" };
 
 const gold = "text-[#d7c6a5]";
 const btn = "w-full border border-[#d7c6a5] bg-[#d7c6a5] px-5 py-4 text-center text-sm font-semibold tracking-wide text-[#111211] active:opacity-80 disabled:opacity-50";
@@ -304,9 +304,8 @@ function DemoScreen({ s, post, open, tg }: { s: ReturnType<typeof ui>; post: Pos
   );
 }
 
-function RequestScreen({ target, notify, t, s, post, open, tg }: { target: Product | "data"; notify?: boolean; t: Tr; s: ReturnType<typeof ui>; post: PostFn; open: (u: string) => void; tg: Tg | null }) {
-  const isData = target === "data";
-  const title = isData ? s.poland : target.name;
+function RequestScreen({ target, notify, t, s, post, open, tg }: { target: Product; notify?: boolean; t: Tr; s: ReturnType<typeof ui>; post: PostFn; open: (u: string) => void; tg: Tg | null }) {
+  const title = target.name;
   const [state, setState] = useState<"idle" | "sending" | "ok" | "error" | "many">("idle");
 
   async function submit(e: React.FormEvent<HTMLFormElement>) {
@@ -314,21 +313,15 @@ function RequestScreen({ target, notify, t, s, post, open, tg }: { target: Produ
     const f = new FormData(e.currentTarget);
     setState("sending");
     const r = await post("/api/tg/lead", {
-      product: isData ? "data" : target.slug,
+      product: target.slug,
       title,
       name: f.get("name"),
       contact: f.get("contact"),
-      message: [notify && "Notify at launch", isData && "Free sample request", f.get("message")].filter(Boolean).join(" · "),
+      message: [notify && "Notify at launch", f.get("message")].filter(Boolean).join(" · "),
     }).catch(() => null);
     const ok = Boolean(r?.ok);
     setState(ok ? "ok" : r?.status === 429 ? "many" : "error");
     tg?.HapticFeedback?.notificationOccurred(ok ? "success" : "error");
-  }
-
-  async function buy() {
-    const r = await post("/api/tg/buy", {}).catch(() => null);
-    if (r?.ok && typeof r.json.url === "string") open(r.json.url);
-    else setState("error");
   }
 
   if (state === "ok") return <p className="text-xl font-medium leading-8">{t.formSent}</p>;
@@ -336,21 +329,12 @@ function RequestScreen({ target, notify, t, s, post, open, tg }: { target: Produ
   return (
     <div className="space-y-4">
       <h1 className="text-2xl font-medium">{title}</h1>
-      {isData && (
-        <div className="space-y-3 border border-white/15 p-4">
-          <p className="text-sm leading-6 text-white/70">{s.polandText}</p>
-          <p className={`text-sm ${gold}`}>{s.polandPrice}</p>
-          <button onClick={buy} className={btn}>
-            {s.buy} · {s.polandPrice.split(" · ")[0]}
-          </button>
-        </div>
-      )}
       <form onSubmit={submit} className="space-y-3">
-        <h2 className={`pt-2 text-xs tracking-[0.2em] ${gold}`}>{(isData ? s.sample : notify ? t.notifyLabel : s.request).toUpperCase()}</h2>
+        <h2 className={`pt-2 text-xs tracking-[0.2em] ${gold}`}>{(notify ? t.notifyLabel : s.request).toUpperCase()}</h2>
         <input name="name" maxLength={80} placeholder={t.formName} className={field} autoComplete="name" />
         <input name="contact" maxLength={120} placeholder={t.formContact} className={field} />
         <textarea name="message" rows={4} maxLength={800} placeholder={t.formMessage} className={field} />
-        <button disabled={state === "sending"} className={isData ? btn2 : btn}>
+        <button disabled={state === "sending"} className={btn}>
           {t.formSend}
         </button>
         {state === "error" && <p className="text-sm text-red-400">{s.fail}</p>}

@@ -22,8 +22,6 @@ export async function waLang(waId: string): Promise<Lang> {
 // WhatsApp limits: list row title 24 chars, reply button 20 chars.
 const SHORT: Record<string, Partial<Record<Lang, string>>> = {
   google: { en: "📍 Google Profile", uk: "📍 Профіль у Google", it: "📍 Profilo Google", pl: "📍 Profil Google" },
-  data: { en: "📊 Poland DB · 250", uk: "📊 База Польщі · 250", it: "📊 DB Polonia · 250", pl: "📊 Baza Polska · 250" },
-  custom: { en: "🗂 Custom database", uk: "🗂 База на замовлення", it: "🗂 Database su misura", pl: "🗂 Baza na zamówienie" },
 };
 const shortTitle = (it: Item, l: Lang) => SHORT[it.key]?.[l] ?? it.title[l];
 
