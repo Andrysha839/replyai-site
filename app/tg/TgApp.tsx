@@ -150,12 +150,6 @@ export default function TgApp() {
               </button>
             ))}
           </div>
-          <h2 className={`mb-3 mt-8 text-xs tracking-[0.25em] ${gold}`}>{s.b2b.toUpperCase()}</h2>
-          <button onClick={() => push({ name: "request", p: "data" })} className="w-full border border-white/15 bg-white/[0.03] p-5 text-left active:bg-white/10">
-            <span className="text-lg font-medium">{s.poland}</span>
-            <p className="mt-2 text-sm leading-6 text-white/60">{s.polandText}</p>
-            <p className={`mt-2 text-sm ${gold}`}>{s.polandPrice}</p>
-          </button>
         </>
       )}
 

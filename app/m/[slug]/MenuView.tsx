@@ -13,14 +13,20 @@ export default function MenuView({ menu }: { menu: Menu }) {
   const count = entries.reduce((s, [, q]) => s + q, 0);
   const add = (k: string, d: number) => setCart((c) => ({ ...c, [k]: Math.max(0, (c[k] ?? 0) + d) }));
 
-  const live = Boolean(menu.whatsapp) && !menu.demo;
+  const live = Boolean(menu.whatsapp) || Boolean(menu.demo);
+  const [preview, setPreview] = useState<string | null>(null);
   const order = () => {
     const lines = entries.map(([k, q]) => `${q} x ${k.split("|")[1]}`);
     const text = `Buongiorno, vorrei ordinare:\n${lines.join("\n")}\nTotale: ${eur(total)}`;
+    if (menu.demo || !menu.whatsapp) {
+      setPreview(text);
+      return;
+    }
     window.open(`https://wa.me/${menu.whatsapp}?text=${encodeURIComponent(text)}`, "_blank");
   };
 
   return (
+    <div className="min-h-screen bg-white">
     <main className="mx-auto max-w-xl px-4 pb-28 pt-8 text-neutral-900">
       {menu.demo && (
         <div className="mb-4 rounded-lg bg-amber-100 px-3 py-2 text-center text-sm font-bold tracking-wide text-amber-900">DEMO – KADEX · menu di prova, visibile 7 giorni</div>
@@ -59,7 +65,7 @@ export default function MenuView({ menu }: { menu: Menu }) {
           </ul>
         </section>
       ))}
-      {menu.demo && (
+      {menu.demo && count === 0 && (
         <div className="fixed inset-x-0 bottom-0 border-t bg-white p-3">
           <a href="/menu/info#ordina" className="mx-auto block w-full max-w-xl rounded-xl bg-green-600 py-3 text-center font-semibold text-white">Lo voglio · da 99 €</a>
         </div>
@@ -72,5 +78,16 @@ export default function MenuView({ menu }: { menu: Menu }) {
         </div>
       )}
     </main>
+    {preview && (
+      <div className="fixed inset-0 z-50 flex items-end justify-center bg-black/50 p-3 sm:items-center" onClick={() => setPreview(null)}>
+        <div className="w-full max-w-sm rounded-2xl bg-white p-4 text-neutral-900" onClick={(e) => e.stopPropagation()}>
+          <p className="text-sm font-semibold text-green-700">Anteprima WhatsApp: così vi arriva l&apos;ordine</p>
+          <pre className="mt-3 whitespace-pre-wrap rounded-xl bg-green-50 p-3 text-sm">{preview}</pre>
+          <p className="mt-3 text-xs text-neutral-600">Nel menu reale questo messaggio si apre su WhatsApp, già scritto, sul numero del locale.</p>
+          <button onClick={() => setPreview(null)} className="mt-4 w-full rounded-xl bg-green-600 py-3 font-semibold text-white">OK</button>
+        </div>
+      </div>
+    )}
+    </div>
   );
 }

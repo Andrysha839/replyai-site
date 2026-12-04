@@ -15,19 +15,7 @@ function pickLocale(req: NextRequest): string {
   return "en";
 }
 
-// replyai.vip показує окрему сторінку B2B-баз (/data), kadex.vip лишається головним сайтом
-const DATA_HOSTS = ["replyai.vip", "www.replyai.vip"];
-
 export function proxy(req: NextRequest) {
-  const host = (req.headers.get("host") ?? "").split(":")[0].toLowerCase();
-  if (DATA_HOSTS.includes(host)) {
-    if (req.nextUrl.pathname === "/") {
-      const rewrite = req.nextUrl.clone();
-      rewrite.pathname = "/data";
-      return NextResponse.rewrite(rewrite);
-    }
-    return NextResponse.next();
-  }
   const url = req.nextUrl.clone();
   url.pathname = `/${pickLocale(req)}${req.nextUrl.pathname === "/" ? "" : req.nextUrl.pathname}`;
   return NextResponse.redirect(url, 307);

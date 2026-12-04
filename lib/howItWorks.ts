@@ -18,7 +18,6 @@ export const howItWorks: Record<string, HowDoc> = {
         h: "1. What you can buy",
         p: [
           "KADEX Menu: a digital menu for a restaurant, with a QR code for the tables and an order that arrives already written on the venue's WhatsApp.",
-          "Business databases: a spreadsheet of companies (name, phone, website, category, city, address) collected from public sources such as Google Maps. They contain no email addresses and no tax numbers.",
           "ReplyAI and TurniFlow are marked “Coming soon” and are not on sale yet.",
         ],
       },
@@ -38,7 +37,6 @@ export const howItWorks: Record<string, HowDoc> = {
           "Payment: you pay on Stripe's own page. Your card number never reaches KADEX. We only receive confirmation that the payment succeeded, the amount, and the contact details Stripe passes on (for example name and email).",
           "From visitors of the site: no advertising or tracking cookies. We use cookie-free visit statistics (Vercel Web Analytics) that count page views without identifying a person. Your chosen language is kept in your own browser.",
           "From the end customers of a restaurant: the digital menu does not ask them for any personal data.",
-          "For the databases: the companies listed are taken from public sources. Some are sole traders, so their data may be personal data under the GDPR. The buyer is responsible for lawful use, in particular for any marketing.",
         ],
       },
       {
@@ -81,7 +79,6 @@ export const howItWorks: Record<string, HowDoc> = {
         h: "1. Що можна купити",
         p: [
           "KADEX Menu: онлайн-меню для закладу з QR-кодом на столи й замовленням, яке приходить уже написаним у WhatsApp закладу.",
-          "Бази компаній: таблиця компаній (назва, телефон, сайт, категорія, місто, адреса), зібрана з відкритих джерел, як-от Google Maps. Email-адрес і податкових номерів у ній немає.",
           "ReplyAI і TurniFlow позначені «Скоро» й поки не продаються.",
         ],
       },
@@ -101,7 +98,6 @@ export const howItWorks: Record<string, HowDoc> = {
           "Оплата: ви платите на власній сторінці Stripe. Номер вашої картки до KADEX не потрапляє. Ми отримуємо лише підтвердження, що оплата пройшла, суму та контакти, які передає Stripe (наприклад імʼя й email).",
           "Від відвідувачів сайту: жодних рекламних чи відстежувальних cookies. Ми використовуємо статистику візитів без cookies (Vercel Web Analytics), яка рахує перегляди й не ідентифікує людину. Обрана мова зберігається у вашому браузері.",
           "Від гостей закладу: онлайн-меню не просить у них жодних особистих даних.",
-          "Щодо баз: компанії взято з відкритих джерел. Частина з них ФОП, тому їхні дані можуть бути персональними за GDPR. Покупець відповідає за законне використання, зокрема для маркетингу.",
         ],
       },
       {
@@ -144,7 +140,6 @@ export const howItWorks: Record<string, HowDoc> = {
         h: "1. Cosa puoi acquistare",
         p: [
           "KADEX Menu: un menu digitale per il locale, con QR code per i tavoli e un ordine che arriva già scritto sul WhatsApp del locale.",
-          "Banche dati di aziende: un foglio con le aziende (nome, telefono, sito, categoria, città, indirizzo) raccolte da fonti pubbliche come Google Maps. Non contengono email né partite IVA.",
           "ReplyAI e TurniFlow sono segnati “Prossimamente” e non sono ancora in vendita.",
         ],
       },
@@ -164,7 +159,6 @@ export const howItWorks: Record<string, HowDoc> = {
           "Pagamento: paghi sulla pagina di Stripe. Il numero della tua carta non arriva mai a KADEX. Riceviamo solo la conferma del pagamento, l'importo e i contatti che Stripe ci passa (ad esempio nome ed email).",
           "Dai visitatori del sito: nessun cookie pubblicitario o di tracciamento. Usiamo statistiche di visita senza cookie (Vercel Web Analytics) che contano le visualizzazioni senza identificare le persone. La lingua scelta resta nel tuo browser.",
           "Dai clienti finali del locale: il menu digitale non chiede loro alcun dato personale.",
-          "Per le banche dati: le aziende provengono da fonti pubbliche. Alcune sono ditte individuali, quindi i loro dati possono essere dati personali ai sensi del GDPR. L'acquirente è responsabile dell'uso lecito, in particolare per il marketing.",
         ],
       },
       {
@@ -207,7 +201,6 @@ export const howItWorks: Record<string, HowDoc> = {
         h: "1. Co możesz kupić",
         p: [
           "KADEX Menu: cyfrowe menu dla lokalu z kodem QR na stoliki i zamówieniem, które przychodzi już napisane na WhatsApp lokalu.",
-          "Bazy firm: arkusz firm (nazwa, telefon, strona, kategoria, miasto, adres) zebranych z publicznych źródeł, takich jak Google Maps. Nie zawierają adresów email ani numerów NIP.",
           "ReplyAI i TurniFlow są oznaczone „Wkrótce” i nie są jeszcze w sprzedaży.",
         ],
       },
@@ -227,7 +220,6 @@ export const howItWorks: Record<string, HowDoc> = {
           "Płatność: płacisz na własnej stronie Stripe. Numer Twojej karty nigdy nie trafia do KADEX. Otrzymujemy tylko potwierdzenie płatności, kwotę i dane kontaktowe przekazane przez Stripe (na przykład imię i email).",
           "Od odwiedzających stronę: żadnych reklamowych ani śledzących plików cookie. Używamy statystyk odwiedzin bez cookie (Vercel Web Analytics), które liczą wyświetlenia bez identyfikowania osoby. Wybrany język jest zapamiętany w Twojej przeglądarce.",
           "Od gości lokalu: cyfrowe menu nie prosi ich o żadne dane osobowe.",
-          "Dla baz: firmy pochodzą z publicznych źródeł. Część to jednoosobowe działalności, więc ich dane mogą być danymi osobowymi w rozumieniu RODO. Kupujący odpowiada za zgodne z prawem wykorzystanie, w szczególności do marketingu.",
         ],
       },
       {
@@ -267,7 +259,6 @@ export const howItWorks: Record<string, HowDoc> = {
     sections: [
       { h: "1. Was Sie kaufen können", p: [
         "KADEX Menu: eine digitale Speisekarte für Ihr Lokal, mit QR-Code für die Tische und einer Bestellung, die bereits fertig geschrieben im WhatsApp des Lokals ankommt.",
-        "Firmendatenbanken: eine Tabelle mit Unternehmen (Name, Telefon, Website, Kategorie, Stadt, Adresse) aus öffentlichen Quellen wie Google Maps. Sie enthält keine E-Mail-Adressen und keine Steuernummern.",
         "ReplyAI und TurniFlow sind mit „Demnächst“ gekennzeichnet und noch nicht im Verkauf." ] },
       { h: "2. Wie die Teile zusammenhängen (KADEX Menu)", p: [
         "1) Sie senden uns ein Foto Ihrer Speisekarte und die wichtigsten Lokaldaten über Ihre persönliche Seite kadex.vip/c/<Ihr privater Code>. Sie können uns auch auf WhatsApp oder Telegram schreiben.",
@@ -278,8 +269,7 @@ export const howItWorks: Record<string, HowDoc> = {
         "Von Ihnen als Kunde: Name des Lokals, Adresse, Öffnungszeiten, WhatsApp-Nummer für Bestellungen, optional Instagram, Fotos der Speisekarte, Logo, Fotos des Lokals und Ihre Änderungswünsche. Wenn Sie uns kontaktieren, außerdem Name und Telefonnummer oder E-Mail.",
         "Zahlung: Sie zahlen auf der Seite von Stripe. Ihre Kartennummer erreicht KADEX nie. Wir erhalten nur die Bestätigung der Zahlung, den Betrag und die Kontaktdaten, die Stripe weitergibt (zum Beispiel Name und E-Mail).",
         "Von Website-Besuchern: keine Werbe- oder Tracking-Cookies. Wir nutzen cookiefreie Besuchsstatistiken (Vercel Web Analytics), die Seitenaufrufe zählen, ohne Personen zu identifizieren. Ihre gewählte Sprache wird in Ihrem eigenen Browser gespeichert.",
-        "Von den Gästen eines Lokals: Die digitale Karte fragt sie nach keinen personenbezogenen Daten.",
-        "Zu den Datenbanken: Die Unternehmen stammen aus öffentlichen Quellen. Einige sind Einzelunternehmer, ihre Daten können daher personenbezogene Daten im Sinne der DSGVO sein. Der Käufer ist für die rechtmäßige Nutzung verantwortlich, insbesondere für Marketing." ] },
+        "Von den Gästen eines Lokals: Die digitale Karte fragt sie nach keinen personenbezogenen Daten." ] },
       { h: "4. Wo die Daten liegen und wer sie sehen kann", p: [
         "Website und Servercode: Vercel (Hosting).",
         "Kundendaten und Anfragen: Upstash Redis, eine gehostete Datenbank.",
@@ -305,7 +295,6 @@ export const howItWorks: Record<string, HowDoc> = {
     sections: [
       { h: "1. Ce que vous pouvez acheter", p: [
         "KADEX Menu : un menu numérique pour votre établissement, avec un QR code pour les tables et une commande qui arrive déjà rédigée sur le WhatsApp de l'établissement.",
-        "Bases de données d'entreprises : un tableau d'entreprises (nom, téléphone, site, catégorie, ville, adresse) issues de sources publiques comme Google Maps. Elles ne contiennent ni adresses e-mail ni numéros fiscaux.",
         "ReplyAI et TurniFlow sont marqués « Bientôt » et ne sont pas encore en vente." ] },
       { h: "2. Comment les éléments s'articulent (KADEX Menu)", p: [
         "1) Vous nous envoyez une photo de votre carte et les informations de base de l'établissement via votre page personnelle kadex.vip/c/<votre code privé>. Vous pouvez aussi nous écrire sur WhatsApp ou Telegram.",
@@ -316,8 +305,7 @@ export const howItWorks: Record<string, HowDoc> = {
         "De votre part en tant que client : nom de l'établissement, adresse, horaires, numéro WhatsApp pour les commandes, Instagram (facultatif), photos du menu, logo, photos de l'établissement et les demandes de modification que vous écrivez. Si vous nous contactez, aussi votre nom et votre téléphone ou e-mail.",
         "Paiement : vous payez sur la page de Stripe. Le numéro de votre carte n'arrive jamais chez KADEX. Nous recevons seulement la confirmation du paiement, le montant et les coordonnées que Stripe transmet (par exemple nom et e-mail).",
         "Des visiteurs du site : aucun cookie publicitaire ou de suivi. Nous utilisons des statistiques de visite sans cookie (Vercel Web Analytics) qui comptent les pages vues sans identifier personne. La langue choisie est conservée dans votre propre navigateur.",
-        "Des clients de l'établissement : le menu numérique ne leur demande aucune donnée personnelle.",
-        "Pour les bases de données : les entreprises proviennent de sources publiques. Certaines sont des entrepreneurs individuels, leurs données peuvent donc être des données personnelles au sens du RGPD. L'acheteur est responsable d'un usage licite, notamment pour le marketing." ] },
+        "Des clients de l'établissement : le menu numérique ne leur demande aucune donnée personnelle." ] },
       { h: "4. Où sont les données et qui peut les voir", p: [
         "Site et code serveur : Vercel (hébergement).",
         "Fiches clients et demandes : Upstash Redis, une base de données hébergée.",
@@ -343,7 +331,6 @@ export const howItWorks: Record<string, HowDoc> = {
     sections: [
       { h: "1. Qué puedes comprar", p: [
         "KADEX Menu: una carta digital para tu local, con código QR para las mesas y un pedido que llega ya escrito al WhatsApp del local.",
-        "Bases de datos de empresas: una hoja con empresas (nombre, teléfono, web, categoría, ciudad, dirección) recogidas de fuentes públicas como Google Maps. No incluyen correos electrónicos ni números fiscales.",
         "ReplyAI y TurniFlow están marcados como «Próximamente» y aún no están a la venta." ] },
       { h: "2. Cómo se conectan las piezas (KADEX Menu)", p: [
         "1) Nos envías una foto de tu carta y los datos básicos del local desde tu página personal kadex.vip/c/<tu código privado>. También puedes escribirnos por WhatsApp o Telegram.",
@@ -354,8 +341,7 @@ export const howItWorks: Record<string, HowDoc> = {
         "De ti como cliente: nombre del local, dirección, horario, número de WhatsApp para pedidos, Instagram (opcional), fotos de la carta, logotipo, fotos del local y las peticiones de cambio que escribes. Si nos contactas, también tu nombre y teléfono o correo.",
         "Pago: pagas en la página de Stripe. El número de tu tarjeta nunca llega a KADEX. Solo recibimos la confirmación del pago, el importe y los datos de contacto que Stripe nos pasa (por ejemplo nombre y correo).",
         "De los visitantes del sitio: sin cookies publicitarias ni de seguimiento. Usamos estadísticas de visitas sin cookies (Vercel Web Analytics) que cuentan páginas vistas sin identificar a nadie. El idioma elegido se guarda en tu propio navegador.",
-        "De los clientes del local: la carta digital no les pide ningún dato personal.",
-        "Sobre las bases de datos: las empresas proceden de fuentes públicas. Algunas son autónomos, por lo que sus datos pueden ser datos personales según el RGPD. El comprador es responsable de un uso lícito, en particular para marketing." ] },
+        "De los clientes del local: la carta digital no les pide ningún dato personal." ] },
       { h: "4. Dónde están los datos y quién puede verlos", p: [
         "Sitio web y código del servidor: Vercel (alojamiento).",
         "Fichas de clientes y solicitudes: Upstash Redis, una base de datos alojada.",
@@ -381,7 +367,6 @@ export const howItWorks: Record<string, HowDoc> = {
     sections: [
       { h: "1. O que pode comprar", p: [
         "KADEX Menu: um menu digital para o seu estabelecimento, com código QR para as mesas e um pedido que chega já escrito ao WhatsApp do estabelecimento.",
-        "Bases de dados de empresas: uma folha com empresas (nome, telefone, site, categoria, cidade, morada) recolhidas de fontes públicas como o Google Maps. Não contêm e-mails nem números fiscais.",
         "ReplyAI e TurniFlow estão marcados como «Brevemente» e ainda não estão à venda." ] },
       { h: "2. Como as peças se ligam (KADEX Menu)", p: [
         "1) Envia-nos uma foto do seu menu e os dados básicos do estabelecimento pela sua página pessoal kadex.vip/c/<o seu código privado>. Também pode escrever-nos no WhatsApp ou Telegram.",
@@ -392,8 +377,7 @@ export const howItWorks: Record<string, HowDoc> = {
         "De si, como cliente: nome do estabelecimento, morada, horário, número de WhatsApp para pedidos, Instagram (opcional), fotos do menu, logótipo, fotos do estabelecimento e os pedidos de alteração que escreve. Se nos contactar, também o nome e o telefone ou e-mail.",
         "Pagamento: paga na página da Stripe. O número do seu cartão nunca chega à KADEX. Recebemos apenas a confirmação do pagamento, o valor e os dados de contacto que a Stripe transmite (por exemplo nome e e-mail).",
         "Dos visitantes do site: sem cookies publicitários ou de rastreamento. Usamos estatísticas de visitas sem cookies (Vercel Web Analytics) que contam visualizações sem identificar ninguém. O idioma escolhido fica guardado no seu próprio navegador.",
-        "Dos clientes do estabelecimento: o menu digital não lhes pede nenhum dado pessoal.",
-        "Quanto às bases de dados: as empresas vêm de fontes públicas. Algumas são empresários em nome individual, pelo que os seus dados podem ser dados pessoais nos termos do RGPD. O comprador é responsável pela utilização lícita, em particular para marketing." ] },
+        "Dos clientes do estabelecimento: o menu digital não lhes pede nenhum dado pessoal." ] },
       { h: "4. Onde estão os dados e quem os pode ver", p: [
         "Site e código do servidor: Vercel (alojamento).",
         "Fichas de clientes e pedidos: Upstash Redis, uma base de dados alojada.",
@@ -419,7 +403,6 @@ export const howItWorks: Record<string, HowDoc> = {
     sections: [
       { h: "1. Wat je kunt kopen", p: [
         "KADEX Menu: een digitaal menu voor je zaak, met een QR-code voor de tafels en een bestelling die al uitgeschreven op het WhatsApp van de zaak binnenkomt.",
-        "Bedrijvendatabases: een spreadsheet met bedrijven (naam, telefoon, website, categorie, stad, adres) uit openbare bronnen zoals Google Maps. Ze bevatten geen e-mailadressen en geen belastingnummers.",
         "ReplyAI en TurniFlow staan als „Binnenkort” aangeduid en zijn nog niet te koop." ] },
       { h: "2. Hoe de onderdelen samenhangen (KADEX Menu)", p: [
         "1) Je stuurt ons een foto van je menu en de basisgegevens van je zaak via je persoonlijke pagina kadex.vip/c/<jouw privécode>. Je kunt ons ook op WhatsApp of Telegram schrijven.",
@@ -430,8 +413,7 @@ export const howItWorks: Record<string, HowDoc> = {
         "Van jou als klant: naam van de zaak, adres, openingstijden, WhatsApp-nummer voor bestellingen, optioneel Instagram, foto's van het menu, logo, foto's van de zaak en de wijzigingsverzoeken die je schrijft. Als je contact opneemt ook je naam en telefoonnummer of e-mail.",
         "Betaling: je betaalt op de pagina van Stripe. Je kaartnummer komt nooit bij KADEX terecht. We ontvangen alleen de bevestiging van de betaling, het bedrag en de contactgegevens die Stripe doorgeeft (bijvoorbeeld naam en e-mail).",
         "Van websitebezoekers: geen advertentie- of trackingcookies. We gebruiken cookievrije bezoekstatistieken (Vercel Web Analytics) die paginaweergaven tellen zonder iemand te identificeren. Je gekozen taal wordt in je eigen browser bewaard.",
-        "Van de gasten van een zaak: het digitale menu vraagt hun geen persoonsgegevens.",
-        "Voor de databases: de bedrijven komen uit openbare bronnen. Sommige zijn eenmanszaken, dus hun gegevens kunnen persoonsgegevens zijn volgens de AVG. De koper is verantwoordelijk voor rechtmatig gebruik, met name voor marketing." ] },
+        "Van de gasten van een zaak: het digitale menu vraagt hun geen persoonsgegevens." ] },
       { h: "4. Waar de gegevens staan en wie ze kan zien", p: [
         "Website en servercode: Vercel (hosting).",
         "Klantgegevens en verzoeken: Upstash Redis, een gehoste database.",
@@ -457,7 +439,6 @@ export const howItWorks: Record<string, HowDoc> = {
     sections: [
       { h: "1. 您可以购买什么", p: [
         "KADEX Menu：为您的店铺制作的电子菜单，附带用于餐桌的二维码，订单会以写好的形式直接发到店铺的 WhatsApp。",
-        "企业数据库：从 Google Maps 等公开来源收集的企业表格（名称、电话、网站、类别、城市、地址）。不含电子邮箱和税号。",
         "ReplyAI 和 TurniFlow 标注为“即将推出”，尚未销售。" ] },
       { h: "2. 各部分如何衔接（KADEX Menu）", p: [
         "1) 您通过个人页面 kadex.vip/c/<您的私密代码> 把菜单照片和店铺基本信息发给我们。也可以通过 WhatsApp 或 Telegram 联系我们。",
@@ -468,8 +449,7 @@ export const howItWorks: Record<string, HowDoc> = {
         "来自您（客户）：店铺名称、地址、营业时间、用于接收订单的 WhatsApp 号码、可选的 Instagram、菜单照片、标志、店铺照片，以及您提出的修改请求。如果您联系我们，还包括姓名以及电话或邮箱。",
         "付款：您在 Stripe 自己的页面付款。您的银行卡号不会到达 KADEX。我们只收到付款成功的确认、金额，以及 Stripe 传递的联系信息（例如姓名和邮箱）。",
         "来自网站访客：没有广告或跟踪类 Cookie。我们使用无 Cookie 的访问统计（Vercel Web Analytics），只统计页面浏览量，不识别个人。您选择的语言保存在您自己的浏览器中。",
-        "来自店铺的顾客：电子菜单不向他们索取任何个人数据。",
-        "关于数据库：企业来自公开来源。其中一些是个体经营者，因此其数据可能属于 GDPR 下的个人数据。买方须对合法使用负责，尤其是用于营销时。" ] },
+        "来自店铺的顾客：电子菜单不向他们索取任何个人数据。" ] },
       { h: "4. 数据存放在哪里，谁能看到", p: [
         "网站和服务器代码：Vercel（托管）。",
         "客户记录和请求：Upstash Redis（托管数据库）。",
@@ -495,7 +475,6 @@ export const howItWorks: Record<string, HowDoc> = {
     sections: [
       { h: "1. ご購入いただけるもの", p: [
         "KADEX Menu：お店のデジタルメニュー。テーブル用の QR コードと、書き込み済みの状態でお店の WhatsApp に届く注文が付きます。",
-        "企業データベース：Google マップなどの公開情報から集めた企業一覧（名称、電話、ウェブサイト、カテゴリ、都市、住所）。メールアドレスや納税番号は含みません。",
         "ReplyAI と TurniFlow は「近日公開」で、まだ販売していません。" ] },
       { h: "2. 各部分のつながり（KADEX Menu）", p: [
         "1) 専用ページ kadex.vip/c/<あなたの非公開コード> から、メニューの写真とお店の基本情報を送っていただきます。WhatsApp や Telegram でご連絡いただくこともできます。",
@@ -506,8 +485,7 @@ export const howItWorks: Record<string, HowDoc> = {
         "お客様（ご契約者）から：店名、住所、営業時間、注文用の WhatsApp 番号、任意で Instagram、メニュー写真、ロゴ、店内の写真、書いていただいた修正依頼。ご連絡の際は、お名前と電話番号またはメールアドレスも。",
         "お支払い：Stripe 自身のページでお支払いいただきます。カード番号が KADEX に届くことはありません。受け取るのは、支払い完了の確認、金額、Stripe が渡す連絡先（例：お名前とメール）のみです。",
         "サイト訪問者から：広告用・追跡用の Cookie は使いません。Cookie を使わないアクセス統計（Vercel Web Analytics）で、個人を特定せずにページの閲覧数だけを数えます。選択した言語はお使いのブラウザに保存されます。",
-        "店のお客様から：デジタルメニューは個人データを一切求めません。",
-        "データベースについて：企業は公開情報から収集しています。個人事業主も含まれるため、そのデータは GDPR 上の個人データに当たる場合があります。適法な利用、特にマーケティングでの利用の責任は購入者にあります。" ] },
+        "店のお客様から：デジタルメニューは個人データを一切求めません。" ] },
       { h: "4. データの保管場所と閲覧できる人", p: [
         "ウェブサイトとサーバーコード：Vercel（ホスティング）。",
         "顧客情報と依頼：Upstash Redis（ホスト型データベース）。",
@@ -533,7 +511,6 @@ export const howItWorks: Record<string, HowDoc> = {
     sections: [
       { h: "1. ما الذي يمكنك شراؤه", p: [
         "KADEX Menu: قائمة طعام رقمية لمحلك، مع رمز QR للطاولات وطلب يصل مكتوباً مسبقاً إلى واتساب المحل.",
-        "قواعد بيانات الشركات: جدول بشركات (الاسم، الهاتف، الموقع، الفئة، المدينة، العنوان) جُمعت من مصادر عامة مثل خرائط Google. لا تحتوي على عناوين بريد إلكتروني ولا أرقام ضريبية.",
         "ReplyAI وTurniFlow معلَّمان بعبارة «قريباً» وليسا للبيع بعد." ] },
       { h: "2. كيف ترتبط الأجزاء (KADEX Menu)", p: [
         "1) ترسل لنا صورة قائمتك والبيانات الأساسية للمحل عبر صفحتك الشخصية kadex.vip/c/<رمزك الخاص>. ويمكنك أيضاً مراسلتنا على واتساب أو تيليجرام.",
@@ -544,8 +521,7 @@ export const howItWorks: Record<string, HowDoc> = {
         "منك كعميل: اسم المحل، العنوان، ساعات العمل، رقم واتساب للطلبات، إنستغرام (اختياري)، صور القائمة، الشعار، صور المحل، وطلبات التعديل التي تكتبها. وإذا تواصلت معنا فكذلك اسمك ورقم هاتفك أو بريدك الإلكتروني.",
         "الدفع: تدفع في صفحة Stripe نفسها. رقم بطاقتك لا يصل أبداً إلى KADEX. نستلم فقط تأكيد نجاح الدفع والمبلغ وبيانات الاتصال التي تمررها Stripe (مثل الاسم والبريد الإلكتروني).",
         "من زوار الموقع: لا ملفات تعريف ارتباط إعلانية أو للتتبع. نستخدم إحصاءات زيارات بلا ملفات تعريف ارتباط (Vercel Web Analytics) تعدّ مشاهدات الصفحات دون تحديد هوية أحد. اللغة التي تختارها تُحفظ في متصفحك أنت.",
-        "من زبائن المحل: القائمة الرقمية لا تطلب منهم أي بيانات شخصية.",
-        "بخصوص قواعد البيانات: الشركات مأخوذة من مصادر عامة. بعضها أعمال فردية، لذا قد تكون بياناتها بيانات شخصية بموجب اللائحة الأوروبية GDPR. المشتري مسؤول عن الاستخدام المشروع، خصوصاً في التسويق." ] },
+        "من زبائن المحل: القائمة الرقمية لا تطلب منهم أي بيانات شخصية." ] },
       { h: "4. أين تُحفظ البيانات ومن يستطيع رؤيتها", p: [
         "الموقع وكود الخادم: Vercel (الاستضافة).",
         "سجلات العملاء والطلبات: Upstash Redis، قاعدة بيانات مستضافة.",
