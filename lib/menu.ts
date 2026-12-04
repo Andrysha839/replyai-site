@@ -22,7 +22,7 @@ const store = () => (mem.__menus ??= new Map());
 export const DEMO_MENU: Menu = {
   slug: "demo",
   name: "Pizzeria Esempio",
-  address: "Via Roma 1, Ostiglia (MN)",
+  address: "Via Roma 1, Roma (RM)",
   hours: "Mar–Dom 18:00–23:00",
   whatsapp: (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "").replace(/\D/g, "") || undefined,
   createdAt: "2026-11-30T00:00:00.000Z",

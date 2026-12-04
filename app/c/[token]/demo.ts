@@ -8,10 +8,10 @@ export function demoClient(s: unknown): PublicClient {
   const ts = new Date().toISOString();
   return {
     name: "Pizzeria Esempio",
-    city: "Ostiglia",
+    city: "Roma",
     lang: "it",
     status,
-    venue: { name: "Pizzeria Esempio", address: "Via Roma 1, Ostiglia (MN)", hours: "Mar–Dom 18:00–23:00" },
+    venue: { name: "Pizzeria Esempio", address: "Via Roma 1, Roma (MN)", hours: "Mar–Dom 18:00–23:00" },
     files: [],
     requests:
       status === "changes" || status === "awaiting_payment"
