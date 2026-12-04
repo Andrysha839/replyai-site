@@ -231,7 +231,7 @@ export const howItWorks: Record<string, HowDoc> = {
           "Płatności: Stripe, niezależna firma płatnicza, która przetwarza dane kart według własnych standardów bezpieczeństwa.",
           "Wiadomości: WhatsApp (Meta) i Telegram. Telegrama używamy wewnętrznie, aby otrzymywać powiadomienia o nowych zgłoszeniach i działaniach klientów.",
           "Tekst menu: aby odczytać sfotografowane menu, możemy użyć usług AI w naszym narzędziu wewnętrznym: OpenAI może tworzyć menu ze zdjęcia, a Claude (Anthropic) może je sprawdzać i poprawiać. Nie używamy Twoich plików do profili reklamowych i nie sprzedajemy danych.",
-          "Wewnątrz KADEX dane widzi tylko założyciel, który prowadzi usługę. Obecnie nie ma pracowników ani podwykonawców z dostępem.",
+          "Wewnątrz KADEX dane widzi tylko osoba prowadząca usługę. Obecnie nie ma pracowników ani podwykonawców z dostępem.",
           "Menu opublikowane pod kadex.vip/m/<nazwa> jest z założenia publiczne: pokazuje informacje, które sam zdecydowałeś się opublikować (dania, ceny, adres, godziny, numer WhatsApp).",
         ],
       },
@@ -313,7 +313,7 @@ export const howItWorks: Record<string, HowDoc> = {
         "Paiements : Stripe, société de paiement indépendante qui traite les données de carte selon ses propres normes de sécurité.",
         "Messages : WhatsApp (Meta) et Telegram. Nous utilisons Telegram en interne pour recevoir des notifications sur les nouvelles demandes et les actions des clients.",
         "Texte du menu : pour lire une carte photographiée, nous pouvons utiliser des services d'IA dans notre outil interne : OpenAI peut créer le menu à partir de la photo et Claude (Anthropic) peut le vérifier et le corriger. Nous n'utilisons pas vos fichiers pour des profils publicitaires et ne vendons pas de données.",
-        "Au sein de KADEX, seules les données du fondateur, qui exploite le service, y sont accessibles. Aucun employé ni sous-traitant n'y a accès aujourd'hui.",
+        "Au sein de KADEX, seule la personne qui exploite le service voit les données. Aucun employé ni sous-traitant n'y a accès aujourd'hui.",
         "Le menu publié sur kadex.vip/m/<nom> est public par conception : il montre uniquement les informations que vous avez choisi de publier (plats, prix, adresse, horaires, numéro WhatsApp)." ] },
       { h: "5. Comment c'est protégé, honnêtement", p: [
         "Ce que nous faisons : toutes les connexions utilisent HTTPS. Votre page personnelle n'est accessible qu'avec un long code aléatoire (environ 144 bits d'aléa, impossible à deviner) et elle est cachée des moteurs de recherche. Les fichiers sont stockés en privé. Les formulaires ont des limites de requêtes et une protection anti-spam. Les clés d'accès sont dans les réglages de l'hébergeur, pas dans le code public. Les notifications internes vont vers un chat Telegram privé.",
@@ -421,7 +421,7 @@ export const howItWorks: Record<string, HowDoc> = {
         "Betalingen: Stripe, een onafhankelijk betaalbedrijf dat kaartgegevens verwerkt volgens zijn eigen beveiligingsnormen.",
         "Berichten: WhatsApp (Meta) en Telegram. Telegram gebruiken we intern om meldingen over nieuwe verzoeken en acties van klanten te ontvangen.",
         "Menutekst: om een gefotografeerd menu te lezen kunnen we in ons interne hulpmiddel AI-diensten gebruiken: OpenAI kan het menu uit de foto maken en Claude (Anthropic) kan het controleren en corrigeren. We gebruiken je bestanden niet voor advertentieprofielen en verkopen geen gegevens.",
-        "Binnen KADEX ziet alleen de oprichter, die de dienst runt, de gegevens. Er zijn nu geen medewerkers of onderaannemers met toegang.",
+        "Binnen KADEX ziet alleen de persoon die de dienst runt, de gegevens. Er zijn nu geen medewerkers of onderaannemers met toegang.",
         "Het menu op kadex.vip/m/<naam> is bewust openbaar: het toont alleen de informatie die jij wilde publiceren (gerechten, prijzen, adres, tijden, WhatsApp-nummer)." ] },
       { h: "5. Hoe het beschermd is, eerlijk gezegd", p: [
         "Wat we doen: alle verbindingen gebruiken HTTPS. Je persoonlijke pagina is alleen bereikbaar met een lange willekeurige code (ongeveer 144 bits willekeur, niet te raden) en is verborgen voor zoekmachines. Bestanden worden privé opgeslagen. De formulieren hebben verzoeklimieten en spambeveiliging. Toegangssleutels staan in de hostinginstellingen, niet in openbare code. Interne meldingen gaan naar een privé Telegram-chat.",

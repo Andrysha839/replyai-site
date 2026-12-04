@@ -11,7 +11,7 @@ export function demoClient(s: unknown): PublicClient {
     city: "Roma",
     lang: "it",
     status,
-    venue: { name: "Pizzeria Esempio", address: "Via Roma 1, Roma (MN)", hours: "Mar–Dom 18:00–23:00" },
+    venue: { name: "Pizzeria Esempio", address: "Via Roma 1, Roma (RM)", hours: "Mar–Dom 18:00–23:00" },
     files: [],
     requests:
       status === "changes" || status === "awaiting_payment"
