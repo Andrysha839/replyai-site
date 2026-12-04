@@ -13,12 +13,13 @@ export default function MenuView({ menu }: { menu: Menu }) {
   const count = entries.reduce((s, [, q]) => s + q, 0);
   const add = (k: string, d: number) => setCart((c) => ({ ...c, [k]: Math.max(0, (c[k] ?? 0) + d) }));
 
-  const live = Boolean(menu.whatsapp) || Boolean(menu.demo);
+  const isDemo = Boolean(menu.demo) || menu.slug === "demo";
+  const live = Boolean(menu.whatsapp) || isDemo;
   const [preview, setPreview] = useState<string | null>(null);
   const order = () => {
     const lines = entries.map(([k, q]) => `${q} x ${k.split("|")[1]}`);
     const text = `Buongiorno, vorrei ordinare:\n${lines.join("\n")}\nTotale: ${eur(total)}`;
-    if (menu.demo || !menu.whatsapp) {
+    if (isDemo || !menu.whatsapp) {
       setPreview(text);
       return;
     }
@@ -28,8 +29,8 @@ export default function MenuView({ menu }: { menu: Menu }) {
   return (
     <div className="min-h-screen bg-white">
     <main className="mx-auto max-w-xl px-4 pb-28 pt-8 text-neutral-900">
-      {menu.demo && (
-        <div className="mb-4 rounded-lg bg-amber-100 px-3 py-2 text-center text-sm font-bold tracking-wide text-amber-900">DEMO – KADEX · menu di prova, visibile 7 giorni</div>
+      {isDemo && (
+        <div className="mb-4 rounded-lg bg-amber-100 px-3 py-2 text-center text-sm font-bold tracking-wide text-amber-900">DEMO – KADEX · menu di prova{menu.demo ? ", visibile 7 giorni" : ""}</div>
       )}
       <h1 className="text-3xl font-bold">{menu.name}</h1>
       {menu.address && <p className="mt-1 text-sm text-neutral-600">{menu.address}</p>}
@@ -65,7 +66,7 @@ export default function MenuView({ menu }: { menu: Menu }) {
           </ul>
         </section>
       ))}
-      {menu.demo && count === 0 && (
+      {isDemo && count === 0 && (
         <div className="fixed inset-x-0 bottom-0 border-t bg-white p-3">
           <a href="/menu/info#ordina" className="mx-auto block w-full max-w-xl rounded-xl bg-green-600 py-3 text-center font-semibold text-white">Lo voglio · da 99 €</a>
         </div>
