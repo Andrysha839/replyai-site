@@ -12,12 +12,27 @@ const L: Record<string, string[]> = {
 // Admin-only analytics card for the Telegram Mini App (hidden for everyone else).
 export default function StatsCard({ initData, lang }: { initData: string; lang: string }) {
   const [s, setS] = useState<Stats | null>(null);
+  const [at, setAt] = useState("");
   useEffect(() => {
     if (!initData) return;
-    fetch("/api/tg/stats", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ initData }) })
-      .then((r) => (r.ok ? r.json() : null))
-      .then(setS)
-      .catch(() => {});
+    const load = () =>
+      fetch("/api/tg/stats", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ initData }) })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((d) => {
+          if (d) {
+            setS(d);
+            setAt(new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }));
+          }
+        })
+        .catch(() => {});
+    load();
+    const id = setInterval(load, 30000); // live: refresh every 30 s
+    const vis = () => document.visibilityState === "visible" && load();
+    document.addEventListener("visibilitychange", vis);
+    return () => {
+      clearInterval(id);
+      document.removeEventListener("visibilitychange", vis);
+    };
   }, [initData]);
   if (!s) return null;
   const l = L[lang] ?? L.en;
@@ -25,7 +40,7 @@ export default function StatsCard({ initData, lang }: { initData: string; lang: 
   const top = Object.entries(s.byProduct).sort((a, b) => b[1] - a[1]).slice(0, 3);
   return (
     <section className="mb-7 border border-[#d7c6a5]/40 bg-white/[0.03] p-4">
-      <h2 className="mb-3 text-[11px] tracking-[0.25em] text-[#d7c6a5]">{l[0].toUpperCase()}</h2>
+      <h2 className="mb-3 text-[11px] tracking-[0.25em] text-[#d7c6a5]">{l[0].toUpperCase()} <span className="ml-2 inline-block h-1.5 w-1.5 animate-pulse rounded-full bg-green-400 align-middle" /> <span className="text-white/40">{at}</span></h2>
       <div className="grid grid-cols-3 gap-2">
         {[[l[1], String(s.leads)], [l[2], String(s.paid)], [l[3], `€${Math.round(s.revenue)}`]].map(([k, v]) => (
           <div key={k} className="bg-white/[0.05] p-3">
