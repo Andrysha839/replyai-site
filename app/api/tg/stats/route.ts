@@ -22,7 +22,7 @@ export async function POST(req: Request) {
     const ids = await zrangeByScore("leads", from, "+inf");
     const all = await Promise.all(ids.map(getLead));
     for (const l of all) {
-      if (!l) continue;
+      if (!l || l.product === "data") continue; // databases are discontinued
       const i = Math.floor((new Date(l.createdAt).getTime() - from) / day);
       if (i < 0 || i >= DAYS) continue;
       leads++;

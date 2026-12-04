@@ -1,10 +1,10 @@
 "use client";
 
 const T: Record<string, { head: string; site: string; stats: string; items: string[]; done: string }> = {
-  en: { head: "Imagine", site: "Website", stats: "Analytics", items: ["Online menu", "Contact base", "Auto-replies"], done: "set up for you" },
-  uk: { head: "Уявіть", site: "Сайт", stats: "Аналітика", items: ["Онлайн-меню", "База контактів", "Автовідповіді"], done: "налаштовано за вас" },
-  it: { head: "Immaginate", site: "Sito", stats: "Analisi", items: ["Menu online", "Database contatti", "Risposte automatiche"], done: "pronto per voi" },
-  pl: { head: "Wyobraź sobie", site: "Strona", stats: "Analityka", items: ["Menu online", "Baza kontaktów", "Autoodpowiedzi"], done: "gotowe dla Ciebie" },
+  en: { head: "Imagine", site: "Website", stats: "Analytics", items: ["Online menu", "QR code", "Orders in WhatsApp"], done: "set up for you" },
+  uk: { head: "Уявіть", site: "Сайт", stats: "Аналітика", items: ["Онлайн-меню", "QR-код", "Замовлення у WhatsApp"], done: "налаштовано за вас" },
+  it: { head: "Immaginate", site: "Sito", stats: "Analisi", items: ["Menu online", "Codice QR", "Ordini su WhatsApp"], done: "pronto per voi" },
+  pl: { head: "Wyobraź sobie", site: "Strona", stats: "Analityka", items: ["Menu online", "Kod QR", "Zamówienia w WhatsApp"], done: "gotowe dla Ciebie" },
 };
 
 export default function HeroFlow({ lang }: { lang: string }) {
