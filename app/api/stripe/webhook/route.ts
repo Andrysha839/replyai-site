@@ -63,7 +63,7 @@ export async function POST(req: Request) {
         email: s.customer_details?.email,
         name: s.customer_details?.name,
         phone: s.customer_details?.phone,
-        business: s.custom_fields?.find((x) => x.key === "venue")?.text?.value,
+        business: s.custom_fields?.[0]?.text?.value, // єдине кастомне поле: назва закладу (ключ залежить від того, де створене)
         product: s.amount_total === 9900 || s.amount_total === 15000 ? "menu" : s.amount_total === 4900 ? "data" : "other",
       });
     }
