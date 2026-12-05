@@ -223,7 +223,7 @@ export default function Portal({
   const venueName = client.venue.name || client.name;
 
   return (
-    <main className="min-h-screen bg-[#f4f1ea] pb-16 font-sans text-[#151614]">
+    <main lang={lang} className="min-h-screen bg-[#f4f1ea] pb-16 font-sans text-[#151614]">
       <header className="mx-auto flex max-w-xl items-center justify-between px-5 pb-2 pt-6">
         <div className="flex items-center gap-2.5">
           <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#151614] text-sm font-bold text-white">
