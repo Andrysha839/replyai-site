@@ -2,16 +2,12 @@
 export const translations: Record<string, any> = {
  "en": {
   "heroSub": "KADEX / TOOLS FOR SMALL BUSINESS",
-  "heroTitle": [
-   "MENUS.",
-   "MAPS.",
-   "AUTOMATION."
-  ],
-  "heroDesc": "Practical tools for small businesses: digital menus with WhatsApp ordering for restaurants, a good Google Maps profile, a simple website and help with social media.",
+  "heroTitle": ["MENUS.", "BOOKINGS.", "WHATSAPP."],
+  "heroDesc": "Practical tools for small businesses: digital menus with WhatsApp ordering for restaurants, and price lists with booking requests for salons and workshops.",
   "exploreBtn": "SEE WHAT'S AVAILABLE",
   "whatWeBuild": "01 / WHAT WE DO",
   "whatWeBuildTitle": "Fewer phone calls, less manual work, more time for your actual business.",
-  "whatWeBuildDesc": "KADEX makes simple, ready-to-use tools: digital menus for restaurants, Google Maps profiles, websites, social media and automation of routine tasks. You know what you get and can use the result right away.",
+  "whatWeBuildDesc": "KADEX makes simple tools: digital menus for restaurants and service price lists with booking requests. Google Maps profiles, websites and social media are coming soon.",
   "solutionsSection": "02 / SOLUTIONS",
   "solutionsTitle": "TOOLS THAT HANDLE THE ROUTINE.",
   "soonLabel": "COMING SOON",
@@ -44,7 +40,7 @@ export const translations: Record<string, any> = {
      "Orders arrive as a ready WhatsApp message",
      "Italian and English, prices easy to update"
     ],
-    "pricing": "From €150 one-off setup · Hosting & updates from €15/month",
+    "pricing": "From €150 one-off setup · Optional updates & support €15/month",
     "cta": {
      "label": "Get my menu",
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
@@ -328,16 +324,12 @@ export const translations: Record<string, any> = {
  },
  "uk": {
   "heroSub": "KADEX / ІНСТРУМЕНТИ ДЛЯ МАЛОГО БІЗНЕСУ",
-  "heroTitle": [
-   "МЕНЮ.",
-   "MAPS.",
-   "АВТОМАТИЗАЦІЯ."
-  ],
-  "heroDesc": "Практичні інструменти для малого бізнесу: онлайн-меню із замовленнями у WhatsApp для ресторанів, профіль на Google Maps, простий сайт і допомога з соцмережами.",
+  "heroTitle": ["МЕНЮ.", "ЗАПИС.", "WHATSAPP."],
+  "heroDesc": "Практичні інструменти для малого бізнесу: онлайн-меню із замовленнями у WhatsApp для ресторанів і прайс із заявками на запис для салонів та майстерень.",
   "exploreBtn": "ЩО ДОСТУПНО ЗАРАЗ",
   "whatWeBuild": "01 / ЩО МИ РОБИМО",
   "whatWeBuildTitle": "Менше дзвінків і ручної роботи, більше часу на сам бізнес.",
-  "whatWeBuildDesc": "KADEX створює прості готові інструменти: онлайн-меню для ресторанів, профілі на Google Maps, сайти, соцмережі й автоматизацію рутинних задач. Ви знаєте, що отримаєте, і можете користуватися результатом одразу.",
+  "whatWeBuildDesc": "KADEX створює прості інструменти: онлайн-меню для ресторанів і прайс послуг із заявками на запис. Профілі Google Maps, сайти та соцмережі скоро.",
   "solutionsSection": "02 / РІШЕННЯ",
   "solutionsTitle": "ІНСТРУМЕНТИ, ЩО БЕРУТЬ РУТИНУ НА СЕБЕ.",
   "soonLabel": "СКОРО",
@@ -370,7 +362,7 @@ export const translations: Record<string, any> = {
      "Замовлення приходить готовим повідомленням у WhatsApp",
      "Італійською та англійською, ціни легко оновити"
     ],
-    "pricing": "Від €150 разово за запуск · Хостинг і оновлення від €15/міс",
+    "pricing": "Від €150 разово за запуск · Оновлення й підтримка за бажанням €15/міс",
     "cta": {
      "label": "Хочу своє меню",
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
@@ -654,16 +646,12 @@ export const translations: Record<string, any> = {
  },
  "it": {
   "heroSub": "KADEX / STRUMENTI PER PICCOLE IMPRESE",
-  "heroTitle": [
-   "MENU.",
-   "MAPS.",
-   "AUTOMAZIONE."
-  ],
-  "heroDesc": "Strumenti pratici per le piccole imprese: menu digitali con ordini su WhatsApp per ristoranti, un buon profilo su Google Maps, un sito semplice e aiuto con i social.",
+  "heroTitle": ["MENU.", "PRENOTAZIONI.", "WHATSAPP."],
+  "heroDesc": "Strumenti pratici per le piccole imprese: menu digitali con ordini su WhatsApp per ristoranti e listini con richieste di prenotazione per saloni e officine.",
   "exploreBtn": "COSA È DISPONIBILE",
   "whatWeBuild": "01 / COSA FACCIAMO",
   "whatWeBuildTitle": "Meno telefonate e lavoro manuale, più tempo per la tua attività.",
-  "whatWeBuildDesc": "KADEX realizza strumenti semplici e pronti all'uso: menu digitali per ristoranti, profili Google Maps, siti web, social e automazione dei compiti ripetitivi. Sai cosa ottieni e il risultato si usa subito.",
+  "whatWeBuildDesc": "KADEX realizza strumenti semplici: menu digitali per ristoranti e listini dei servizi con richieste di prenotazione. Profili Google Maps, siti web e social sono in arrivo.",
   "solutionsSection": "02 / SOLUZIONI",
   "solutionsTitle": "STRUMENTI CHE FANNO IL LAVORO RIPETITIVO.",
   "soonLabel": "IN ARRIVO",
@@ -696,7 +684,7 @@ export const translations: Record<string, any> = {
      "Gli ordini arrivano come messaggio WhatsApp già pronto",
      "In italiano e inglese, prezzi facili da aggiornare"
     ],
-    "pricing": "Da 150 € una tantum per l'attivazione · Hosting e aggiornamenti da 15 €/mese",
+    "pricing": "Da 150 € una tantum per l'attivazione · Aggiornamenti e assistenza facoltativi 15 €/mese",
     "cta": {
      "label": "Voglio il mio menu",
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20richiesta"
@@ -980,16 +968,12 @@ export const translations: Record<string, any> = {
  },
  "pl": {
   "heroSub": "KADEX / NARZĘDZIA DLA MAŁYCH FIRM",
-  "heroTitle": [
-   "MENU.",
-   "MAPS.",
-   "AUTOMATYZACJA."
-  ],
-  "heroDesc": "Praktyczne narzędzia dla małych firm: menu online z zamówieniami przez WhatsApp dla restauracji, dobry profil w Google Maps, prosta strona i pomoc w social mediach.",
+  "heroTitle": ["MENU.", "REZERWACJE.", "WHATSAPP."],
+  "heroDesc": "Praktyczne narzędzia dla małych firm: menu online z zamówieniami przez WhatsApp dla restauracji oraz cenniki z prośbą o rezerwację dla salonów i warsztatów.",
   "exploreBtn": "CO JEST DOSTĘPNE",
   "whatWeBuild": "01 / CO ROBIMY",
   "whatWeBuildTitle": "Mniej telefonów i ręcznej pracy, więcej czasu na biznes.",
-  "whatWeBuildDesc": "KADEX tworzy proste, gotowe narzędzia: menu online dla restauracji, profile w Google Maps, strony internetowe, social media i automatyzację powtarzalnych zadań. Wiesz, co dostajesz, i korzystasz z efektu od razu.",
+  "whatWeBuildDesc": "KADEX tworzy proste narzędzia: menu online dla restauracji i cenniki usług z prośbą o rezerwację. Profile Google Maps, strony i social media już wkrótce.",
   "solutionsSection": "02 / ROZWIĄZANIA",
   "solutionsTitle": "NARZĘDZIA, KTÓRE PRZEJMUJĄ RUTYNĘ.",
   "soonLabel": "WKRÓTCE",
@@ -1022,7 +1006,7 @@ export const translations: Record<string, any> = {
      "Zamówienia przychodzą jako gotowa wiadomość WhatsApp",
      "Po włosku i angielsku, łatwa zmiana cen"
     ],
-    "pricing": "Od 150 € jednorazowo za uruchomienie · Hosting i aktualizacje od 15 €/miesiąc",
+    "pricing": "Od 150 € jednorazowo za uruchomienie · Aktualizacje i wsparcie opcjonalnie 15 €/miesiąc",
     "cta": {
      "label": "Chcę swoje menu",
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20zapytanie"
@@ -1306,16 +1290,12 @@ export const translations: Record<string, any> = {
  },
  "de": {
   "heroSub": "KADEX / TOOLS FÜR KLEINE UNTERNEHMEN",
-  "heroTitle": [
-   "MENÜS.",
-   "MAPS.",
-   "AUTOMATION."
-  ],
-  "heroDesc": "Praktische Tools für kleine Unternehmen: digitale Speisekarten mit WhatsApp-Bestellung für Restaurants, ein gutes Google-Maps-Profil, eine einfache Website und Hilfe bei Social Media.",
+  "heroTitle": ["MENÜS.", "TERMINE.", "WHATSAPP."],
+  "heroDesc": "Praktische Tools für kleine Unternehmen: digitale Speisekarten mit WhatsApp-Bestellung für Restaurants und Preislisten mit Terminanfrage für Salons und Werkstätten.",
   "exploreBtn": "DAS ANGEBOT ANSEHEN",
   "whatWeBuild": "01 / WAS WIR TUN",
   "whatWeBuildTitle": "Weniger Anrufe, weniger Handarbeit, mehr Zeit für Ihr eigentliches Geschäft.",
-  "whatWeBuildDesc": "KADEX baut einfache, gebrauchsfertige Tools: digitale Speisekarten für Restaurants, Google-Maps-Profile, Websites, Social Media und die Automatisierung von Routineaufgaben. Sie wissen, was Sie bekommen, und können das Ergebnis sofort nutzen.",
+  "whatWeBuildDesc": "KADEX baut einfache Tools: digitale Speisekarten für Restaurants und Preislisten mit Terminanfrage. Google-Maps-Profile, Websites und Social Media folgen bald.",
   "solutionsSection": "02 / LÖSUNGEN",
   "solutionsTitle": "TOOLS, DIE DIE ROUTINE ÜBERNEHMEN.",
   "soonLabel": "DEMNÄCHST",
@@ -1355,7 +1335,7 @@ export const translations: Record<string, any> = {
      "Bauernhof-Restaurants und Agritourismo"
     ],
     "slug": "menu",
-    "pricing": "Ab 150 € einmalige Einrichtung · Hosting & Updates ab 15 €/Monat",
+    "pricing": "Ab 150 € einmalige Einrichtung · Updates & Support optional 15 €/Monat",
     "cta": {
      "label": "Meine Karte anfragen",
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
@@ -1632,16 +1612,12 @@ export const translations: Record<string, any> = {
  },
  "fr": {
   "heroSub": "KADEX / OUTILS POUR PETITES ENTREPRISES",
-  "heroTitle": [
-   "MENUS.",
-   "MAPS.",
-   "AUTOMATISATION."
-  ],
-  "heroDesc": "Des outils pratiques pour les petites entreprises : menus numériques avec commande WhatsApp pour les restaurants, un bon profil Google Maps, un site simple et de l'aide pour les réseaux sociaux.",
+  "heroTitle": ["MENUS.", "RÉSERVATIONS.", "WHATSAPP."],
+  "heroDesc": "Des outils pratiques pour les petites entreprises : menus numériques avec commande WhatsApp pour les restaurants et tarifs avec demande de réservation pour les salons et ateliers.",
   "exploreBtn": "VOIR L'OFFRE",
   "whatWeBuild": "01 / CE QUE NOUS FAISONS",
   "whatWeBuildTitle": "Moins d'appels, moins de travail manuel, plus de temps pour votre vrai métier.",
-  "whatWeBuildDesc": "KADEX crée des outils simples et prêts à l'emploi : menus numériques pour restaurants, profils Google Maps, sites web, réseaux sociaux et automatisation des tâches répétitives. Vous savez ce que vous obtenez et pouvez utiliser le résultat tout de suite.",
+  "whatWeBuildDesc": "KADEX crée des outils simples : menus numériques pour restaurants et tarifs avec demande de réservation. Profils Google Maps, sites web et réseaux sociaux arrivent bientôt.",
   "solutionsSection": "02 / SOLUTIONS",
   "solutionsTitle": "DES OUTILS QUI GÈRENT LA ROUTINE.",
   "soonLabel": "BIENTÔT",
@@ -1681,7 +1657,7 @@ export const translations: Record<string, any> = {
      "Fermes-auberges et restaurants agritouristiques"
     ],
     "slug": "menu",
-    "pricing": "À partir de 150 € de mise en place unique · Hébergement et mises à jour à partir de 15 €/mois",
+    "pricing": "À partir de 150 € de mise en place unique · Mises à jour et assistance en option 15 €/mois",
     "cta": {
      "label": "Je veux mon menu",
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
@@ -1958,16 +1934,12 @@ export const translations: Record<string, any> = {
  },
  "es": {
   "heroSub": "KADEX / HERRAMIENTAS PARA PEQUEÑOS NEGOCIOS",
-  "heroTitle": [
-   "MENÚS.",
-   "MAPS.",
-   "AUTOMATIZACIÓN."
-  ],
-  "heroDesc": "Herramientas prácticas para pequeños negocios: menús digitales con pedidos por WhatsApp para restaurantes, un buen perfil de Google Maps, una web sencilla y ayuda con las redes sociales.",
+  "heroTitle": ["MENÚS.", "RESERVAS.", "WHATSAPP."],
+  "heroDesc": "Herramientas prácticas para pequeños negocios: menús digitales con pedidos por WhatsApp para restaurantes y listas de precios con solicitud de reserva para salones y talleres.",
   "exploreBtn": "VER LO QUE OFRECEMOS",
   "whatWeBuild": "01 / QUÉ HACEMOS",
   "whatWeBuildTitle": "Menos llamadas, menos trabajo manual, más tiempo para tu negocio de verdad.",
-  "whatWeBuildDesc": "KADEX crea herramientas sencillas y listas para usar: menús digitales para restaurantes, perfiles de Google Maps, webs, redes sociales y automatización de tareas repetitivas. Sabes lo que recibes y puedes usar el resultado de inmediato.",
+  "whatWeBuildDesc": "KADEX crea herramientas sencillas: menús digitales para restaurantes y listas de precios con solicitud de reserva. Perfiles de Google Maps, webs y redes sociales, próximamente.",
   "solutionsSection": "02 / SOLUCIONES",
   "solutionsTitle": "HERRAMIENTAS QUE SE ENCARGAN DE LA RUTINA.",
   "soonLabel": "PRÓXIMAMENTE",
@@ -2007,7 +1979,7 @@ export const translations: Record<string, any> = {
      "Agroturismos y restaurantes de granja"
     ],
     "slug": "menu",
-    "pricing": "Desde 150 € de puesta en marcha única · Alojamiento y actualizaciones desde 15 €/mes",
+    "pricing": "Desde 150 € de puesta en marcha única · Actualizaciones y soporte opcionales 15 €/mes",
     "cta": {
      "label": "Quiero mi menú",
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
@@ -2284,16 +2256,12 @@ export const translations: Record<string, any> = {
  },
  "pt": {
   "heroSub": "KADEX / FERRAMENTAS PARA PEQUENOS NEGÓCIOS",
-  "heroTitle": [
-   "MENUS.",
-   "MAPS.",
-   "AUTOMAÇÃO."
-  ],
-  "heroDesc": "Ferramentas práticas para pequenos negócios: menus digitais com pedidos por WhatsApp para restaurantes, um bom perfil no Google Maps, um site simples e ajuda com as redes sociais.",
+  "heroTitle": ["MENUS.", "MARCAÇÕES.", "WHATSAPP."],
+  "heroDesc": "Ferramentas práticas para pequenos negócios: menus digitais com pedidos por WhatsApp para restaurantes e preçários com pedidos de marcação para salões e oficinas.",
   "exploreBtn": "VER O QUE OFERECEMOS",
   "whatWeBuild": "01 / O QUE FAZEMOS",
   "whatWeBuildTitle": "Menos chamadas, menos trabalho manual, mais tempo para o seu negócio de verdade.",
-  "whatWeBuildDesc": "A KADEX cria ferramentas simples e prontas a usar: menus digitais para restaurantes, perfis no Google Maps, sites, redes sociais e automação de tarefas repetitivas. Sabe o que recebe e pode usar o resultado logo.",
+  "whatWeBuildDesc": "A KADEX cria ferramentas simples: menus digitais para restaurantes e preçários com pedidos de marcação. Perfis no Google Maps, sites e redes sociais em breve.",
   "solutionsSection": "02 / SOLUÇÕES",
   "solutionsTitle": "FERRAMENTAS QUE TRATAM DA ROTINA.",
   "soonLabel": "EM BREVE",
@@ -2333,7 +2301,7 @@ export const translations: Record<string, any> = {
      "Turismo rural e restaurantes de quinta"
     ],
     "slug": "menu",
-    "pricing": "A partir de 150 € de configuração única · Alojamento e atualizações a partir de 15 €/mês",
+    "pricing": "A partir de 150 € de configuração única · Atualizações e apoio opcionais 15 €/mês",
     "cta": {
      "label": "Quero o meu menu",
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
@@ -2610,16 +2578,12 @@ export const translations: Record<string, any> = {
  },
  "nl": {
   "heroSub": "KADEX / TOOLS VOOR KLEINE BEDRIJVEN",
-  "heroTitle": [
-   "MENU'S.",
-   "MAPS.",
-   "AUTOMATISERING."
-  ],
-  "heroDesc": "Praktische tools voor kleine bedrijven: digitale menu's met WhatsApp-bestellingen voor restaurants, een goed Google Maps-profiel, een eenvoudige website en hulp bij social media.",
+  "heroTitle": ["MENU'S.", "BOEKINGEN.", "WHATSAPP."],
+  "heroDesc": "Praktische tools voor kleine bedrijven: digitale menu's met WhatsApp-bestellingen voor restaurants en prijslijsten met boekingsaanvragen voor salons en werkplaatsen.",
   "exploreBtn": "BEKIJK ONS AANBOD",
   "whatWeBuild": "01 / WAT WE DOEN",
   "whatWeBuildTitle": "Minder telefoontjes, minder handwerk, meer tijd voor je eigenlijke bedrijf.",
-  "whatWeBuildDesc": "KADEX maakt eenvoudige, kant-en-klare tools: digitale menu's voor restaurants, Google Maps-profielen, websites, social media en automatisering van routinetaken. Je weet wat je krijgt en kunt het resultaat meteen gebruiken.",
+  "whatWeBuildDesc": "KADEX maakt eenvoudige tools: digitale menu's voor restaurants en prijslijsten met boekingsaanvragen. Google Maps-profielen, websites en social media volgen binnenkort.",
   "solutionsSection": "02 / OPLOSSINGEN",
   "solutionsTitle": "TOOLS DIE DE ROUTINE OVERNEMEN.",
   "soonLabel": "BINNENKORT",
@@ -2659,7 +2623,7 @@ export const translations: Record<string, any> = {
      "Agriturismo's en boerderijrestaurants"
     ],
     "slug": "menu",
-    "pricing": "Vanaf € 150 eenmalige set-up · Hosting en updates vanaf € 15/maand",
+    "pricing": "Vanaf € 150 eenmalige set-up · Updates en support optioneel € 15/maand",
     "cta": {
      "label": "Ik wil mijn menu",
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
@@ -2936,16 +2900,12 @@ export const translations: Record<string, any> = {
  },
  "zh": {
   "heroSub": "KADEX / 小型企业实用工具",
-  "heroTitle": [
-   "菜单。",
-   "MAPS。",
-   "自动化。"
-  ],
-  "heroDesc": "为小型企业打造的实用工具：支持 WhatsApp 下单的餐厅电子菜单、完善的 Google Maps 商家资料、简洁的网站，以及社交媒体运营帮助。",
+  "heroTitle": ["菜单。", "预约。", "WHATSAPP。"],
+  "heroDesc": "为小型企业打造的实用工具：支持 WhatsApp 下单的餐厅电子菜单，以及面向沙龙和维修店的价目表与预约请求。",
   "exploreBtn": "查看产品",
   "whatWeBuild": "01 / 我们做什么",
   "whatWeBuildTitle": "更少的电话，更少的手工，更多时间留给真正的生意。",
-  "whatWeBuildDesc": "KADEX 制作简单、即用的工具：餐厅电子菜单、Google Maps 商家资料、网站、社交媒体，以及日常事务自动化。您清楚知道会得到什么，成果可立即使用。",
+  "whatWeBuildDesc": "KADEX 制作简单的工具：餐厅电子菜单，以及带预约请求的服务价目表。Google Maps 商家资料、网站和社交媒体即将推出。",
   "solutionsSection": "02 / 解决方案",
   "solutionsTitle": "接管日常琐事的工具。",
   "soonLabel": "即将推出",
@@ -2985,7 +2945,7 @@ export const translations: Record<string, any> = {
      "农家乐和乡村餐厅"
     ],
     "slug": "menu",
-    "pricing": "一次性设置 150 欧元起 · 托管与更新 15 欧元/月起",
+    "pricing": "一次性设置 150 欧元起 · 可选更新与支持 15 欧元/月",
     "cta": {
      "label": "我要我的菜单",
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
@@ -3262,16 +3222,12 @@ export const translations: Record<string, any> = {
  },
  "ar": {
   "heroSub": "KADEX / أدوات عملية للأعمال الصغيرة",
-  "heroTitle": [
-   "القوائم.",
-   "MAPS.",
-   "الأتمتة."
-  ],
-  "heroDesc": "أدوات عملية للأعمال الصغيرة: قوائم طعام رقمية مع الطلب عبر واتساب للمطاعم، وملف جيد على خرائط جوجل، وموقع بسيط، ومساعدة في وسائل التواصل الاجتماعي.",
+  "heroTitle": ["القوائم.", "الحجوزات.", "WHATSAPP."],
+  "heroDesc": "أدوات عملية للأعمال الصغيرة: قوائم طعام رقمية مع الطلب عبر واتساب للمطاعم، وقوائم أسعار مع طلبات الحجز للصالونات وورش العمل.",
   "exploreBtn": "اطّلع على ما نقدمه",
   "whatWeBuild": "01 / ماذا نفعل",
   "whatWeBuildTitle": "مكالمات أقل، عمل يدوي أقل، ووقت أكثر لعملك الحقيقي.",
-  "whatWeBuildDesc": "تصنع KADEX أدوات بسيطة وجاهزة للاستخدام: قوائم طعام رقمية للمطاعم، وملفات خرائط جوجل، ومواقع إلكترونية، ووسائل تواصل اجتماعي، وأتمتة للمهام المتكررة. تعرف ما ستحصل عليه ويمكنك استخدام النتيجة فورًا.",
+  "whatWeBuildDesc": "تصنع KADEX أدوات بسيطة: قوائم طعام رقمية للمطاعم وقوائم أسعار مع طلبات الحجز. ملفات خرائط جوجل والمواقع ووسائل التواصل الاجتماعي قريبًا.",
   "solutionsSection": "02 / الحلول",
   "solutionsTitle": "أدوات تتولى الأعمال الروتينية.",
   "soonLabel": "قريبًا",
@@ -3311,7 +3267,7 @@ export const translations: Record<string, any> = {
      "المزارع السياحية ومطاعم الريف"
     ],
     "slug": "menu",
-    "pricing": "ابتداءً من 150 يورو للإعداد لمرة واحدة · الاستضافة والتحديثات ابتداءً من 15 يورو/شهريًا",
+    "pricing": "ابتداءً من 150 يورو للإعداد لمرة واحدة · تحديثات ودعم اختياريان 15 يورو شهريًا",
     "cta": {
      "label": "أريد قائمتي",
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"
@@ -3588,16 +3544,12 @@ export const translations: Record<string, any> = {
  },
  "ja": {
   "heroSub": "KADEX / 小規模ビジネスのための実用ツール",
-  "heroTitle": [
-   "メニュー。",
-   "MAPS。",
-   "自動化。"
-  ],
-  "heroDesc": "小規模ビジネスのための実用ツール。WhatsApp 注文対応の飲食店向けデジタルメニュー、整った Google マップのプロフィール、シンプルなウェブサイト、SNS運用のサポート。",
+  "heroTitle": ["メニュー。", "予約。", "WHATSAPP。"],
+  "heroDesc": "小規模ビジネスのための実用ツール。WhatsApp 注文対応の飲食店向けデジタルメニューと、サロンや整備工場向けの予約リクエスト付き料金表。",
   "exploreBtn": "サービスを見る",
   "whatWeBuild": "01 / 私たちの仕事",
   "whatWeBuildTitle": "電話を減らし、手作業を減らし、本来のビジネスに使う時間を増やす。",
-  "whatWeBuildDesc": "KADEX は、すぐに使えるシンプルなツールを作っています。飲食店向けデジタルメニュー、Google マップのプロフィール、ウェブサイト、SNS、そして日常業務の自動化。何が得られるかが明確で、成果をすぐに使えます。",
+  "whatWeBuildDesc": "KADEX はシンプルなツールを作っています。飲食店向けデジタルメニューと、予約リクエスト付きのサービス料金表。Google マップ、ウェブサイト、SNS は近日公開です。",
   "solutionsSection": "02 / ソリューション",
   "solutionsTitle": "日々の手間を引き受けるツール。",
   "soonLabel": "近日公開",
@@ -3637,7 +3589,7 @@ export const translations: Record<string, any> = {
      "農家民宿・田舎のレストラン"
     ],
     "slug": "menu",
-    "pricing": "初期設定は一回限り150ユーロから · ホスティングと更新は月15ユーロから",
+    "pricing": "初期設定は一回限り150ユーロから · 更新とサポートは任意で月15ユーロ",
     "cta": {
      "label": "自分のメニューを作る",
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Menu%20-%20request"

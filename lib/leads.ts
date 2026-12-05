@@ -243,6 +243,7 @@ export async function recordPayment(p: {
   email?: string | null;
   name?: string | null;
   phone?: string | null;
+  business?: string | null;
   product?: Product;
 }) {
   if (kvEnabled()) {
@@ -258,6 +259,8 @@ export async function recordPayment(p: {
       amount: p.amount ?? lead.amount,
       currency: p.currency ?? lead.currency,
       email: lead.email || p.email || undefined,
+      phone: lead.phone || p.phone || undefined,
+      business: lead.business || p.business || undefined,
     });
     await saveLead(lead);
     if (lead.tgMessageId) {
@@ -282,6 +285,7 @@ export async function recordPayment(p: {
       source: "stripe",
       product: p.product ?? "data",
       name: p.name || undefined,
+      business: p.business || undefined,
       email: p.email || undefined,
       phone: p.phone || undefined,
       amount: p.amount ?? undefined,

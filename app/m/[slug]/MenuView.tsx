@@ -28,7 +28,7 @@ export default function MenuView({ menu }: { menu: Menu }) {
 
   return (
     <div className="min-h-screen bg-white">
-    <main className="mx-auto max-w-xl px-4 pb-28 pt-8 text-neutral-900">
+    <main lang="it" className="mx-auto max-w-xl px-4 pb-28 pt-8 text-neutral-900">
       {isDemo && (
         <div className="mb-4 rounded-lg bg-amber-100 px-3 py-2 text-center text-sm font-bold tracking-wide text-amber-900">DEMO – KADEX · menu di prova{menu.demo ? ", visibile 7 giorni" : ""}</div>
       )}

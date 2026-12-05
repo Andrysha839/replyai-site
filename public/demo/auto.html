@@ -137,7 +137,6 @@ en:{demo:"Demo example: name, services and prices are made up",title:"Demo Rossi
  svc:{tagl:["Basic service","Oil, oil filter, checks","Most requested"],filtri:["Air and cabin filters","Replacement"],clima:["A/C recharge","Check and recharge"],revis:["Inspection prep","Pre-inspection check"],pastF:["Front brake pads","Labour, parts excluded"],dischi:["Front discs and pads","Pair"],ammort:["Shock absorber check","Inspection and quote"],camb:["Seasonal tyre change","4 wheels, balancing included"],conv:["Wheel alignment","Alignment"],fori:["Puncture repair","Per wheel"],diagn:["Computer diagnostics","Fault code reading"],bat:["Battery replacement","Labour"],luci:["Lights check","Free with another job"]}}};
 const S=[["tagl","manut",90,90],["filtri","manut",35,30],["clima","manut",60,45],["revis","manut",25,30],["pastF","freni",50,60],["dischi","freni",90,90],["ammort","freni",20,30],["camb","gomme",40,60],["conv","gomme",45,45],["fori","gomme",15,20],["diagn","diag",35,30],["bat","diag",25,30],["luci","diag",0,10]];
 const OPEN=[[8,18],[8,18],[8,18],[8,18],[8,18],[8,12],null];
-const PHONE="390000000000";
 let L="it",sel=new Set();
 const q=id=>document.getElementById(id);
 const eur=n=>n.toFixed(2).replace(".",",")+" €";
@@ -177,7 +176,7 @@ function message(){
 }
 function upd(){
  const ch=document.querySelector("input[name=ch]:checked").value,msg=message();
- q("send").href=ch==="wa"?"https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg):"https://t.me/share/url?url="+encodeURIComponent("https://kadex.vip")+"&text="+encodeURIComponent(msg);
+ q("send").href=ch==="wa"?"https://wa.me/?text="+encodeURIComponent(msg):"https://t.me/share/url?url="+encodeURIComponent("https://kadex.vip")+"&text="+encodeURIComponent(msg);
 }
 document.addEventListener("click",e=>{
  const b=e.target.closest("[data-s]"),c=e.target.closest("[data-c]"),l=e.target.closest("[data-l]");

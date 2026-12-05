@@ -28,6 +28,7 @@ type Session = {
   customer?: string | null;
   subscription?: string | null;
   metadata?: Record<string, string> | null;
+  custom_fields?: { key: string; text?: { value?: string | null } | null }[];
   customer_details?: { email?: string | null; name?: string | null; phone?: string | null } | null;
 };
 
@@ -62,7 +63,8 @@ export async function POST(req: Request) {
         email: s.customer_details?.email,
         name: s.customer_details?.name,
         phone: s.customer_details?.phone,
-        product: s.amount_total === 4900 ? "data" : "other",
+        business: s.custom_fields?.find((x) => x.key === "venue")?.text?.value,
+        product: s.amount_total === 9900 || s.amount_total === 15000 ? "menu" : s.amount_total === 4900 ? "data" : "other",
       });
     }
   }

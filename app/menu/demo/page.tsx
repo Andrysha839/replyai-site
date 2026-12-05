@@ -18,7 +18,7 @@ export default function CreaDemo() {
   }
   const inp = "w-full rounded-lg border border-neutral-300 px-3 py-3 text-base";
   return (
-    <main className="mx-auto max-w-xl space-y-4 px-5 py-10 text-neutral-900">
+    <main lang="it" className="mx-auto max-w-xl space-y-4 px-5 py-10 text-neutral-900">
       <h1 className="text-2xl font-bold">Crea il tuo menu di prova</h1>
       <p className="text-neutral-700">Incolli il suo menu: una riga per piatto, con il prezzo alla fine. Il titolo di una sezione va su una riga a parte.</p>
       <form onSubmit={submit} className="space-y-3">
@@ -30,6 +30,7 @@ export default function CreaDemo() {
         {err && <p className="text-sm text-red-600">{err}</p>}
       </form>
       <p className="text-xs text-neutral-500">Il menu di prova resta online 7 giorni, con la scritta DEMO. Nessun ordine reale.</p>
+      <p className="text-xs text-neutral-500"><a href="/it/privacy" className="underline">Privacy</a> · <a href="/it/terms" className="underline">Termini</a></p>
     </main>
   );
 }

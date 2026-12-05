@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { kvEnabled, kvSetJson, zadd } from "@/lib/kv";
+import { notifyNewLead } from "@/lib/leads";
 import { makeSlug, parseMenuImage, parseMenuText, rateLimit, saveMenu, type Menu } from "@/lib/menu";
 
 const TYPES = ["image/jpeg", "image/png", "image/webp"];
@@ -36,13 +37,19 @@ export async function POST(req: Request) {
   const menu: Menu = { slug: makeSlug(name), name, categories, createdAt: new Date().toISOString(), demo: true };
   await saveMenu(menu);
 
-  // Заявка для Андрія: Redis + лог (Telegram зараз не підключений на main).
+  // Заявка для Андрія: Redis + лог + картка в Telegram (/leads).
   const lead = { venue: name, phone, demo: menu.slug, at: menu.createdAt };
-  if (kvEnabled()) {
-    const id = `${Date.now()}`;
-    await kvSetJson(`menulead:${id}`, lead);
-    await zadd("menuleads", Date.now(), id);
-  }
   console.log("menu-demo-created", JSON.stringify(lead));
+  try {
+    if (kvEnabled()) {
+      const id = `${Date.now()}`;
+      await kvSetJson(`menulead:${id}`, lead);
+      await zadd("menuleads", Date.now(), id);
+    }
+    const url = `${new URL(req.url).origin}/m/${menu.slug}`;
+    await notifyNewLead({ product: "menu", business: name, phone: phone || undefined, message: `Створив демо-меню: ${url}`, lang: "it" });
+  } catch (e) {
+    console.error("menu-demo notify failed", e); // демо вже збережене, клієнт має його отримати
+  }
   return NextResponse.json({ slug: menu.slug });
 }

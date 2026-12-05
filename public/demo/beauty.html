@@ -145,7 +145,6 @@ en:{demo:"Demo example: name, services and prices are made up",title:"Beauty Stu
 // id, category, price, minutes
 const S=[["taglioD","capelli",30,45],["piega","capelli",15,30],["colore","capelli",45,90],["meches","capelli",70,120],["keratina","capelli",35,45],["taglioU","capelli",15,30],["semi","unghie",25,45],["manic","unghie",15,30],["pedi","unghie",30,60],["ricostr","unghie",55,90],["pulizia","viso",40,60],["massaggio","viso",35,40],["sopra","epil",8,15],["gambe","epil",28,40],["asc","epil",10,15]];
 const OPEN=[null,[9,19],[9,19],[9,19],[9,19],[9,17],null];// Mon closed, Sun closed
-const PHONE="390000000000";
 let L="it",sel=new Set();
 const q=id=>document.getElementById(id);
 const eur=n=>n.toFixed(2).replace(".",",")+" €";
@@ -185,7 +184,7 @@ function message(){
 }
 function upd(){
  const ch=document.querySelector("input[name=ch]:checked").value,msg=message();
- q("send").href=ch==="wa"?"https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg):"https://t.me/share/url?url="+encodeURIComponent("https://kadex.vip")+"&text="+encodeURIComponent(msg);
+ q("send").href=ch==="wa"?"https://wa.me/?text="+encodeURIComponent(msg):"https://t.me/share/url?url="+encodeURIComponent("https://kadex.vip")+"&text="+encodeURIComponent(msg);
 }
 document.addEventListener("click",e=>{
  const b=e.target.closest("[data-s]"),c=e.target.closest("[data-c]"),l=e.target.closest("[data-l]");

@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { allow } from "@/lib/ratelimit";
 import { kvEnabled, zadd, kvSetJson } from "@/lib/kv";
+import { notifyNewLead } from "@/lib/leads";
 
 export async function POST(req: Request) {
   if (!(await allow(req, "lead", 5, 3600))) return NextResponse.json({ error: "too_many" }, { status: 429 });
@@ -18,5 +19,6 @@ export async function POST(req: Request) {
     await zadd("menuleads", Date.now(), id);
   }
   console.log("menu-lead", JSON.stringify(lead));
+  await notifyNewLead({ product: "menu", business: venue, phone, message: lead.note || undefined, lang: "it" }).catch((e) => console.error("menu-lead notify failed", e));
   return NextResponse.json({ ok: true });
 }

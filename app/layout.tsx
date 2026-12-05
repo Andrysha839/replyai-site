@@ -17,11 +17,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.kadex.vip"),
   title: "KADEX — Digital tools for small and local businesses",
   description:
-    "KADEX: digital tools for small and local businesses: menus with WhatsApp ordering, Google Maps profiles, websites, social media, staff schedules and stock control.",
+    "KADEX: digital menus with WhatsApp ordering and price lists with booking requests for small businesses.",
   openGraph: {
     title: "KADEX — Digital tools for small and local businesses",
     description:
-      "Menus with WhatsApp ordering, Google Maps profiles, websites, social media and more for small and local businesses.",
+      "Menus with WhatsApp ordering and price lists with booking requests for small businesses.",
     url: "https://www.kadex.vip",
     siteName: "KADEX",
     type: "website",

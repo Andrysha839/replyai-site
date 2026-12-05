@@ -16,7 +16,7 @@ const steps = [
 
 export default function Info() {
   return (
-    <main className="mx-auto max-w-xl space-y-10 px-5 py-10 text-neutral-900">
+    <main lang="it" className="mx-auto max-w-xl space-y-10 px-5 py-10 text-neutral-900">
       <header className="space-y-3">
         <p className="text-sm font-semibold uppercase tracking-wide text-green-700">KADEX Menu</p>
         <h1 className="text-3xl font-bold leading-tight">Il suo menu sul telefono dei clienti. Gli ordini su WhatsApp.</h1>
@@ -68,6 +68,7 @@ export default function Info() {
           </a>
         ) : null}
         <LeadForm />
+        <p className="text-xs text-neutral-500">Inviando i dati accetta che li usiamo per ricontattarla. <a href="/it/privacy" className="underline">Privacy</a> · <a href="/it/terms" className="underline">Termini</a></p>
       </section>
     </main>
   );
