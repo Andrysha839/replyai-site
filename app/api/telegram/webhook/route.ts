@@ -1,6 +1,7 @@
 import { adminChatId, answerCallback, esc, sendMessage } from "@/lib/telegram";
 import { applyAction, latestLeads, leadKeyboard, PRODUCT_LABEL, renderLead, summaryText, type Action } from "@/lib/leads";
 import { kv, kvEnabled, kvGetJson, zlatest } from "@/lib/kv";
+import { LANGS } from "@/lib/langs";
 import { makeSlug, parseMenuText, saveMenu, type Menu } from "@/lib/menu";
 import { replyToCustomer } from "@/lib/wa-shop";
 import { handleCustomerMessage, handleShopCallback, pickLang, sendCatalog, sendStart, type From } from "@/lib/shop";
@@ -16,6 +17,7 @@ const HELP = [
   "/summary — зведення за добу",
   "/shop — як бачать бот клієнти",
   "/delmenu slug — видалити ТЕСТОВЕ меню (назва починається з TEST) і тестові заявки Menu",
+  "/menutr slug [мова] — шаблон або збереження перекладу меню (назви розділів і склад страв)",
   "/menu — опублікувати меню клієнта: перший рядок «/menu Назва | WhatsApp 39333… | адреса», далі текст меню",
   "/id — chat id",
   "↩️ Реплай на картку заявки — відповідь клієнту в WhatsApp/Telegram-бот",
@@ -79,7 +81,9 @@ export async function POST(req: Request) {
   }
 
   // Admin.
-  if (cmd === "/delmenu") {
+  if (cmd === "/menutr") {
+    await sendMessage(await translateMenu(msg.text || ""));
+  } else if (cmd === "/delmenu") {
     await sendMessage(await deleteTestMenu(msg.text || ""));
   } else if (cmd === "/menu") {
     await sendMessage(await publishMenu(msg.text || ""));
@@ -146,4 +150,30 @@ async function deleteTestMenu(text: string): Promise<string> {
   }
   out.push(`Тестових заявок видалено: ${n}.`);
   return out.join("\n");
+}
+
+/** /menutr <slug> — шаблон для перекладу; /menutr <slug> <lang> + рядки — зберегти переклад. */
+async function translateMenu(text: string): Promise<string> {
+  if (!kvEnabled()) return "Немає Redis.";
+  const [head, ...rest] = text.trim().split(/\r?\n/);
+  const [, slug = "", lang = ""] = head.split(/\s+/);
+  const m = slug ? await kvGetJson<Menu>(`menu:${slug.replace(/^.*\/m\//, "")}`) : null;
+  if (!m) return "Формат: <code>/menutr slug</code> покаже шаблон, <code>/menutr slug en</code> + рядки збереже переклад.";
+  if (!lang) {
+    const tpl = m.categories.map((c) => `# ${c.title}\n${c.items.map((i) => i.desc || "-").join("\n")}`).join("\n");
+    return `Шаблон для «${esc(m.name)}»: переклади рядки, назви страв не чіпай.\n<code>/menutr ${m.slug} en\n${esc(tpl)}</code>`;
+  }
+  if (!LANGS.some((l) => l.code === lang)) return `Невідома мова ${esc(lang)}.`;
+  const cats: { title?: string; items: { desc?: string }[] }[] = [];
+  for (const raw of rest) {
+    const l = raw.trim();
+    if (!l) continue;
+    if (l.startsWith("#")) cats.push({ title: l.slice(1).trim().slice(0, 80) || undefined, items: [] });
+    else cats.at(-1)?.items.push({ desc: l === "-" ? undefined : l.slice(0, 300) });
+  }
+  const ok = cats.length === m.categories.length && cats.every((c, i) => c.items.length === m.categories[i].items.length);
+  if (!ok) return `Структура не збігається: у меню ${m.categories.length} розділів (${m.categories.map((c) => c.items.length).join("+")} позицій). Візьми шаблон: /menutr ${m.slug}`;
+  m.tr = { ...(m.tr ?? {}), [lang]: { categories: cats } };
+  await saveMenu(m);
+  return `✅ Переклад ${lang} збережено для «${esc(m.name)}»: ${SITE}/m/${m.slug}?lang=${lang}`;
 }
