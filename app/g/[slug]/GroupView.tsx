@@ -29,7 +29,7 @@ function Body({ venue }: { venue: GroupVenue }) {
 
   const send = () => {
     // Заклад завжди отримує запит італійською (мовою закладу)
-    const text = `Buongiorno, vorrei richiedere un menu per gruppi:\nMenu: ${m.title}\nAdulti: ${adults}\nBambini: ${kids}${drinks && venue.drinks ? "\nBevande: sì" : ""}\nTotale indicativo: ${eur(sum.total)}${date ? `\nData: ${date.slice(0, 40)}` : ""}${who.trim() ? `\nNome: ${who.trim().slice(0, 60)}` : ""}`;
+    const text = `Buongiorno, vorrei richiedere un menu per gruppi:\nMenu: ${m.title}\nAdulti: ${adults}\nBambini: ${kids}${drinks && venue.drinks ? "\nBevande: sì (solo adulti)" : ""}\nTotale indicativo: ${eur(sum.total)}${date ? `\nData: ${date.slice(0, 40)}` : ""}${who.trim() ? `\nNome: ${who.trim().slice(0, 60)}` : ""}`;
     if (venue.demo || !venue.whatsapp) return setPreview(text);
     window.open(`https://wa.me/${venue.whatsapp}?text=${encodeURIComponent(text)}`, "_blank");
   };
@@ -70,7 +70,7 @@ function Body({ venue }: { venue: GroupVenue }) {
       {venue.drinks && (
         <label className="flex items-center gap-3 text-sm">
           <input type="checkbox" checked={drinks} onChange={(e) => setDrinks(e.target.checked)} className="h-5 w-5 accent-[#d7c6a5]" />
-          <span>{t.drinks}: {drinksLabel} · +{eur(venue.drinks.perPerson)} {t.perAdult}</span>
+          <span>{t.drinks}: {drinksLabel} · +{eur(venue.drinks.perPerson)} {t.perAdultDrinks}</span>
         </label>
       )}
       <div className="grid grid-cols-2 gap-3">
