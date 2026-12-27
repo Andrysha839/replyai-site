@@ -23,12 +23,13 @@ function Body({ token, initial }: { token: string; initial: Data }) {
   const [gone, setGone] = useState(false);
   const [copied, setCopied] = useState<string | null>(null);
   const ver = useRef(0);
+  const wiped = useRef(false);
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
   const latest = useRef({ emps, weeks });
   useEffect(() => { latest.current = { emps, weeks }; });
 
   const save = useCallback(async () => {
-    if (demo) return;
+    if (demo || wiped.current) return;
     const v = ver.current;
     setStatus("saving");
     try {
@@ -73,9 +74,11 @@ function Body({ token, initial }: { token: string; initial: Data }) {
     touch();
   };
   const wipe = async () => {
+    clearTimeout(timer.current);
+    wiped.current = true;
     if (!demo) {
       const r = await fetch(`/api/shifts/${token}`, { method: "DELETE" });
-      if (!r.ok) return setStatus("error");
+      if (!r.ok) { wiped.current = false; return setStatus("error"); }
     }
     setGone(true);
   };
@@ -151,8 +154,8 @@ function Body({ token, initial }: { token: string; initial: Data }) {
           <div className="space-y-3">
             <p className="text-sm text-amber-300">{t.deleteAsk}</p>
             <div className="grid grid-cols-2 gap-2">
-              <button onClick={wipe} className="border border-red-400/60 px-3 py-3 text-sm text-red-300">{t.remove}</button>
-              <button onClick={() => setAskAll(false)} className={`${btnLine} !px-3 !py-3 !text-[12px]`}>✕</button>
+              <button onClick={wipe} className="border border-red-400/60 px-3 py-3 text-sm text-red-300">{t.confirmYes}</button>
+              <button onClick={() => setAskAll(false)} className={`${btnLine} !px-3 !py-3 !text-[12px]`}>{t.cancel}</button>
             </div>
           </div>
         ) : (

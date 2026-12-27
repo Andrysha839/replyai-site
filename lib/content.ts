@@ -1515,8 +1515,7 @@ export const translations: Record<string, any> = {
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
     },
     "slug": "shifts",
-    "pricing": "9 € pro Monat und Lokal · bis zu 30 Mitarbeiter · erste Einrichtung mit uns, ohne Vertrag",
-    "soon": true
+    "pricing": "9 € pro Monat und Lokal · bis zu 30 Mitarbeiter · erste Einrichtung mit uns, ohne Vertrag"
    },
    {
     "name": "KADEX Stock",
@@ -1845,8 +1844,7 @@ export const translations: Record<string, any> = {
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
     },
     "slug": "shifts",
-    "pricing": "9 € par mois et par établissement · jusqu'à 30 employés · première mise en place avec nous, sans engagement",
-    "soon": true
+    "pricing": "9 € par mois et par établissement · jusqu'à 30 employés · première mise en place avec nous, sans engagement"
    },
    {
     "name": "KADEX Stock",
@@ -2175,8 +2173,7 @@ export const translations: Record<string, any> = {
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
     },
     "slug": "shifts",
-    "pricing": "9 € al mes por local · hasta 30 empleados · primera configuración con nosotros, sin permanencia",
-    "soon": true
+    "pricing": "9 € al mes por local · hasta 30 empleados · primera configuración con nosotros, sin permanencia"
    },
    {
     "name": "KADEX Stock",
@@ -2505,8 +2502,7 @@ export const translations: Record<string, any> = {
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
     },
     "slug": "shifts",
-    "pricing": "9 € por mês por local · até 30 funcionários · primeira configuração connosco, sem fidelização",
-    "soon": true
+    "pricing": "9 € por mês por local · até 30 funcionários · primeira configuração connosco, sem fidelização"
    },
    {
     "name": "KADEX Stock",
@@ -2835,8 +2831,7 @@ export const translations: Record<string, any> = {
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
     },
     "slug": "shifts",
-    "pricing": "€9 per maand per zaak · tot 30 medewerkers · eerste inrichting samen met ons, zonder contract",
-    "soon": true
+    "pricing": "€9 per maand per zaak · tot 30 medewerkers · eerste inrichting samen met ons, zonder contract"
    },
    {
     "name": "KADEX Stock",
@@ -3165,8 +3160,7 @@ export const translations: Record<string, any> = {
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
     },
     "slug": "shifts",
-    "pricing": "每家店每月 9 欧元 · 最多 30 名员工 · 首次设置由我们协助，无合约",
-    "soon": true
+    "pricing": "每家店每月 9 欧元 · 最多 30 名员工 · 首次设置由我们协助，无合约"
    },
    {
     "name": "KADEX Stock",
@@ -3495,8 +3489,7 @@ export const translations: Record<string, any> = {
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
     },
     "slug": "shifts",
-    "pricing": "9 يورو شهرياً لكل مطعم · حتى 30 موظفاً · الإعداد الأول معنا، دون عقد",
-    "soon": true
+    "pricing": "9 يورو شهرياً لكل مطعم · حتى 30 موظفاً · الإعداد الأول معنا، دون عقد"
    },
    {
     "name": "KADEX Stock",
@@ -3825,8 +3818,7 @@ export const translations: Record<string, any> = {
      "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
     },
     "slug": "shifts",
-    "pricing": "1店舗あたり月額9ユーロ · 最大30名 · 初期設定はこちらでサポート、契約縛りなし",
-    "soon": true
+    "pricing": "1店舗あたり月額9ユーロ · 最大30名 · 初期設定はこちらでサポート、契約縛りなし"
    },
    {
     "name": "KADEX Stock",

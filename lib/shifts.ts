@@ -45,11 +45,13 @@ export async function getShiftVenue(ownerToken: string): Promise<ShiftVenue | nu
   return raw ? (JSON.parse(raw) as ShiftVenue) : null;
 }
 export async function saveShiftVenue(v: ShiftVenue): Promise<void> {
+  if (await rawGet(`shiftsdel:${v.owner}`)) return; // заклад видалено: не відновлюємо повільним автозбереженням
   await rawSet(`shifts:${v.owner}`, JSON.stringify(v));
   for (const e of v.employees) await rawSet(`shiftsw:${e.token}`, `${v.owner}:${e.id}`);
 }
 export async function deleteShiftVenue(v: ShiftVenue): Promise<void> {
   for (const e of v.employees) await rawDel(`shiftsw:${e.token}`);
+  await rawSet(`shiftsdel:${v.owner}`, "1");
   await rawDel(`shifts:${v.owner}`);
 }
 
