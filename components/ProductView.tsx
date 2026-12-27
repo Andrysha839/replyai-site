@@ -6,7 +6,8 @@ import { ProductCard } from "./ProductCta";
 import ProductIcon from "./ProductIcon";
 import { useEffect, useState } from "react";
 import { useBusiness } from "./BusinessPicker";
-import { TERMS, TERMS_TITLE } from "@/lib/serviceTerms";
+import { TERMS, TERMS_TITLE, type ServiceTerms } from "@/lib/serviceTerms";
+import { TERMS_MORE, TITLE_MORE } from "@/lib/serviceTermsMore";
 import { markViewed, pickOthers, readViewed } from "@/lib/businesses";
 
 const DEMO: Record<string, string> = {
@@ -28,7 +29,8 @@ export default function ProductView({ slug }: { slug: string }) {
   const p = t.solutionsList.find((x: any) => x.slug === slug);
   if (!p) return null;
   const tl = (["en", "uk", "it", "pl"].includes(lang) ? lang : "en") as "en" | "uk" | "it" | "pl";
-  const terms = TERMS[slug]?.[tl];
+  const terms: ServiceTerms | undefined = (TERMS_MORE[slug] as any)?.[lang] ?? TERMS[slug]?.[tl];
+  const termsTitle = (TITLE_MORE as any)[lang] ?? TERMS_TITLE[tl];
   const allSlugs: string[] = t.solutionsList.map((x: any) => x.slug);
   const others = pickOthers(slug, allSlugs, business, viewed, 3)
     .map((s) => t.solutionsList.find((x: any) => x.slug === s))
@@ -69,7 +71,7 @@ export default function ProductView({ slug }: { slug: string }) {
 
       {terms && !p.soon && (
         <div className="mt-12 border-t border-white/10 pt-10">
-          <h2 className="text-[13px] tracking-[0.3em] text-[#d7c6a5]">{TERMS_TITLE[tl]}</h2>
+          <h2 className="text-[13px] tracking-[0.3em] text-[#d7c6a5]">{termsTitle}</h2>
           <ol className="mt-6 grid gap-3">
             {terms.steps.map((s, i) => (
               <li key={i} className="flex items-start gap-4 border border-white/10 bg-white/[0.02] p-5 text-base text-white/75">
