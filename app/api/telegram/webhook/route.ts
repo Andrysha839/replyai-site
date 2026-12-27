@@ -1,6 +1,6 @@
 import { adminChatId, answerCallback, esc, sendMessage } from "@/lib/telegram";
 import { applyAction, latestLeads, leadKeyboard, PRODUCT_LABEL, renderLead, summaryText, type Action } from "@/lib/leads";
-import { kv, kvEnabled } from "@/lib/kv";
+import { kv, kvEnabled, kvGetJson, zlatest } from "@/lib/kv";
 import { makeSlug, parseMenuText, saveMenu, type Menu } from "@/lib/menu";
 import { replyToCustomer } from "@/lib/wa-shop";
 import { handleCustomerMessage, handleShopCallback, pickLang, sendCatalog, sendStart, type From } from "@/lib/shop";
@@ -15,6 +15,7 @@ const HELP = [
   "/leads — відкриті заявки й замовлення",
   "/summary — зведення за добу",
   "/shop — як бачать бот клієнти",
+  "/delmenu slug — видалити ТЕСТОВЕ меню (назва починається з TEST) і тестові заявки Menu",
   "/menu — опублікувати меню клієнта: перший рядок «/menu Назва | WhatsApp 39333… | адреса», далі текст меню",
   "/id — chat id",
   "↩️ Реплай на картку заявки — відповідь клієнту в WhatsApp/Telegram-бот",
@@ -78,7 +79,9 @@ export async function POST(req: Request) {
   }
 
   // Admin.
-  if (cmd === "/menu") {
+  if (cmd === "/delmenu") {
+    await sendMessage(await deleteTestMenu(msg.text || ""));
+  } else if (cmd === "/menu") {
     await sendMessage(await publishMenu(msg.text || ""));
   } else if (cmd === "/summary") {
     await sendMessage(await summaryText());
@@ -123,4 +126,24 @@ async function publishMenu(text: string): Promise<string> {
     menu.whatsapp ? `Замовлення йдуть на WhatsApp +${menu.whatsapp}` : "⚠️ WhatsApp не вказано: кнопка замовлення працюватиме як превʼю. Додай номер у першому рядку.",
     kvEnabled() ? "" : "⚠️ Немає Redis: меню збережене лише в памʼяті й зникне.",
   ].filter(Boolean).join("\n");
+}
+
+/** /delmenu <slug>: видаляє лише меню з назвою на TEST і заявки Menu з назвою на TEST. */
+async function deleteTestMenu(text: string): Promise<string> {
+  if (!kvEnabled()) return "Немає Redis.";
+  const slug = text.trim().split(/\s+/)[1]?.replace(/^.*\/m\//, "").replace(/\/.*$/, "") ?? "";
+  const out: string[] = [];
+  if (slug) {
+    const m = await kvGetJson<Menu>(`menu:${slug}`);
+    if (!m) out.push(`Меню ${esc(slug)} не знайдено.`);
+    else if (!/^test/i.test(m.name)) out.push(`Меню «${esc(m.name)}» не тестове, не чіпаю.`);
+    else { await kv("DEL", `menu:${slug}`); out.push(`Видалено меню «${esc(m.name)}».`); }
+  }
+  let n = 0;
+  for (const id of await zlatest("menuleads", 100)) {
+    const l = await kvGetJson<{ venue?: string }>(`menulead:${id}`);
+    if (l?.venue && /^test/i.test(l.venue)) { await kv("DEL", `menulead:${id}`); await kv("ZREM", "menuleads", id); n++; }
+  }
+  out.push(`Тестових заявок видалено: ${n}.`);
+  return out.join("\n");
 }
