@@ -6,6 +6,7 @@ import { ProductCard } from "./ProductCta";
 import ProductIcon from "./ProductIcon";
 import { useEffect, useState } from "react";
 import { useBusiness } from "./BusinessPicker";
+import { TERMS, TERMS_TITLE } from "@/lib/serviceTerms";
 import { markViewed, pickOthers, readViewed } from "@/lib/businesses";
 
 const DEMO: Record<string, string> = {
@@ -26,6 +27,8 @@ export default function ProductView({ slug }: { slug: string }) {
   }, [slug]);
   const p = t.solutionsList.find((x: any) => x.slug === slug);
   if (!p) return null;
+  const tl = (["en", "uk", "it", "pl"].includes(lang) ? lang : "en") as "en" | "uk" | "it" | "pl";
+  const terms = TERMS[slug]?.[tl];
   const allSlugs: string[] = t.solutionsList.map((x: any) => x.slug);
   const others = pickOthers(slug, allSlugs, business, viewed, 3)
     .map((s) => t.solutionsList.find((x: any) => x.slug === s))
@@ -62,7 +65,22 @@ export default function ProductView({ slug }: { slug: string }) {
         </div>
       )}
 
-      {p.pricing && !p.soon && <p className="mt-10 text-[13px] tracking-[0.14em] text-[#d7c6a5]">{p.pricing}</p>}
+      {(terms?.pricing || p.pricing) && !p.soon && <p className="mt-10 text-[13px] leading-6 tracking-[0.14em] text-[#d7c6a5]">{terms?.pricing ?? p.pricing}</p>}
+
+      {terms && !p.soon && (
+        <div className="mt-12 border-t border-white/10 pt-10">
+          <h2 className="text-[13px] tracking-[0.3em] text-[#d7c6a5]">{TERMS_TITLE[tl]}</h2>
+          <ol className="mt-6 grid gap-3">
+            {terms.steps.map((s, i) => (
+              <li key={i} className="flex items-start gap-4 border border-white/10 bg-white/[0.02] p-5 text-base text-white/75">
+                <span className="text-[#d7c6a5]">{i + 1}</span>
+                {s}
+              </li>
+            ))}
+          </ol>
+          {terms.note && <p className="mt-5 max-w-[760px] text-sm leading-7 text-white/50">{terms.note}</p>}
+        </div>
+      )}
 
       <div className="mt-10 flex flex-wrap items-center gap-6">
         {p.cta && !p.soon && (
