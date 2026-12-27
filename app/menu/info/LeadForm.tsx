@@ -10,7 +10,7 @@ export default function LeadForm() {
     const r = await fetch("/api/menu/lead", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(f) });
     setState(r.ok ? "ok" : "err");
   }
-  if (state === "ok") return <p className="rounded-xl bg-green-50 p-4 text-green-800">Grazie! Ti contatteremo presto.</p>;
+  if (state === "ok") return <p className="rounded-xl bg-green-50 p-4 text-green-800">Grazie! La contatteremo presto.</p>;
   const inp = "w-full rounded-lg border border-neutral-300 px-3 py-3 text-base";
   return (
     <form onSubmit={submit} className="space-y-3">
