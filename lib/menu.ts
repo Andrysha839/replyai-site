@@ -97,6 +97,13 @@ export function parseMenuText(text: string): MenuCategory[] {
       continue;
     }
     const upper = l === l.toUpperCase() && /[A-ZÀ-Ý]/.test(l);
+    // «Nome piatto» + riga successiva «ingredienti, ingredienti 10»: nome e descrizione su due righe
+    const nm = i + 1 < lines.length && !upper && !l.endsWith(":") ? lines[i + 1].match(PRICE_RE) : null;
+    if (nm && hasPrice(lines[i + 1]) && /^[a-zà-ÿ]/.test(nm[1]) && nm[1].includes(",") && l.length <= 60) {
+      cur().items.push({ name: l, desc: nm[1].replace(/[\s:–-]+$/, "").trim(), price: toPrice(nm[2]) });
+      i++;
+      continue;
+    }
     const nextHasPrice = i + 1 < lines.length && hasPrice(lines[i + 1]);
     const last = cats[cats.length - 1]?.items.at(-1);
     if (upper || l.endsWith(":") || (nextHasPrice && l.length <= 40) || !last) {

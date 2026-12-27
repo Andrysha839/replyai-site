@@ -1,6 +1,7 @@
-import { adminChatId, answerCallback, sendMessage } from "@/lib/telegram";
+import { adminChatId, answerCallback, esc, sendMessage } from "@/lib/telegram";
 import { applyAction, latestLeads, leadKeyboard, PRODUCT_LABEL, renderLead, summaryText, type Action } from "@/lib/leads";
 import { kv, kvEnabled } from "@/lib/kv";
+import { makeSlug, parseMenuText, saveMenu, type Menu } from "@/lib/menu";
 import { replyToCustomer } from "@/lib/wa-shop";
 import { handleCustomerMessage, handleShopCallback, pickLang, sendCatalog, sendStart, type From } from "@/lib/shop";
 
@@ -14,6 +15,7 @@ const HELP = [
   "/leads — відкриті заявки й замовлення",
   "/summary — зведення за добу",
   "/shop — як бачать бот клієнти",
+  "/menu — опублікувати меню клієнта: перший рядок «/menu Назва | WhatsApp 39333… | адреса», далі текст меню",
   "/id — chat id",
   "↩️ Реплай на картку заявки — відповідь клієнту в WhatsApp/Telegram-бот",
   "",
@@ -76,7 +78,9 @@ export async function POST(req: Request) {
   }
 
   // Admin.
-  if (cmd === "/summary") {
+  if (cmd === "/menu") {
+    await sendMessage(await publishMenu(msg.text || ""));
+  } else if (cmd === "/summary") {
     await sendMessage(await summaryText());
   } else if (cmd === "/shop") {
     await sendCatalog(chatId, pickLang(from.language_code));
@@ -89,4 +93,34 @@ export async function POST(req: Request) {
     await sendMessage(HELP);
   }
   return Response.json({ ok: true });
+}
+
+const SITE = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.kadex.vip").replace(/\/$/, "");
+
+/** /menu Назва | WhatsApp | адреса ⏎ текст меню → жива сторінка /m/<slug> + QR. */
+async function publishMenu(text: string): Promise<string> {
+  const [first, ...rest] = text.replace(/^\/menu(@\w+)?/i, "").trim().split(/\r?\n/);
+  const [name = "", wa = "", address = ""] = first.split("|").map((x) => x.trim());
+  const categories = parseMenuText(rest.join("\n"));
+  if (!name || !categories.length) {
+    return "Формат:\n<code>/menu Pizzeria Rossi | 393331234567 | Via Roma 1, Ostiglia\nPIZZE\nMargherita 7\nDiavola 9\nBEVANDE\nAcqua 1,5</code>\nНазва обовʼязкова. WhatsApp і адреса можна пропустити: <code>/menu Назва</code>. Меню: рядок на страву, ціна в кінці, розділ окремим рядком.";
+  }
+  const digits = wa.replace(/\D/g, "").slice(0, 15);
+  const menu: Menu = {
+    slug: makeSlug(name),
+    name: name.slice(0, 80),
+    address: address.slice(0, 160) || undefined,
+    whatsapp: digits.length >= 8 ? digits : undefined,
+    categories,
+    createdAt: new Date().toISOString(),
+  };
+  await saveMenu(menu);
+  const n = categories.reduce((a, c) => a + c.items.length, 0);
+  return [
+    `✅ Меню «${esc(menu.name)}» опубліковано: ${categories.length} розділів, ${n} позицій.`,
+    `${SITE}/m/${menu.slug}`,
+    `QR для друку: ${SITE}/m/${menu.slug}/qr`,
+    menu.whatsapp ? `Замовлення йдуть на WhatsApp +${menu.whatsapp}` : "⚠️ WhatsApp не вказано: кнопка замовлення працюватиме як превʼю. Додай номер у першому рядку.",
+    kvEnabled() ? "" : "⚠️ Немає Redis: меню збережене лише в памʼяті й зникне.",
+  ].filter(Boolean).join("\n");
 }
