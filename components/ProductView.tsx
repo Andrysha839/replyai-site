@@ -75,6 +75,11 @@ export default function ProductView({ slug }: { slug: string }) {
             {DEMO[lang] ?? DEMO.en}
           </a>
         )}
+        {p.slug === "group" && (
+          <a href="/g/demo" className="border border-[#d7c6a5] px-6 py-3 text-[13px] font-medium tracking-[0.14em] text-[#d7c6a5] transition hover:bg-[#d7c6a5] hover:text-[#111211]">
+            {DEMO[lang] ?? DEMO.en}
+          </a>
+        )}
         {p.slug === "services" && (
           <>
             <a href="/demo/beauty.html" className={demoBtn}>{DEMO_BEAUTY[lang] ?? DEMO_BEAUTY.en}</a>
