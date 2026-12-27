@@ -4,6 +4,7 @@ import { kv, kvEnabled, kvGetJson, zlatest } from "@/lib/kv";
 import { LANGS } from "@/lib/langs";
 import { makeSlug, parseMenuText, saveMenu, type Menu } from "@/lib/menu";
 import { GROUP_USAGE, deleteTestGroup, publishGroup, translateGroup } from "@/lib/groupAdmin";
+import { SHIFTS_USAGE, deleteTestShifts, publishShifts } from "@/lib/shiftsAdmin";
 import { replyToCustomer } from "@/lib/wa-shop";
 import { handleCustomerMessage, handleShopCallback, pickLang, sendCatalog, sendStart, type From } from "@/lib/shop";
 
@@ -23,6 +24,8 @@ const HELP = [
   "/group — опублікувати групові меню клієнта (формат: напишіть /group без тексту)",
   "/grouptr slug [мова] — шаблон або переклад групових меню",
   "/delgroup slug — видалити ТЕСТОВІ групові меню (назва починається з TEST)",
+  "/shifts Назва — створити KADEX Shifts для закладу (дає приватне посилання власника)",
+  "/delshifts токен — видалити ТЕСТОВИЙ заклад Shifts (назва починається з TEST)",
   "/id — chat id",
   "↩️ Реплай на картку заявки — відповідь клієнту в WhatsApp/Telegram-бот",
   "",
@@ -91,6 +94,10 @@ export async function POST(req: Request) {
     await sendMessage(await translateGroup(msg.text || ""));
   } else if (cmd === "/delgroup") {
     await sendMessage(await deleteTestGroup(msg.text || ""));
+  } else if (cmd === "/shifts") {
+    await sendMessage((msg.text || "").replace(/^\/shifts(@\w+)?/i, "").trim() ? await publishShifts(msg.text || "") : SHIFTS_USAGE);
+  } else if (cmd === "/delshifts") {
+    await sendMessage(await deleteTestShifts(msg.text || ""));
   } else if (cmd === "/menutr") {
     await sendMessage(await translateMenu(msg.text || ""));
   } else if (cmd === "/delmenu") {

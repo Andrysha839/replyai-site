@@ -12,7 +12,7 @@ export const btnMain = "block w-full bg-[#d7c6a5] px-5 py-4 text-center text-[14
 export const btnLine = "block w-full border border-white/25 px-5 py-4 text-center text-[14px] tracking-[0.12em] text-[#f1eee7] transition hover:border-[#d7c6a5] uppercase";
 export const inputCls = "w-full border border-white/20 bg-white/[0.03] px-4 py-3.5 text-base text-[#f1eee7] placeholder:text-white/35 focus:border-[#d7c6a5] focus:outline-none";
 
-export default function MenuShell({ children }: { children: React.ReactNode }) {
+export default function MenuShell({ children, product = "MENU" }: { children: React.ReactNode; product?: string }) {
   const [lang, setLangState] = useState("it");
   useEffect(() => setLangState(guestLang()), []);
   const setLang = (c: string) => { setLangState(c); saveGuestLang(c); };
@@ -25,7 +25,7 @@ export default function MenuShell({ children }: { children: React.ReactNode }) {
               <span className="flex h-9 w-9 items-center justify-center border border-white/20 bg-white/[0.03] text-base font-bold tracking-[-0.08em]">K</span>
               <span>
                 <span className="block text-[16px] font-semibold tracking-[0.16em]">KADEX</span>
-                <span className="block text-[10px] tracking-[0.2em] text-[#d7c6a5]">MENU</span>
+                <span className="block text-[10px] tracking-[0.2em] text-[#d7c6a5]">{product}</span>
               </span>
             </a>
             <select aria-label="Language" value={lang} onChange={(e) => setLang(e.target.value)} className="border border-white/25 bg-[#161816] px-2 py-2 text-[13px] tracking-[0.1em] text-[#f1eee7]">
