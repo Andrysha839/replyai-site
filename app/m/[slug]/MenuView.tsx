@@ -15,10 +15,12 @@ export default function MenuView({ menu }: { menu: Menu }) {
 
   const isDemo = Boolean(menu.demo) || menu.slug === "demo";
   const live = Boolean(menu.whatsapp) || isDemo;
+  const [who, setWho] = useState("");
+  const [when, setWhen] = useState("");
   const [preview, setPreview] = useState<string | null>(null);
   const order = () => {
     const lines = entries.map(([k, q]) => `${q} x ${k.split("|")[1]}`);
-    const text = `Buongiorno, vorrei ordinare:\n${lines.join("\n")}\nTotale: ${eur(total)}`;
+    const text = `Buongiorno, vorrei ordinare:\n${lines.join("\n")}\nTotale: ${eur(total)}${who.trim() ? `\nNome: ${who.trim().slice(0, 60)}` : ""}${when.trim() ? `\nRitiro/consegna: ${when.trim().slice(0, 60)}` : ""}`;
     if (isDemo || !menu.whatsapp) {
       setPreview(text);
       return;
@@ -72,7 +74,11 @@ export default function MenuView({ menu }: { menu: Menu }) {
         </div>
       )}
       {live && count > 0 && (
-        <div className="fixed inset-x-0 bottom-0 border-t bg-white p-3">
+        <div className="fixed inset-x-0 bottom-0 space-y-2 border-t bg-white p-3">
+          <div className="mx-auto flex max-w-xl gap-2">
+            <input value={who} onChange={(e) => setWho(e.target.value)} placeholder="Il suo nome" className="w-1/2 rounded-lg border border-neutral-300 px-3 py-2 text-sm" />
+            <input value={when} onChange={(e) => setWhen(e.target.value)} placeholder="Ritiro alle… (es. 20:30)" className="w-1/2 rounded-lg border border-neutral-300 px-3 py-2 text-sm" />
+          </div>
           <button onClick={order} className="mx-auto block w-full max-w-xl rounded-xl bg-green-600 py-3 font-semibold text-white">
             Ordina su WhatsApp · {count} · {eur(total)}
           </button>
