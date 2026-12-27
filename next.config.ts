@@ -3,7 +3,10 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   async redirects() {
-    return [{ source: "/data", destination: "/", permanent: false }];
+    return [
+      { source: "/data", destination: "/", permanent: false },
+      { source: "/menu", destination: "/menu/info", permanent: false },
+    ];
   },
   async headers() {
     // Telegram Mini App (/tg) may be framed by Telegram Web; everything else stays unframeable.
