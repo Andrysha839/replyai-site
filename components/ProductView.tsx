@@ -8,6 +8,7 @@ import { useEffect, useState } from "react";
 import { useBusiness } from "./BusinessPicker";
 import { TERMS, TERMS_TITLE, type ServiceTerms } from "@/lib/serviceTerms";
 import { TERMS_MORE, TITLE_MORE } from "@/lib/serviceTermsMore";
+import { GROUP, TIMING_NOTE } from "@/lib/serviceTermsExtra";
 import { markViewed, pickOthers, readViewed } from "@/lib/businesses";
 
 const DEMO: Record<string, string> = {
@@ -29,7 +30,7 @@ export default function ProductView({ slug }: { slug: string }) {
   const p = t.solutionsList.find((x: any) => x.slug === slug);
   if (!p) return null;
   const tl = (["en", "uk", "it", "pl"].includes(lang) ? lang : "en") as "en" | "uk" | "it" | "pl";
-  const terms: ServiceTerms | undefined = (TERMS_MORE[slug] as any)?.[lang] ?? TERMS[slug]?.[tl];
+  const terms: ServiceTerms | undefined = (TERMS_MORE[slug] as any)?.[lang] ?? TERMS[slug]?.[tl] ?? (slug === "group" ? (GROUP[lang] ?? GROUP.en) : undefined);
   const termsTitle = (TITLE_MORE as any)[lang] ?? TERMS_TITLE[tl];
   const allSlugs: string[] = t.solutionsList.map((x: any) => x.slug);
   const others = pickOthers(slug, allSlugs, business, viewed, 3)
@@ -80,6 +81,7 @@ export default function ProductView({ slug }: { slug: string }) {
               </li>
             ))}
           </ol>
+          <p className="mt-5 max-w-[760px] text-sm leading-7 text-white/50">{TIMING_NOTE[lang] ?? TIMING_NOTE.en}</p>
           {terms.note && <p className="mt-5 max-w-[760px] text-sm leading-7 text-white/50">{terms.note}</p>}
         </div>
       )}
