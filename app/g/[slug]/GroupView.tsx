@@ -2,6 +2,7 @@
 import { useState } from "react";
 import MenuShell, { btnMain, inputCls, useMenuLang } from "@/components/MenuShell";
 import { gFor } from "@/lib/groupI18n";
+import { uiFor } from "@/lib/menuI18n";
 import { groupTotal, type GroupVenue } from "@/lib/group";
 
 const eur = (n: number) => `${n.toFixed(2).replace(".", ",")} €`;
@@ -9,6 +10,11 @@ const eur = (n: number) => `${n.toFixed(2).replace(".", ",")} €`;
 function Body({ venue }: { venue: GroupVenue }) {
   const { lang } = useMenuLang();
   const t = gFor(lang);
+  const venueLang = venue.lang || "it";
+  const tr = lang !== venueLang ? venue.tr?.[lang] : undefined;
+  const title = (i: number) => tr?.menus[i]?.title || venue.menus[i].title;
+  const courses = (i: number) => tr?.menus[i]?.courses ?? venue.menus[i].courses;
+  const drinksLabel = tr?.drinks || venue.drinks?.label;
   const [sel, setSel] = useState(venue.menus[0]?.id);
   const [adults, setAdults] = useState(venue.minGuests ?? 10);
   const [kids, setKids] = useState(0);
@@ -34,18 +40,19 @@ function Body({ venue }: { venue: GroupVenue }) {
       <div className="h-px w-12 bg-[#d7c6a5]" />
       <h1 className="text-[30px] font-semibold leading-tight">{venue.name}</h1>
       <p className="text-white/60">{t.title}. {t.sub}</p>
+      {lang !== venueLang && !tr && <p className="text-xs text-white/40">{uiFor(lang).originalNote}</p>}
 
       <h2 className="text-[13px] tracking-[0.18em] text-[#d7c6a5]">{t.choose.toUpperCase()}</h2>
       <div className="space-y-3">
-        {venue.menus.map((x) => {
+        {venue.menus.map((x, i) => {
           const on = x.id === m.id;
           return (
             <button key={x.id} onClick={() => setSel(x.id)} aria-pressed={on} className={`block w-full border p-4 text-left transition ${on ? "border-[#d7c6a5] bg-[#d7c6a5]/10" : "border-white/15 hover:border-white/40"}`}>
               <div className="flex items-baseline justify-between gap-3">
-                <span className="text-lg font-semibold">{x.title}</span>
+                <span className="text-lg font-semibold">{title(i)}</span>
                 <span className="text-[#d7c6a5]">{eur(x.perPerson)} <span className="text-xs text-white/50">{t.perAdult}</span></span>
               </div>
-              <ul className="mt-2 space-y-0.5 text-sm text-white/65">{x.courses.map((c) => <li key={c}>· {c}</li>)}</ul>
+              <ul className="mt-2 space-y-0.5 text-sm text-white/65">{courses(i).map((c) => <li key={c}>· {c}</li>)}</ul>
               {x.child != null && <div className="mt-2 text-xs text-white/50">{t.kids}: {eur(x.child)}</div>}
             </button>
           );
@@ -63,7 +70,7 @@ function Body({ venue }: { venue: GroupVenue }) {
       {venue.drinks && (
         <label className="flex items-center gap-3 text-sm">
           <input type="checkbox" checked={drinks} onChange={(e) => setDrinks(e.target.checked)} className="h-5 w-5 accent-[#d7c6a5]" />
-          <span>{t.drinks}: {venue.drinks.label} · +{eur(venue.drinks.perPerson)} {t.perAdult}</span>
+          <span>{t.drinks}: {drinksLabel} · +{eur(venue.drinks.perPerson)} {t.perAdult}</span>
         </label>
       )}
       <div className="grid grid-cols-2 gap-3">

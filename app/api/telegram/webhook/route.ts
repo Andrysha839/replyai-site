@@ -3,6 +3,7 @@ import { applyAction, latestLeads, leadKeyboard, PRODUCT_LABEL, renderLead, summ
 import { kv, kvEnabled, kvGetJson, zlatest } from "@/lib/kv";
 import { LANGS } from "@/lib/langs";
 import { makeSlug, parseMenuText, saveMenu, type Menu } from "@/lib/menu";
+import { GROUP_USAGE, deleteTestGroup, publishGroup, translateGroup } from "@/lib/groupAdmin";
 import { replyToCustomer } from "@/lib/wa-shop";
 import { handleCustomerMessage, handleShopCallback, pickLang, sendCatalog, sendStart, type From } from "@/lib/shop";
 
@@ -19,6 +20,9 @@ const HELP = [
   "/delmenu slug — видалити ТЕСТОВЕ меню (назва починається з TEST) і тестові заявки Menu",
   "/menutr slug [мова] — шаблон або збереження перекладу меню (назви розділів і склад страв)",
   "/menu — опублікувати меню клієнта: перший рядок «/menu Назва | WhatsApp 39333… | адреса», далі текст меню",
+  "/group — опублікувати групові меню клієнта (формат: напишіть /group без тексту)",
+  "/grouptr slug [мова] — шаблон або переклад групових меню",
+  "/delgroup slug — видалити ТЕСТОВІ групові меню (назва починається з TEST)",
   "/id — chat id",
   "↩️ Реплай на картку заявки — відповідь клієнту в WhatsApp/Telegram-бот",
   "",
@@ -81,7 +85,13 @@ export async function POST(req: Request) {
   }
 
   // Admin.
-  if (cmd === "/menutr") {
+  if (cmd === "/group") {
+    await sendMessage((msg.text || "").replace(/^\/group(@\w+)?/i, "").trim() ? await publishGroup(msg.text || "") : GROUP_USAGE);
+  } else if (cmd === "/grouptr") {
+    await sendMessage(await translateGroup(msg.text || ""));
+  } else if (cmd === "/delgroup") {
+    await sendMessage(await deleteTestGroup(msg.text || ""));
+  } else if (cmd === "/menutr") {
     await sendMessage(await translateMenu(msg.text || ""));
   } else if (cmd === "/delmenu") {
     await sendMessage(await deleteTestMenu(msg.text || ""));
