@@ -178,17 +178,21 @@ export const translations: Record<string, any> = {
    {
     "number": "07",
     "name": "KADEX Shifts",
-    "soon": true,
     "label": "STAFF SCHEDULES",
-    "description": "Shift planning for small teams: the manager builds the monthly schedule, and employees see their shifts and request swaps or days off from their phone. In development.",
+    "description": "Weekly shift schedule for small teams: you write the shifts from your phone, each employee opens their own private link and sees only their shifts, and you can send the schedule on WhatsApp.",
     "points": [
-     "Monthly shift schedule",
-     "Shift swap requests",
-     "Day-off requests",
-     "Worked hours overview"
+     "Weekly schedule written from your phone",
+     "Private link for each employee, showing only their own shifts",
+     "Send the schedule on WhatsApp in one tap",
+     "Delete one person or all data whenever you want"
     ],
-    "tagline": "Staff schedules and shift swaps",
+    "tagline": "Weekly staff schedules on WhatsApp",
+    "cta": {
+     "label": "Ask about KADEX Shifts",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
+    },
     "slug": "shifts",
+    "pricing": "€9 per month per venue · up to 30 employees · first setup with us, no contract",
     "forWho": [
      "Restaurants and bars",
      "Shops and small retail",
@@ -503,17 +507,21 @@ export const translations: Record<string, any> = {
    {
     "number": "07",
     "name": "KADEX Shifts",
-    "soon": true,
     "label": "ГРАФІКИ ПЕРСОНАЛУ",
-    "description": "Планування змін для невеликих команд: менеджер складає графік на місяць, а працівники бачать свої зміни й просять обмін або вихідний з телефона. У розробці.",
+    "description": "Тижневий графік змін для невеликих команд: ви складаєте зміни з телефона, кожен працівник відкриває своє приватне посилання й бачить лише свої зміни, а графік можна надіслати у WhatsApp.",
     "points": [
-     "Графік змін на місяць",
-     "Запити на обмін змінами",
-     "Запити на вихідні",
-     "Облік відпрацьованих годин"
+     "Графік на тиждень зі смартфона",
+     "Приватне посилання для кожного працівника: видно лише його зміни",
+     "Надсилання графіка у WhatsApp одним дотиком",
+     "Видалення людини або всіх даних у будь-який момент"
     ],
-    "tagline": "Графіки персоналу й обмін змінами",
+    "tagline": "Тижневі графіки персоналу у WhatsApp",
+    "cta": {
+     "label": "Запитати про KADEX Shifts",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
+    },
     "slug": "shifts",
+    "pricing": "9 € на місяць за заклад · до 30 працівників · перше налаштування разом з нами, без договору",
     "forWho": [
      "Ресторани й бари",
      "Магазини й невелика роздрібна торгівля",
@@ -828,17 +836,21 @@ export const translations: Record<string, any> = {
    {
     "number": "07",
     "name": "KADEX Shifts",
-    "soon": true,
     "label": "TURNI DEL PERSONALE",
-    "description": "Pianificazione dei turni per piccoli team: il responsabile crea il calendario del mese, i dipendenti vedono i propri turni e chiedono cambi o giorni liberi dal telefono. In sviluppo.",
+    "description": "Turni settimanali per piccoli team: scrivete i turni dal telefono, ogni dipendente apre il suo link privato e vede solo i propri turni, e potete inviare il piano su WhatsApp.",
     "points": [
-     "Turni mensili",
-     "Richieste di cambio turno",
-     "Richieste di giorni liberi",
-     "Riepilogo ore lavorate"
+     "Piano settimanale scritto dal telefono",
+     "Link privato per ogni dipendente: vede solo i suoi turni",
+     "Invio del piano su WhatsApp con un tocco",
+     "Eliminazione di una persona o di tutti i dati quando volete"
     ],
-    "tagline": "Turni del personale e cambi turno",
+    "tagline": "Turni settimanali del personale su WhatsApp",
+    "cta": {
+     "label": "Chiedi di KADEX Shifts",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
+    },
     "slug": "shifts",
+    "pricing": "9 € al mese per locale · fino a 30 dipendenti · prima configurazione con noi, senza vincoli",
     "forWho": [
      "Ristoranti e bar",
      "Negozi e piccolo commercio",
@@ -1153,17 +1165,21 @@ export const translations: Record<string, any> = {
    {
     "number": "07",
     "name": "KADEX Shifts",
-    "soon": true,
     "label": "GRAFIKI PRACOWNIKÓW",
-    "description": "Planowanie zmian dla małych zespołów: kierownik układa grafik na miesiąc, a pracownicy widzą swoje zmiany i proszą o zamianę lub wolne z telefonu. W przygotowaniu.",
+    "description": "Tygodniowy grafik zmian dla małych zespołów: wpisujesz zmiany z telefonu, każdy pracownik otwiera swój prywatny link i widzi tylko swoje zmiany, a grafik możesz wysłać na WhatsApp.",
     "points": [
-     "Miesięczny grafik zmian",
-     "Prośby o zamianę zmian",
-     "Prośby o dni wolne",
-     "Podsumowanie przepracowanych godzin"
+     "Grafik tygodniowy z telefonu",
+     "Prywatny link dla każdego pracownika: widzi tylko swoje zmiany",
+     "Wysyłka grafiku na WhatsApp jednym kliknięciem",
+     "Usunięcie osoby lub wszystkich danych w dowolnym momencie"
     ],
-    "tagline": "Grafiki pracowników i zamiany zmian",
+    "tagline": "Tygodniowe grafiki pracowników na WhatsApp",
+    "cta": {
+     "label": "Zapytaj o KADEX Shifts",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
+    },
     "slug": "shifts",
+    "pricing": "9 € miesięcznie za lokal · do 30 pracowników · pierwsza konfiguracja z nami, bez umowy",
     "forWho": [
      "Restauracje i bary",
      "Sklepy i drobny handel",
@@ -1479,13 +1495,13 @@ export const translations: Record<string, any> = {
     "number": "07",
     "name": "KADEX Shifts",
     "label": "DIENSTPLÄNE",
-    "tagline": "Dienstpläne und Schichttausch",
-    "description": "Schichtplanung für kleine Teams: Die Leitung erstellt den Monatsplan, und Mitarbeitende sehen ihre Schichten und bitten per Handy um Tausch oder freie Tage. In Entwicklung.",
+    "tagline": "Wochenpläne für das Team per WhatsApp",
+    "description": "Wochenplan für kleine Teams: Sie tragen die Schichten am Handy ein, jeder Mitarbeiter öffnet seinen privaten Link und sieht nur seine eigenen Schichten, und Sie können den Plan per WhatsApp senden.",
     "points": [
-     "Monatlicher Schichtplan",
-     "Anfragen zum Schichttausch",
-     "Anfragen für freie Tage",
-     "Übersicht der Arbeitsstunden"
+     "Wochenplan direkt am Handy",
+     "Privater Link für jeden Mitarbeiter: sichtbar sind nur die eigenen Schichten",
+     "Plan mit einem Fingertipp per WhatsApp senden",
+     "Einzelne Personen oder alle Daten jederzeit löschen"
     ],
     "forWho": [
      "Restaurants und Bars",
@@ -1494,7 +1510,12 @@ export const translations: Record<string, any> = {
      "Jedes Team mit wechselnden Schichten",
      "Autowerkstätten, Fitnessstudios und Praxen"
     ],
+    "cta": {
+     "label": "Zu KADEX Shifts anfragen",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
+    },
     "slug": "shifts",
+    "pricing": "9 € pro Monat und Lokal · bis zu 30 Mitarbeiter · erste Einrichtung mit uns, ohne Vertrag",
     "soon": true
    },
    {
@@ -1804,13 +1825,13 @@ export const translations: Record<string, any> = {
     "number": "07",
     "name": "KADEX Shifts",
     "label": "PLANNINGS DU PERSONNEL",
-    "tagline": "Plannings du personnel et échanges de postes",
-    "description": "Planification des postes pour les petites équipes : le responsable crée le planning du mois, et les employés voient leurs postes et demandent un échange ou un jour de congé depuis leur téléphone. En développement.",
+    "tagline": "Plannings d'équipe hebdomadaires sur WhatsApp",
+    "description": "Planning hebdomadaire pour petites équipes : vous saisissez les horaires depuis votre téléphone, chaque employé ouvre son lien privé et ne voit que ses propres horaires, et vous pouvez envoyer le planning sur WhatsApp.",
     "points": [
-     "Planning mensuel des postes",
-     "Demandes d'échange de poste",
-     "Demandes de jours de congé",
-     "Aperçu des heures travaillées"
+     "Planning de la semaine depuis le téléphone",
+     "Lien privé pour chaque employé : il ne voit que ses horaires",
+     "Envoi du planning sur WhatsApp en un geste",
+     "Suppression d'une personne ou de toutes les données à tout moment"
     ],
     "forWho": [
      "Restaurants et bars",
@@ -1819,7 +1840,12 @@ export const translations: Record<string, any> = {
      "Toute équipe aux horaires variables",
      "Garages, salles de sport et cabinets"
     ],
+    "cta": {
+     "label": "Demander KADEX Shifts",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
+    },
     "slug": "shifts",
+    "pricing": "9 € par mois et par établissement · jusqu'à 30 employés · première mise en place avec nous, sans engagement",
     "soon": true
    },
    {
@@ -2129,13 +2155,13 @@ export const translations: Record<string, any> = {
     "number": "07",
     "name": "KADEX Shifts",
     "label": "TURNOS DEL PERSONAL",
-    "tagline": "Turnos del personal y cambios de turno",
-    "description": "Planificación de turnos para equipos pequeños: el responsable crea el horario mensual y los empleados ven sus turnos y piden cambios o días libres desde el móvil. En desarrollo.",
+    "tagline": "Turnos semanales del personal por WhatsApp",
+    "description": "Turnos semanales para equipos pequeños: usted escribe los turnos desde el móvil, cada empleado abre su enlace privado y ve solo sus turnos, y puede enviar el cuadrante por WhatsApp.",
     "points": [
-     "Horario mensual de turnos",
-     "Solicitudes de cambio de turno",
-     "Solicitudes de días libres",
-     "Resumen de horas trabajadas"
+     "Cuadrante semanal desde el móvil",
+     "Enlace privado para cada empleado: solo ve sus turnos",
+     "Envío del cuadrante por WhatsApp con un toque",
+     "Eliminación de una persona o de todos los datos cuando quiera"
     ],
     "forWho": [
      "Restaurantes y bares",
@@ -2144,7 +2170,12 @@ export const translations: Record<string, any> = {
      "Cualquier equipo con turnos cambiantes",
      "Talleres, gimnasios y clínicas"
     ],
+    "cta": {
+     "label": "Consultar KADEX Shifts",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
+    },
     "slug": "shifts",
+    "pricing": "9 € al mes por local · hasta 30 empleados · primera configuración con nosotros, sin permanencia",
     "soon": true
    },
    {
@@ -2454,13 +2485,13 @@ export const translations: Record<string, any> = {
     "number": "07",
     "name": "KADEX Shifts",
     "label": "ESCALAS DE PESSOAL",
-    "tagline": "Escalas de pessoal e trocas de turno",
-    "description": "Planeamento de turnos para equipas pequenas: o responsável cria a escala mensal e os funcionários veem os seus turnos e pedem trocas ou folgas pelo telemóvel. Em desenvolvimento.",
+    "tagline": "Escalas semanais da equipa no WhatsApp",
+    "description": "Escala semanal para pequenas equipas: escreve os turnos no telemóvel, cada funcionário abre a sua ligação privada e vê apenas os seus turnos, e pode enviar a escala pelo WhatsApp.",
     "points": [
-     "Escala mensal de turnos",
-     "Pedidos de troca de turno",
-     "Pedidos de folga",
-     "Resumo das horas trabalhadas"
+     "Escala da semana feita no telemóvel",
+     "Ligação privada para cada funcionário: vê só os seus turnos",
+     "Envio da escala pelo WhatsApp com um toque",
+     "Eliminação de uma pessoa ou de todos os dados quando quiser"
     ],
     "forWho": [
      "Restaurantes e bares",
@@ -2469,7 +2500,12 @@ export const translations: Record<string, any> = {
      "Qualquer equipa com turnos variáveis",
      "Oficinas, ginásios e clínicas"
     ],
+    "cta": {
+     "label": "Perguntar sobre KADEX Shifts",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
+    },
     "slug": "shifts",
+    "pricing": "9 € por mês por local · até 30 funcionários · primeira configuração connosco, sem fidelização",
     "soon": true
    },
    {
@@ -2779,13 +2815,13 @@ export const translations: Record<string, any> = {
     "number": "07",
     "name": "KADEX Shifts",
     "label": "PERSONEELSROOSTERS",
-    "tagline": "Personeelsroosters en dienstruil",
-    "description": "Dienstplanning voor kleine teams: de manager maakt het maandrooster en medewerkers zien hun diensten en vragen vanaf hun telefoon om ruil of vrije dagen. In ontwikkeling.",
+    "tagline": "Wekelijkse personeelsroosters via WhatsApp",
+    "description": "Weekrooster voor kleine teams: u zet de diensten vanaf uw telefoon in, elke medewerker opent zijn eigen privélink en ziet alleen zijn eigen diensten, en u kunt het rooster via WhatsApp sturen.",
     "points": [
-     "Maandelijks dienstrooster",
-     "Verzoeken om dienstruil",
-     "Verzoeken om vrije dagen",
-     "Overzicht van gewerkte uren"
+     "Weekrooster vanaf uw telefoon",
+     "Privélink per medewerker: alleen de eigen diensten zichtbaar",
+     "Rooster met één tik via WhatsApp sturen",
+     "Eén persoon of alle gegevens op elk moment verwijderen"
     ],
     "forWho": [
      "Restaurants en bars",
@@ -2794,7 +2830,12 @@ export const translations: Record<string, any> = {
      "Elk team met wisselende diensten",
      "Autogarages, sportscholen en praktijken"
     ],
+    "cta": {
+     "label": "Vraag naar KADEX Shifts",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
+    },
     "slug": "shifts",
+    "pricing": "€9 per maand per zaak · tot 30 medewerkers · eerste inrichting samen met ons, zonder contract",
     "soon": true
    },
    {
@@ -3104,13 +3145,13 @@ export const translations: Record<string, any> = {
     "number": "07",
     "name": "KADEX Shifts",
     "label": "员工排班",
-    "tagline": "员工排班与换班",
-    "description": "小团队的排班工具：经理制作月度排班表，员工在手机上查看班次并申请换班或休假。开发中。",
+    "tagline": "通过 WhatsApp 发送每周员工排班",
+    "description": "适合小团队的每周排班：您用手机排班，每位员工打开自己的私密链接，只能看到自己的班次，您还可以通过 WhatsApp 发送排班表。",
     "points": [
-     "月度排班表",
-     "换班申请",
-     "休假申请",
-     "工时概览"
+     "用手机编写每周排班",
+     "每位员工一个私密链接，只显示自己的班次",
+     "一键通过 WhatsApp 发送排班表",
+     "随时删除某位员工或全部数据"
     ],
     "forWho": [
      "餐厅和酒吧",
@@ -3119,7 +3160,12 @@ export const translations: Record<string, any> = {
      "任何班次多变的团队",
      "汽车维修店、健身房和诊所"
     ],
+    "cta": {
+     "label": "咨询 KADEX Shifts",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
+    },
     "slug": "shifts",
+    "pricing": "每家店每月 9 欧元 · 最多 30 名员工 · 首次设置由我们协助，无合约",
     "soon": true
    },
    {
@@ -3429,13 +3475,13 @@ export const translations: Record<string, any> = {
     "number": "07",
     "name": "KADEX Shifts",
     "label": "جداول الموظفين",
-    "tagline": "جداول الموظفين وتبديل المناوبات",
-    "description": "تخطيط مناوبات للفرق الصغيرة: ينشئ المدير الجدول الشهري، ويرى الموظفون مناوباتهم ويطلبون التبديل أو الإجازة من هواتفهم. قيد التطوير.",
+    "tagline": "جداول الموظفين الأسبوعية عبر واتساب",
+    "description": "جدول ورديات أسبوعي للفرق الصغيرة: تكتب الورديات من هاتفك، ويفتح كل موظف رابطه الخاص ولا يرى إلا ورديته، ويمكنك إرسال الجدول عبر واتساب.",
     "points": [
-     "جدول مناوبات شهري",
-     "طلبات تبديل المناوبات",
-     "طلبات الإجازات",
-     "نظرة على ساعات العمل"
+     "جدول أسبوعي من هاتفك",
+     "رابط خاص لكل موظف يعرض ورديته فقط",
+     "إرسال الجدول عبر واتساب بلمسة واحدة",
+     "حذف شخص أو كل البيانات في أي وقت"
     ],
     "forWho": [
      "المطاعم والبارات",
@@ -3444,7 +3490,12 @@ export const translations: Record<string, any> = {
      "أي فريق بمناوبات متغيرة",
      "ورش السيارات والصالات الرياضية والعيادات"
     ],
+    "cta": {
+     "label": "اسأل عن KADEX Shifts",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
+    },
     "slug": "shifts",
+    "pricing": "9 يورو شهرياً لكل مطعم · حتى 30 موظفاً · الإعداد الأول معنا، دون عقد",
     "soon": true
    },
    {
@@ -3754,13 +3805,13 @@ export const translations: Record<string, any> = {
     "number": "07",
     "name": "KADEX Shifts",
     "label": "スタッフのシフト表",
-    "tagline": "スタッフのシフト表とシフト交代",
-    "description": "小さなチーム向けのシフト管理。マネージャーが月間シフトを作成し、スタッフはスマホでシフトを確認して交代や休みを申請できます。開発中。",
+    "tagline": "WhatsAppで送る週間スタッフシフト",
+    "description": "小規模チーム向けの週間シフト表：スマホでシフトを入力し、各スタッフは自分専用の非公開リンクで自分のシフトだけを確認でき、WhatsAppでシフト表を送れます。",
     "points": [
-     "月間シフト表",
-     "シフト交代の申請",
-     "休暇の申請",
-     "勤務時間の一覧"
+     "スマホで作る週間シフト",
+     "スタッフごとの非公開リンク（自分のシフトだけ表示）",
+     "ワンタップでWhatsAppに送信",
+     "個人または全データをいつでも削除"
     ],
     "forWho": [
      "レストラン・バー",
@@ -3769,7 +3820,12 @@ export const translations: Record<string, any> = {
      "シフトが変わる全てのチーム",
      "自動車整備工場・ジム・クリニック"
     ],
+    "cta": {
+     "label": "KADEX Shiftsについて問い合わせる",
+     "href": "mailto:hello@kadex.vip?subject=KADEX%20Shifts"
+    },
     "slug": "shifts",
+    "pricing": "1店舗あたり月額9ユーロ · 最大30名 · 初期設定はこちらでサポート、契約縛りなし",
     "soon": true
    },
    {

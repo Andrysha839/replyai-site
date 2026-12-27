@@ -18,7 +18,7 @@ export const howItWorks: Record<string, HowDoc> = {
         h: "1. What you can buy",
         p: [
           "KADEX Menu: a digital menu for a restaurant, with a QR code for the tables and an order that arrives already written on the venue's WhatsApp.",
-          "ReplyAI and TurniFlow are marked “Coming soon” and are not on sale yet.",
+          "ReplyAI is marked “Coming soon” and is not on sale yet.",
         ],
       },
       {
@@ -79,7 +79,7 @@ export const howItWorks: Record<string, HowDoc> = {
         h: "1. Що можна купити",
         p: [
           "KADEX Menu: онлайн-меню для закладу з QR-кодом на столи й замовленням, яке приходить уже написаним у WhatsApp закладу.",
-          "ReplyAI і TurniFlow позначені «Скоро» й поки не продаються.",
+          "ReplyAI позначений «Скоро» й поки не продається.",
         ],
       },
       {
@@ -140,7 +140,7 @@ export const howItWorks: Record<string, HowDoc> = {
         h: "1. Cosa puoi acquistare",
         p: [
           "KADEX Menu: un menu digitale per il locale, con QR code per i tavoli e un ordine che arriva già scritto sul WhatsApp del locale.",
-          "ReplyAI e TurniFlow sono segnati “Prossimamente” e non sono ancora in vendita.",
+          "ReplyAI è segnato “Prossimamente” e non è ancora in vendita.",
         ],
       },
       {
@@ -201,7 +201,7 @@ export const howItWorks: Record<string, HowDoc> = {
         h: "1. Co możesz kupić",
         p: [
           "KADEX Menu: cyfrowe menu dla lokalu z kodem QR na stoliki i zamówieniem, które przychodzi już napisane na WhatsApp lokalu.",
-          "ReplyAI i TurniFlow są oznaczone „Wkrótce” i nie są jeszcze w sprzedaży.",
+          "ReplyAI jest oznaczony „Wkrótce” i nie jest jeszcze w sprzedaży.",
         ],
       },
       {
@@ -259,7 +259,7 @@ export const howItWorks: Record<string, HowDoc> = {
     sections: [
       { h: "1. Was Sie kaufen können", p: [
         "KADEX Menu: eine digitale Speisekarte für Ihr Lokal, mit QR-Code für die Tische und einer Bestellung, die bereits fertig geschrieben im WhatsApp des Lokals ankommt.",
-        "ReplyAI und TurniFlow sind mit „Demnächst“ gekennzeichnet und noch nicht im Verkauf." ] },
+        "ReplyAI ist mit „Demnächst“ gekennzeichnet und noch nicht im Verkauf." ] },
       { h: "2. Wie die Teile zusammenhängen (KADEX Menu)", p: [
         "1) Sie senden uns ein Foto Ihrer Speisekarte und die wichtigsten Lokaldaten über Ihre persönliche Seite kadex.vip/c/<Ihr privater Code>. Sie können uns auch auf WhatsApp oder Telegram schreiben.",
         "2) Wir bereiten die Karte vor und zeigen Ihnen die Vorschau auf derselben Seite. Dort bestätigen Sie sie oder bitten um Änderungen.",
@@ -295,7 +295,7 @@ export const howItWorks: Record<string, HowDoc> = {
     sections: [
       { h: "1. Ce que vous pouvez acheter", p: [
         "KADEX Menu : un menu numérique pour votre établissement, avec un QR code pour les tables et une commande qui arrive déjà rédigée sur le WhatsApp de l'établissement.",
-        "ReplyAI et TurniFlow sont marqués « Bientôt » et ne sont pas encore en vente." ] },
+        "ReplyAI est marqué « Bientôt » et n'est pas encore en vente." ] },
       { h: "2. Comment les éléments s'articulent (KADEX Menu)", p: [
         "1) Vous nous envoyez une photo de votre carte et les informations de base de l'établissement via votre page personnelle kadex.vip/c/<votre code privé>. Vous pouvez aussi nous écrire sur WhatsApp ou Telegram.",
         "2) Nous préparons le menu et vous montrons l'aperçu sur la même page. Vous l'y approuvez ou demandez des modifications.",
@@ -331,7 +331,7 @@ export const howItWorks: Record<string, HowDoc> = {
     sections: [
       { h: "1. Qué puedes comprar", p: [
         "KADEX Menu: una carta digital para tu local, con código QR para las mesas y un pedido que llega ya escrito al WhatsApp del local.",
-        "ReplyAI y TurniFlow están marcados como «Próximamente» y aún no están a la venta." ] },
+        "ReplyAI está marcado como «Próximamente» y aún no está a la venta." ] },
       { h: "2. Cómo se conectan las piezas (KADEX Menu)", p: [
         "1) Nos envías una foto de tu carta y los datos básicos del local desde tu página personal kadex.vip/c/<tu código privado>. También puedes escribirnos por WhatsApp o Telegram.",
         "2) Preparamos la carta y te mostramos la vista previa en la misma página. Allí la apruebas o pides cambios.",
@@ -367,7 +367,7 @@ export const howItWorks: Record<string, HowDoc> = {
     sections: [
       { h: "1. O que pode comprar", p: [
         "KADEX Menu: um menu digital para o seu estabelecimento, com código QR para as mesas e um pedido que chega já escrito ao WhatsApp do estabelecimento.",
-        "ReplyAI e TurniFlow estão marcados como «Brevemente» e ainda não estão à venda." ] },
+        "ReplyAI está marcado como «Brevemente» e ainda não está à venda." ] },
       { h: "2. Como as peças se ligam (KADEX Menu)", p: [
         "1) Envia-nos uma foto do seu menu e os dados básicos do estabelecimento pela sua página pessoal kadex.vip/c/<o seu código privado>. Também pode escrever-nos no WhatsApp ou Telegram.",
         "2) Preparamos o menu e mostramos a pré-visualização na mesma página. Aí aprova-o ou pede alterações.",
@@ -403,7 +403,7 @@ export const howItWorks: Record<string, HowDoc> = {
     sections: [
       { h: "1. Wat je kunt kopen", p: [
         "KADEX Menu: een digitaal menu voor je zaak, met een QR-code voor de tafels en een bestelling die al uitgeschreven op het WhatsApp van de zaak binnenkomt.",
-        "ReplyAI en TurniFlow staan als „Binnenkort” aangeduid en zijn nog niet te koop." ] },
+        "ReplyAI staat als „Binnenkort” aangeduid en is nog niet te koop." ] },
       { h: "2. Hoe de onderdelen samenhangen (KADEX Menu)", p: [
         "1) Je stuurt ons een foto van je menu en de basisgegevens van je zaak via je persoonlijke pagina kadex.vip/c/<jouw privécode>. Je kunt ons ook op WhatsApp of Telegram schrijven.",
         "2) Wij maken het menu en tonen je het voorbeeld op dezelfde pagina. Daar keur je het goed of vraag je wijzigingen.",
@@ -439,7 +439,7 @@ export const howItWorks: Record<string, HowDoc> = {
     sections: [
       { h: "1. 您可以购买什么", p: [
         "KADEX Menu：为您的店铺制作的电子菜单，附带用于餐桌的二维码，订单会以写好的形式直接发到店铺的 WhatsApp。",
-        "ReplyAI 和 TurniFlow 标注为“即将推出”，尚未销售。" ] },
+        "ReplyAI 标注为“即将推出”，尚未销售。" ] },
       { h: "2. 各部分如何衔接（KADEX Menu）", p: [
         "1) 您通过个人页面 kadex.vip/c/<您的私密代码> 把菜单照片和店铺基本信息发给我们。也可以通过 WhatsApp 或 Telegram 联系我们。",
         "2) 我们制作菜单，并在同一页面向您展示预览。您在那里确认或提出修改。",
@@ -475,7 +475,7 @@ export const howItWorks: Record<string, HowDoc> = {
     sections: [
       { h: "1. ご購入いただけるもの", p: [
         "KADEX Menu：お店のデジタルメニュー。テーブル用の QR コードと、書き込み済みの状態でお店の WhatsApp に届く注文が付きます。",
-        "ReplyAI と TurniFlow は「近日公開」で、まだ販売していません。" ] },
+        "ReplyAI は「近日公開」で、まだ販売していません。" ] },
       { h: "2. 各部分のつながり（KADEX Menu）", p: [
         "1) 専用ページ kadex.vip/c/<あなたの非公開コード> から、メニューの写真とお店の基本情報を送っていただきます。WhatsApp や Telegram でご連絡いただくこともできます。",
         "2) 私たちがメニューを作成し、同じページにプレビューを表示します。そこで承認するか、修正を依頼します。",
@@ -511,7 +511,7 @@ export const howItWorks: Record<string, HowDoc> = {
     sections: [
       { h: "1. ما الذي يمكنك شراؤه", p: [
         "KADEX Menu: قائمة طعام رقمية لمحلك، مع رمز QR للطاولات وطلب يصل مكتوباً مسبقاً إلى واتساب المحل.",
-        "ReplyAI وTurniFlow معلَّمان بعبارة «قريباً» وليسا للبيع بعد." ] },
+        "ReplyAI معلَّم بعبارة «قريباً» وليس للبيع بعد." ] },
       { h: "2. كيف ترتبط الأجزاء (KADEX Menu)", p: [
         "1) ترسل لنا صورة قائمتك والبيانات الأساسية للمحل عبر صفحتك الشخصية kadex.vip/c/<رمزك الخاص>. ويمكنك أيضاً مراسلتنا على واتساب أو تيليجرام.",
         "2) نُعدّ القائمة ونعرض لك المعاينة في الصفحة نفسها. هناك توافق عليها أو تطلب تعديلات.",

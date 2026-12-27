@@ -64,14 +64,18 @@ export const ITEMS: Item[] = [
   {
     key: "turniflow",
     product: "turniflow",
-    soon: true,
-    title: { en: "🗓 TurniFlow", uk: "🗓 TurniFlow", it: "🗓 TurniFlow", pl: "🗓 TurniFlow" },
-    price: { en: "Coming soon", uk: "Скоро", it: "In arrivo", pl: "Wkrótce" },
+    title: { en: "🗓 KADEX Shifts", uk: "🗓 KADEX Shifts", it: "🗓 KADEX Shifts", pl: "🗓 KADEX Shifts" },
+    price: {
+      en: "€9/month per venue · up to 30 employees",
+      uk: "9 €/міс за заклад · до 30 працівників",
+      it: "9 €/mese per locale · fino a 30 dipendenti",
+      pl: "9 €/mies. za lokal · do 30 pracowników",
+    },
     text: {
-      en: "Shift schedules for small teams: monthly plan, shift swaps and day-off requests from the phone. In development.",
-      uk: "Графіки змін для малих команд: план на місяць, обмін змінами й вихідні з телефона. У розробці.",
-      it: "Turni per piccoli team: piano mensile, cambi turno e richieste di ferie dal telefono. In sviluppo.",
-      pl: "Grafiki zmian dla małych zespołów: plan miesięczny, zamiany i wolne z telefonu. W przygotowaniu.",
+      en: "Weekly shift schedule: you write it from your phone, each employee sees only their own shifts through a private link, and you send it on WhatsApp.",
+      uk: "Тижневий графік змін: складаєте з телефона, кожен працівник бачить лише свої зміни за приватним посиланням, графік надсилаєте у WhatsApp.",
+      it: "Turni settimanali: li scrivete dal telefono, ogni dipendente vede solo i propri turni da un link privato e li inviate su WhatsApp.",
+      pl: "Grafik tygodniowy: wpisujesz z telefonu, każdy pracownik widzi tylko swoje zmiany pod prywatnym linkiem, wysyłasz na WhatsApp.",
     },
   },
 ];
