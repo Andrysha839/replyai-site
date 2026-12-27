@@ -12,6 +12,9 @@ export type Menu = {
   whatsapp?: string; // тільки цифри, з кодом країни, напр. 393331234567
   categories: MenuCategory[];
   createdAt: string;
+  lang?: string; // мова закладу (замовлення у WhatsApp приходить нею), за замовчуванням "it"
+  /** Готові переклади: код мови -> розділи (за індексом, як у categories). Назви страв не перекладаємо. Немає перекладу: показуємо оригінал. */
+  tr?: Record<string, { categories: { title?: string; items: { desc?: string }[] }[] }>;
   demo?: boolean; // самообслуговуване: водяний знак, без реальних замовлень, живе 7 днів
 };
 
@@ -26,6 +29,19 @@ export const DEMO_MENU: Menu = {
   hours: "Mar–Dom 18:00–23:00",
   whatsapp: (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "").replace(/\D/g, "") || undefined,
   createdAt: "2026-11-30T00:00:00.000Z",
+  tr: {
+    en: { categories: [{ title: "Pizzas", items: [{ desc: "Tomato, mozzarella, basil" }, { desc: "Tomato, mozzarella, spicy salami" }, { desc: "Mozzarella, gorgonzola, fontina, parmesan" }] }, { title: "Drinks", items: [{}, {}] }] },
+    uk: { categories: [{ title: "Піци", items: [{ desc: "Томат, моцарела, базилік" }, { desc: "Томат, моцарела, гостра салямі" }, { desc: "Моцарела, горгонзола, фонтіна, пармезан" }] }, { title: "Напої", items: [{}, {}] }] },
+    pl: { categories: [{ title: "Pizze", items: [{ desc: "Pomidor, mozzarella, bazylia" }, { desc: "Pomidor, mozzarella, ostre salami" }, { desc: "Mozzarella, gorgonzola, fontina, parmezan" }] }, { title: "Napoje", items: [{}, {}] }] },
+    de: { categories: [{ title: "Pizzen", items: [{ desc: "Tomate, Mozzarella, Basilikum" }, { desc: "Tomate, Mozzarella, scharfe Salami" }, { desc: "Mozzarella, Gorgonzola, Fontina, Parmesan" }] }, { title: "Getränke", items: [{}, {}] }] },
+    fr: { categories: [{ title: "Pizzas", items: [{ desc: "Tomate, mozzarella, basilic" }, { desc: "Tomate, mozzarella, salami piquant" }, { desc: "Mozzarella, gorgonzola, fontina, parmesan" }] }, { title: "Boissons", items: [{}, {}] }] },
+    es: { categories: [{ title: "Pizzas", items: [{ desc: "Tomate, mozzarella, albahaca" }, { desc: "Tomate, mozzarella, salami picante" }, { desc: "Mozzarella, gorgonzola, fontina, parmesano" }] }, { title: "Bebidas", items: [{}, {}] }] },
+    pt: { categories: [{ title: "Pizzas", items: [{ desc: "Tomate, mozzarella, manjericão" }, { desc: "Tomate, mozzarella, salame picante" }, { desc: "Mozzarella, gorgonzola, fontina, parmesão" }] }, { title: "Bebidas", items: [{}, {}] }] },
+    nl: { categories: [{ title: "Pizza's", items: [{ desc: "Tomaat, mozzarella, basilicum" }, { desc: "Tomaat, mozzarella, pittige salami" }, { desc: "Mozzarella, gorgonzola, fontina, parmezaan" }] }, { title: "Dranken", items: [{}, {}] }] },
+    zh: { categories: [{ title: "披萨", items: [{ desc: "番茄、马苏里拉、罗勒" }, { desc: "番茄、马苏里拉、辣香肠" }, { desc: "马苏里拉、戈贡佐拉、芳提娜、帕玛森" }] }, { title: "饮品", items: [{}, {}] }] },
+    ar: { categories: [{ title: "البيتزا", items: [{ desc: "طماطم، موزاريلا، ريحان" }, { desc: "طماطم، موزاريلا، سلامي حار" }, { desc: "موزاريلا، غورغونزولا، فونتينا، بارميزان" }] }, { title: "المشروبات", items: [{}, {}] }] },
+    ja: { categories: [{ title: "ピッツァ", items: [{ desc: "トマト、モッツァレラ、バジル" }, { desc: "トマト、モッツァレラ、スパイシーサラミ" }, { desc: "モッツァレラ、ゴルゴンゾーラ、フォンティーナ、パルミジャーノ" }] }, { title: "ドリンク", items: [{}, {}] }] },
+  },
   categories: [
     { title: "Pizze", items: [
       { name: "Margherita", desc: "Pomodoro, mozzarella, basilico", price: 7 },
@@ -97,8 +113,20 @@ export function parseMenuText(text: string): MenuCategory[] {
       continue;
     }
     const upper = l === l.toUpperCase() && /[A-ZÀ-Ý]/.test(l);
-    const nextHasPrice = i + 1 < lines.length && hasPrice(lines[i + 1]);
     const last = cats[cats.length - 1]?.items.at(-1);
+    // «Nome piatto» + riga successiva «ingredienti, ingredienti 10»: nome e descrizione su due righe
+    const nm = i + 1 < lines.length && !upper && !l.endsWith(":") ? lines[i + 1].match(PRICE_RE) : null;
+    if (nm && hasPrice(lines[i + 1]) && (/^[a-zà-ÿ]/.test(nm[1]) || nm[1].includes(",")) && l.length <= 60 && !/\d/.test(l) && !l.includes(",")) {
+      cur().items.push({ name: l, desc: nm[1].replace(/[\s:–-]+$/, "").trim(), price: toPrice(nm[2]) });
+      i++;
+      continue;
+    }
+    // Riga di ingredienti (con virgola) dopo un piatto: descrizione, non sezione
+    if (!upper && last && l.includes(",") && !l.endsWith(":")) {
+      last.desc = last.desc ? `${last.desc} ${l}` : l;
+      continue;
+    }
+    const nextHasPrice = i + 1 < lines.length && hasPrice(lines[i + 1]);
     if (upper || l.endsWith(":") || (nextHasPrice && l.length <= 40) || !last) {
       cats.push({ title: l.replace(/:$/, "").trim(), items: [] });
     } else {

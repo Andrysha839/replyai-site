@@ -18,6 +18,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       <h1 className="text-4xl font-bold">{m.name}</h1>
       <p className="text-xl">Scansiona il QR e guarda il menu</p>
       <div className="w-full max-w-xs" dangerouslySetInnerHTML={{ __html: svg }} />
+      <p className="break-all text-sm text-neutral-600">{url.replace(/^https?:\/\//, "")}</p>
       {m.whatsapp && <p className="text-lg">Ordina direttamente su WhatsApp</p>}
     </main>
   );
