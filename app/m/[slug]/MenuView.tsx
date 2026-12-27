@@ -59,6 +59,9 @@ export default function MenuView({ menu }: { menu: Menu }) {
         <div className="mb-4 rounded-lg bg-amber-100 px-3 py-2 text-center text-sm font-bold tracking-wide text-amber-900">{ui.demoBanner}{menu.demo ? ui.demoDays : ""}</div>
       )}
       <h1 className="text-3xl font-bold">{menu.name}</h1>
+      {lang !== venueLang && !trLang && menu.categories.some((c) => c.items.some((i) => i.desc)) && (
+        <p className="mt-2 text-xs text-neutral-500">{ui.originalNote}</p>
+      )}
       {menu.address && <p className="mt-1 text-sm text-neutral-600">{menu.address}</p>}
       {menu.hours && <p className="text-sm text-neutral-600">{menu.hours}</p>}
       {menu.categories.map((c, ci) => (
